@@ -1,0 +1,36 @@
+{
+  "schema": "EHCO_PUBLIC_TECHNOLOGY_PROOF_CARD_V1",
+  "technology_id": "EHCO_RANGE_REACTOR",
+  "technology_name": "EHCO Range Reactor",
+  "technology_class": "deterministic-reasoning-technology",
+  "function_summary": "Deterministic proof-carrying implication, reachability, Range, semantic-collapse, and reasoning technology.",
+  "build_statement": "Bounded deterministic proof-carrying reasoning technology with accepted historical matched-workload measurement, selected semantic closure and separate historical container/service qualification.",
+  "demonstrated_capabilities": [
+    "matched-workload deterministic reduction",
+    "state-work and transition-work reduction",
+    "history preservation",
+    "selected semantic closure",
+    "deterministic replay",
+    "containerized internal service qualification",
+    "fail-closed transport and recovery behavior"
+  ],
+  "key_public_metrics": [
+    "WALL_CLOCK_IMPROVEMENT=14.304307x",
+    "CPU_TIME_IMPROVEMENT=14.208722x",
+    "PYTHON_PEAK_ALLOCATION_REDUCTION=94.755854%",
+    "STATE_WORK_REDUCTION=96.729688%",
+    "TRANSITION_WORK_REDUCTION=90.184049%",
+    "HISTORIES_PRESERVED=720/720",
+    "SEMANTIC_CLOSURE=82/82"
+  ],
+  "deployment_or_application_adaptability": "Separate historical internal HTTP container/service qualification supports the portable service design within its tested scope; no current R2 integration or customer deployment is established by this result.",
+  "public_evidence_refs": [
+    "range-reactor/README.md",
+    "range-reactor/evidence/operational-closure-v1/README.md",
+    "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json"
+  ],
+  "public_verification_method": "Run python3 verification/verify_public_evidence_extension_v1.py for byte, record, claim and metric consistency; underlying technical measurements are not rerun by this command.",
+  "claim_boundary": "Historical selected workload RR-EXPLORATION-AB-001 only, 10 measured pairs and 2 warm-up pairs; Python tracemalloc peak allocations rather than total system memory; 720 histories and equality of the selected semantic projection; 82 selected corpus passes, zero failures. This is not a fresh run, general superiority, an energy measurement, or current R2 integrated performance.",
+  "as_of_basis": "Accepted historical public Range Reactor operational-closure v1 record.",
+  "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+}

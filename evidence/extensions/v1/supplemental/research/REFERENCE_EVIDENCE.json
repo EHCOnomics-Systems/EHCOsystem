@@ -1,0 +1,56 @@
+{
+  "schema": "EHCO_RESEARCH_REFERENCE_EVIDENCE_CANDIDATE_V1",
+  "product": "EHCO computational research",
+  "reference_label": "Section 43.28",
+  "as_of_date": "2026-11-27",
+  "evidence_class": "BOUNDED_REFERENCE_RESEARCH",
+  "proposition": "Under the declared finite stratified rule and complete joint-domain assumptions, acyclic dependency-scoped composition preserves global ordered proof families and residuals at the shared proof-depth bound.",
+  "conditions": [
+    "Finite ground signed stratified program",
+    "Complete admitted joint domain, not pairwise compatibility",
+    "Acyclic intermodule dependency graph",
+    "Shared global proof-depth bound and exact ordered proof families",
+    "No authority or currentness from cache reuse or reconstruction"
+  ],
+  "verification": {
+    "classification": "PASS_REFERENCE",
+    "controls": 32,
+    "proof_family_comparisons": 780360,
+    "residual_comparisons": 780360,
+    "reconstructed_packets": 10304,
+    "world_rows": 20048,
+    "partition_queries": 2624,
+    "replay": "EXACT_RETAINED_OUTPUT_MATCH",
+    "external_reproduction": "NOT_ESTABLISHED"
+  },
+  "benchmark": {
+    "classification": "RETAINED_MATCHED_REFERENCE_MEASUREMENTS",
+    "workloads": 6,
+    "queries_per_workload": 48,
+    "methods": 6,
+    "trials_per_method": 3,
+    "retained_medians_checked": 36,
+    "module_selective_vs_full_key_factor_range": [
+      1.62,
+      2.24
+    ],
+    "row_selective_vs_module_selective_factor_range": [
+      1.29,
+      2.15
+    ],
+    "row_selective_faster_workloads": 6,
+    "equal_byte_memory": false,
+    "new_benchmark": "NONE"
+  },
+  "native": "WITHHOLD",
+  "verification_route": "CONTROLLED_WITNESS_OF_RETAINED_REFERENCE_RUNNER_AND_BENCHMARK_RECORD",
+  "disclosure_status": "CANDIDATE_NOT_PUBLICATION_AUTHORIZED",
+  "nonclaims": [
+    "No independent external or blind evaluation",
+    "No general performance, memory or energy advantage",
+    "No native cross-owner reconstruction or authenticated currentness/authority",
+    "No production, integrated Runtime or standing effect",
+    "No new experiment or fresh benchmark execution",
+    "Scope counts overlap and are not additive"
+  ]
+}

@@ -1,0 +1,9 @@
+# Conditional computational proof preservation
+
+Reference research, November 27, 2026. This disclosure candidate examines whether dependency-scoped computation preserves the same ordered proof families and residuals as a fresh global evaluation within a finite, declared, jointly feasible and acyclic reference domain. It does not establish native system integration.
+
+The retained reference procedure was replayed against the exact archived inputs. Its output matched the retained reference output. The structured record reports 32 controls, 780,360 proof-family comparisons, 780,360 residual comparisons, 10,304 reconstructed packets, 20,048 world rows and 2,624 partition queries. These are overlapping scope counts, not an aggregate test score. The reference oracle is from the same project; no independent external or blind evaluation has been established.
+
+The existing matched benchmark also records an adverse result: selective module reuse was 1.62–2.24 times faster than full-key module reuse, but selective whole-row reuse was 1.29–2.15 times faster than selective module reuse in all six observed workloads. Finer decomposition overhead outweighed reuse gains here. Equal cache-entry ceilings do not establish equal memory usage. These are retained measurements, not a fresh benchmark, general performance or energy claim.
+
+A controlled witness can verify the retained archive, replay the original reference procedure and recompute its recorded benchmark arithmetic from the original inputs, subject to owner authorization. Proprietary implementation and measurement operands are withheld from this candidate. Native qualification, authenticated cross-owner reconstruction, authority and complete cost remain unestablished. No release or standing change is claimed; publication requires separate acceptance.

@@ -1,0 +1,214 @@
+{
+  "schema": "EHCO_PUBLIC_METRICS_V1",
+  "extension_id": "EHCO-PUBLIC-EVIDENCE-EXTENSION-V1",
+  "status": "PUBLIC_CANDIDATE_NOT_ACCEPTED",
+  "as_of_date": "2026-10-06",
+  "evidence_class": "PUBLIC_SAFE_PROJECTION_OF_ACCEPTED_TECHNICAL_METRICS",
+  "verification_boundary": "Public byte/record consistency validation only. Historical observations were established by owning technical evidence, not recomputed from undisclosed Runtime payloads. The separate declared and observed R028 digests do not establish a running image.",
+  "evidence_identities": {
+    "runtime_last_packet": {
+      "bytes": 215441,
+      "sha256": "c578eb4129b7dc5c0ff9a75146a4f8640de93ade16e48edcb23b390bfa2b25f4"
+    },
+    "runtime_audit_events": {
+      "bytes": 236635,
+      "sha256": "96e0e270efa8dae86d253ce8a5c9b0095604991f788dfd142aa4763b425b3f8f"
+    },
+    "runtime_audit_head": {
+      "bytes": 64,
+      "sha256": "4c86fdab80481d642c7e22505d89a496b6fd60f97108ac685eb417f924f8354c"
+    },
+    "runtime_seal": {
+      "bytes": 2774,
+      "sha256": "bfba79a990484213b659aa89e7b4552738dd9661f2112c26cced9e9991662cb4"
+    },
+    "continuity_store": {
+      "bytes": 344064,
+      "sha256": "5e0c797d313e800e029cdd0c8b7100f38bae933970c10ba1d0b1dfd404ec5bbd"
+    },
+    "lm_r028_archive": {
+      "bytes": 259115008,
+      "sha256": "236b5d5462b6bd2698b8c390930b31ad91c7164493e4169cddc35dbce784e915"
+    },
+    "declared_release_archive_sha256": {
+      "sha256": "236b5d5462b6bd2698b8c390930b31ad91c7164493e4169cddc35dbce784e915",
+      "identity_class": "DECLARED_HISTORICAL_RELEASE_ARCHIVE_DIGEST",
+      "as_of_date": "2026-10-06"
+    }
+  },
+  "metrics": [
+    {
+      "metric_id": "AIOS_RUNTIME_SOURCE_BINDING_CLOSURE",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Seven declared Runtime-bound AI-OS implementation artifacts",
+      "numerator": 7,
+      "denominator": 7,
+      "result": "7/7",
+      "public_statement": "October 6, 2026 evidence record: All seven implementation artifacts in the declared Runtime binding set matched exact bytes at the identified accepted AI-OS source revision.",
+      "evidence_basis": [
+        "aios_runtime_binding"
+      ],
+      "proof_ceiling": "Seven declared AI-OS implementation artifacts only. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "AUDIT_CHAIN_EVENT_HASH_VALIDITY",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Inspected Runtime audit chain",
+      "numerator": 585,
+      "denominator": 585,
+      "result": "585/585",
+      "public_statement": "October 6, 2026 evidence record: All 585 inspected Runtime audit events validated against their recorded event SHA-256.",
+      "evidence_basis": [
+        "runtime_audit_events",
+        "runtime_audit_head"
+      ],
+      "proof_ceiling": "The inspected 585-event Runtime audit chain only. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "AUDIT_CHAIN_PREVIOUS_LINK_VALIDITY",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Inspected Runtime audit chain",
+      "numerator": 585,
+      "denominator": 585,
+      "result": "585/585",
+      "public_statement": "October 6, 2026 evidence record: All 585 inspected Runtime audit events carried the expected previous-event linkage under the chain validation procedure.",
+      "evidence_basis": [
+        "runtime_audit_events",
+        "runtime_audit_head"
+      ],
+      "proof_ceiling": "The inspected 585-event Runtime audit chain only. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "RUNTIME_SEAL_REFERENCE_COVERAGE",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Inspected Runtime audit chain",
+      "numerator": 585,
+      "denominator": 585,
+      "result": "585/585",
+      "public_statement": "October 6, 2026 evidence record: All 585 inspected Runtime audit events contained a Runtime-seal reference.",
+      "evidence_basis": [
+        "runtime_audit_events",
+        "runtime_seal"
+      ],
+      "proof_ceiling": "Runtime-seal reference presence across the inspected 585-event chain only. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "AUDIT_CHAIN_HEAD_RECONCILIATION",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Inspected Runtime audit-chain head",
+      "numerator": 1,
+      "denominator": 1,
+      "result": "MATCH",
+      "public_statement": "October 6, 2026 evidence record: The calculated Runtime audit-chain head matched the stored head.",
+      "evidence_basis": [
+        "runtime_audit_events",
+        "runtime_audit_head"
+      ],
+      "proof_ceiling": "Stored and calculated head for the inspected chain. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "SESSION_CONTINUITY_RECONCILIATION",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Unique audited Runtime sessions and continuity store",
+      "numerator": 396,
+      "denominator": 396,
+      "result": "396/396",
+      "public_statement": "October 6, 2026 evidence record: All 396 unique audited session identifiers reconciled to the inspected continuity store.",
+      "evidence_basis": [
+        "runtime_audit_events",
+        "continuity_store"
+      ],
+      "proof_ceiling": "The 396 unique audited session identifiers compared with the inspected continuity store. Event-time observation; current Runtime state is not asserted. Identifier reconciliation only; transcript completeness and semantic continuity are not established by this check.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "CURRENT_RANGE_THRESHOLD_SATISFACTION",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Five declared Range dimensions in the inspected Runtime packet",
+      "numerator": 5,
+      "denominator": 5,
+      "result": "5/5",
+      "public_statement": "October 6, 2026 evidence record: All five declared Range dimensions in the inspected Runtime packet cleared their declared thresholds.",
+      "evidence_basis": [
+        "runtime_last_packet"
+      ],
+      "proof_ceiling": "The five declared dimensions in the inspected Runtime packet; the stronger constitutional floor is not asserted. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "CURRENT_PROOF_STAGE_CLOSURE",
+      "technology": "EHCO AI-OS",
+      "governed_object": "Six declared proof stages in the inspected Runtime packet",
+      "numerator": 6,
+      "denominator": 6,
+      "result": "6/6",
+      "public_statement": "October 6, 2026 evidence record: All six declared proof stages were recorded valid in the inspected Runtime packet.",
+      "evidence_basis": [
+        "runtime_last_packet"
+      ],
+      "proof_ceiling": "The six declared proof stages in the inspected Runtime packet. Event-time observation; current Runtime state is not asserted.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    },
+    {
+      "metric_id": "LM_R028_RELEASE_ARTIFACT_IDENTITY",
+      "technology": "EHCO Language Model",
+      "governed_object": "LM R028 image archive",
+      "numerator": 1,
+      "denominator": 1,
+      "result": "MATCH",
+      "public_statement": "October 6, 2026 evidence record: The observed LM R028 image archive was byte-identical by SHA-256 to the archive identity declared by the release/control record.",
+      "evidence_basis": [
+        "lm_r028_archive",
+        "declared_release_archive_sha256"
+      ],
+      "proof_ceiling": "Exact LM R028 archive identity only; current running-container identity is not asserted. Event-time observation; current Runtime state is not asserted. R028 is historical; this does not identify the later R039 source or currently running image.",
+      "verification_state": "ESTABLISHED_BOUNDED",
+      "as_of_date": "2026-10-06",
+      "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+    }
+  ],
+  "effects": {
+    "runtime": "NONE",
+    "authority": "NONE",
+    "standing": "NONE",
+    "deployment": "NONE",
+    "release": "NONE"
+  },
+  "source_binding_identities": {
+    "aios_runtime_binding": {
+      "accepted_source_revision_id": "9dd9de49e0adf1a40b339fe52f1890f383b552c0",
+      "declared_binding_count": 7,
+      "matched_binding_count": 7,
+      "implementation_sha256": [
+        "bc5808958df3a0316eb0d1a3c880408439a0e69b139b46956368b4925e5f6549",
+        "11d8023fb127f621ac64076aed9d4bc32edcc0fdc7ea14887d9dac5428543b8e",
+        "8f5fd7951dcd48a4c7acabc3b784623bc7b6e6d712822394a3399379376b91d6",
+        "5582b1a8986fbcd087b7664c97f9a9db0022ed272db6e1c9bfa438c4f3937965",
+        "8273d12029be3b44595f92540567f0a90da45a713d647c04b806f91f7a191fa2",
+        "91aa3deb3bffe61d8342fa4e75af425a8b155fadde9bcc89e9d74cdf5cf1525e",
+        "a9e26d9cc91044b1d33d23e07bbc07552756edfc28512fcb12a0fde58819716b"
+      ]
+    }
+  }
+}

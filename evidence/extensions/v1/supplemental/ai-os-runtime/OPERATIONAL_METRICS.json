@@ -1,0 +1,126 @@
+{
+  "schema": "EHCO_AIOS_OP05_OPERATIONAL_METRICS_CANDIDATE_V1",
+  "product": "EHCO AI-OS",
+  "observation_date": "2026-11-27",
+  "last_audit_event_date_utc": "2026-11-17",
+  "evidence_class": "RECORDED_READ_ONLY_OPERATIONAL_OBSERVATION",
+  "disclosure_status": "CANDIDATE_NOT_PUBLICATION_AUTHORIZED",
+  "metrics": [
+    {
+      "id": "AIOS_RUNTIME_SOURCE_BINDING_CLOSURE",
+      "numerator": 7,
+      "denominator": 7,
+      "verification": "RECORDED_DECLARED_ARTIFACT_AGREEMENT"
+    },
+    {
+      "id": "AUDIT_CHAIN_EVENT_HASH_VALIDITY",
+      "numerator": 721,
+      "denominator": 721,
+      "verification": "RECORDED_PRIVATE_RECOMPUTATION"
+    },
+    {
+      "id": "AUDIT_CHAIN_PREVIOUS_LINK_VALIDITY",
+      "numerator": 721,
+      "denominator": 721,
+      "verification": "RECORDED_PRIVATE_RECOMPUTATION"
+    },
+    {
+      "id": "RUNTIME_SEAL_REFERENCE_COVERAGE",
+      "numerator": 721,
+      "denominator": 721,
+      "verification": "RECORDED_REFERENCE_PRESENCE_ONLY"
+    },
+    {
+      "id": "AUDIT_CHAIN_HEAD_RECONCILIATION",
+      "numerator": 1,
+      "denominator": 1,
+      "verification": "RECORDED_DIGEST_EQUALITY"
+    },
+    {
+      "id": "SESSION_CONTINUITY_RECONCILIATION",
+      "numerator": 483,
+      "denominator": 483,
+      "verification": "RECORDED_PRIVATE_IDENTIFIER_SET_RECONCILIATION"
+    },
+    {
+      "id": "CURRENT_RANGE_THRESHOLD_SATISFACTION",
+      "numerator": 5,
+      "denominator": 5,
+      "verification": "PUBLIC_PACKET_PROJECTION_ARITHMETIC"
+    },
+    {
+      "id": "CURRENT_PROOF_STAGE_CLOSURE",
+      "numerator": 6,
+      "denominator": 6,
+      "verification": "PUBLIC_RECORDED_STAGE_COUNT"
+    }
+  ],
+  "range_dimensions": {
+    "bind_state": {
+      "pass": true,
+      "required_min": 0.52,
+      "score": 0.767
+    },
+    "clarity": {
+      "pass": true,
+      "required_min": 0.7,
+      "score": 0.899
+    },
+    "continuity": {
+      "pass": true,
+      "required_min": 0.52,
+      "score": 1
+    },
+    "density": {
+      "pass": true,
+      "required_min": 0.4,
+      "score": 0.559
+    },
+    "depth": {
+      "pass": true,
+      "required_min": 0.55,
+      "score": 0.783
+    }
+  },
+  "range_bounded_floor": true,
+  "range_strong_floor": false,
+  "proof_stages": [
+    {
+      "stage": "evidence_capture",
+      "status": "valid"
+    },
+    {
+      "stage": "reference_validation",
+      "status": "valid"
+    },
+    {
+      "stage": "classification",
+      "status": "valid"
+    },
+    {
+      "stage": "verification",
+      "status": "valid"
+    },
+    {
+      "stage": "contradiction_hook",
+      "status": "valid"
+    },
+    {
+      "stage": "freeze_sufficiency",
+      "status": "valid"
+    }
+  ],
+  "seal_reference_context": {
+    "distinct_references": 40,
+    "events_referencing_observed_seal": 111
+  },
+  "historical_observation_preserved": "2026-10-06",
+  "nonclaims": [
+    "No fresh governed invocation on the observation date",
+    "No full image or all-source equality",
+    "No historic seal validation or equivalence",
+    "No transcript custody or continuity quality claim",
+    "No independent external reproduction of undisclosed operands",
+    "No deployment, release, authority, standing or production-readiness claim"
+  ]
+}
