@@ -54,3 +54,38 @@ python3 verification/verify_all_public.py
 ```
 
 See [Public Repository Validation](../verification/README.md) for the canonical validation route.
+
+
+## Public Evidence Extension v1
+
+This additive layer preserves the accepted public launch baseline and presents selected historical measurements, dated November observations, machine-test records and bounded reference research. The October 6, 2026 records describe inspected artifacts, audit events, session identifiers and a specific Runtime packet, not live Runtime status. Historical R028 archive identity is not later R039 source or running-image identity.
+
+- [Public Metrics v1](metrics/v1/README.md): nine bounded historical observations, including 7/7 artifact bindings, 585/585 event hashes/links/seal-reference presence, matching chain head, 396/396 session identifiers, 5/5 declared Range thresholds, 6/6 recorded proof stages, and R028 archive digest agreement.
+- [Technology Proof v1](technology-proof/v1/README.md): evidence cards for EHCO AI-OS, EHCO Language Model and EHCO Range Reactor.
+- [Extension claims](extensions/v1/CLAIMS.json) supplement the [accepted baseline claim registry](../assurance/PUBLIC-CLAIM-REGISTRY.json); the baseline registry is not replaced.
+- [Extension manifest](extensions/v1/EXTENSION_MANIFEST.json): exact staged file and public dependency identities.
+
+### Supplemental evidence
+
+- [EHCO AI-OS, November 27 observation](extensions/v1/supplemental/ai-os-runtime/README.md): 7/7 declared source agreements, 721 inspected events and 483 reconciled session identifiers, plus packet-specific Range and proof results. The latest retained audit event was November 17 UTC.
+- [EHCO Language Model R039](extensions/v1/supplemental/language-model/README.md): bounded November 18 machine-test records, with overlapping selections, applicability skips and formal maturity limits.
+- [EHCO Range Reactor](extensions/v1/supplemental/range-reactor/README.md): recomputable work-count arithmetic from the already published matched historical record; timing and allocation remain recorded results.
+- [Conditional computational proof preservation](extensions/v1/supplemental/research/README.md): Section 43.28 bounded reference research, including adverse module-granularity cost results. This is a reference-research route, not a fourth realized product.
+
+The supplemental records preserve the October observations and distinguish measurement arithmetic, recorded source tests, recorded local Runtime inspection and reference replay. The public verifier recalculates only disclosed operands and recorded counts. Controlled examination of withheld inputs requires separate authorization; no independent external reproduction is asserted.
+
+### What verification establishes
+
+1. **Public byte/record validation:** checks file identity, declared counts, references and consistency. It does not replay undisclosed Runtime events or original physical benchmarks.
+2. **Executable public proof:** the [public proof kernel](../proof/public-kernel/v1/README.md) performs a bounded, synthetic, model-free computation.
+3. **Measurement recomputation:** requires disclosed measurement inputs and a defined calculation procedure. The supplemental Range Reactor route recomputes two work-count reductions from already published inputs; timing and allocation results are reported, not publicly recomputed. The original private measured dataset is not distributed or rerun.
+4. **Controlled witnessed technical execution:** a separate examination route for proprietary implementations where disclosure is limited.
+5. **Independent external reproduction:** the [published reproduction instructions](../reproduction/INDEPENDENT-REPRODUCTION.md) define a separate route and receipt. No independent third-party reproduction or certification is claimed here.
+
+From the repository root run:
+
+```bash
+python3 verification/verify_public_evidence_extension_v1.py
+```
+
+This command runs the unchanged accepted public baseline verifier first, then validates the extension manifest, claims, historical metrics, cards and supplemental records, runs the public Range Reactor arithmetic verifier, and recomputes the disclosed packet threshold comparisons. Record consistency is not independent validation of technical effect.

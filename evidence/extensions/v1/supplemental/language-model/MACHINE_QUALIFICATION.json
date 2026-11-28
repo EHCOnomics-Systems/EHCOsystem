@@ -1,0 +1,56 @@
+{
+  "schema": "EHCO_LM_R039_MACHINE_QUALIFICATION_RECORD_CANDIDATE_V1",
+  "evidence_class": "DISCLOSURE_CANDIDATE_OWNER_SOURCE_AND_PROVIDER_MACHINE_RECORD",
+  "as_of_date": "2026-11-18",
+  "product": "EHCO Language Model",
+  "revision_label": "LM-R039",
+  "architecture": {
+    "language_path": "DETERMINISTIC_COMPUTATIONAL_LANGUAGE",
+    "path_count": 1,
+    "trained_weights": 0
+  },
+  "qualification": {
+    "execution_class": "RECORDED_SOURCE_LEVEL_MACHINE_TESTS",
+    "environment": "Linux CI, CPython 3.12.16, pytest 9.2.0",
+    "full_language_kernel": {
+      "passed_per_execution": 2714,
+      "failed_per_execution": 0,
+      "warnings_per_execution": 3,
+      "accepted_control_head_executions": 3,
+      "reviewed_publication_head_executions": 3,
+      "scope": "LANGUAGE_KERNEL_TEST_ROOT"
+    },
+    "focused_semantic_proof": {
+      "passed_per_execution": 130,
+      "failed_per_execution": 0,
+      "warnings_per_execution": 3,
+      "scope": "SELECTED_CONTEXT_REASONING_EVIDENCE_COMPONENT_AND_PROOF_TESTS"
+    },
+    "conversation_stress": {
+      "passed_per_execution": 11,
+      "failed_per_execution": 0,
+      "warnings_per_execution": 2,
+      "scope": "SELECTED_INHERITED_CONVERSATION_STRESS_TESTS"
+    },
+    "provider_check_population": {
+      "terminal": 64,
+      "success": 53,
+      "applicability_skipped": 11,
+      "failed": 0,
+      "pending": 0
+    },
+    "overlap": "REPEATED_FULL_RUNS_AND_SUBSETS_NOT_ADDITIVE",
+    "node_identity_manifest": "NOT_AVAILABLE_IN_REVIEWED_LOGS"
+  },
+  "source_acceptance_scope": "BOUNDED_SEMANTIC_CUSTODY_REPAIR_AND_SOURCE_INTEGRATION",
+  "formal_maturity": "NOT_ESTABLISHED",
+  "verification_class": "RECORDED_TEST_RESULTS_NOT_PUBLIC_REEXECUTION",
+  "disclosure_status": "CANDIDATE_NOT_PUBLICATION_AUTHORIZED",
+  "nonclaims": [
+    "No unique combined test total across suites or reruns",
+    "No general accuracy or comparative frontier performance claim",
+    "No blind or human conversational maturity result",
+    "No running artifact, deployment or Runtime claim",
+    "No independent external reproduction or new physical execution"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema": "EHCO_RR_PUBLIC_RECOMPUTATION_INPUT_V1",
+  "evidence_class": "PUBLIC_RECORD_ARITHMETIC_ONLY",
+  "source": {
+    "repository": "EHCOnomics-Systems/EHCOsystem",
+    "revision": "150d7111b648f64993d88836b16f66f1b22f41a0",
+    "path": "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json",
+    "git_blob_sha": "477dc4d740d29db8f478dc40fb952b608fadf938",
+    "sha256": "41014b726ceb03175cc67be6c968277d494f652701d4e77e49972a0c3a18be03"
+  },
+  "benchmark": {
+    "contract": "RR-EXPLORATION-AB-001",
+    "workload_id": "rr-independent-obligation-permutation-n6-v1",
+    "workload_sha256": "44ad414852b2b23bc64cc415c8a433878d08da0698f17446f28c6ffdfa1ed8f6",
+    "execution_evidence_class": "PHYSICAL_DOCKER_LINUX_EXECUTION",
+    "execution_python": "CPython 3.11.16",
+    "measurement_pairs": 10,
+    "warmup_pairs": 2,
+    "memory_metric_class": "PYTHON_TRACEMALLOC_PEAK_BYTES",
+    "literal_states": 1957,
+    "reduced_states": 64,
+    "literal_transitions": 1956,
+    "reduced_transitions": 192,
+    "literal_histories": 720,
+    "reduced_histories": 720,
+    "semantic_equivalence": "PROVEN_EQUAL_FOR_SELECTED_BENCHMARK_PROJECTION",
+    "reported_metrics": {
+      "wall_clock_speedup_x": 14.304307,
+      "cpu_time_speedup_x": 14.208722,
+      "memory_reduction_percent": 94.755854,
+      "state_work_reduction_percent": 96.729688,
+      "transition_work_reduction_percent": 90.184049
+    },
+    "physical_result_sha256": "C6B7DAB276DCB620CC17C4D7F7B1E8B0EE45D53F6B64E574F55D7CC7ADBF2ED2",
+    "result_payload_sha256": "6cca258517425c8d3723c036b8bf36d7ccb5f09991054b4f4bacf75a6f7dc697"
+  },
+  "semantic_closure": {
+    "selected_tests_passed": 82,
+    "selected_tests_failed": 0,
+    "scope": "SELECTED_SEMANTIC_CLOSURE_CORPUS"
+  },
+  "scope": "SELECTED_HISTORICAL_WORKLOAD_ONLY",
+  "recomputable_from_this_input": [
+    "state_work_reduction_percent",
+    "transition_work_reduction_percent"
+  ],
+  "reported_only": [
+    "wall_clock_speedup_x",
+    "cpu_time_speedup_x",
+    "memory_reduction_percent"
+  ],
+  "nonclaims": [
+    "Not a fresh benchmark or physical execution",
+    "Not a replay of proprietary algorithms or semantic corpus",
+    "No total system memory or energy measurement",
+    "No independent third-party reproduction",
+    "No current R2 integrated performance or Runtime effect"
+  ]
+}

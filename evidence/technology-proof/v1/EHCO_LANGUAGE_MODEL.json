@@ -1,0 +1,30 @@
+{
+  "schema": "EHCO_PUBLIC_TECHNOLOGY_PROOF_CARD_V1",
+  "technology_id": "EHCO_LANGUAGE_MODEL",
+  "technology_name": "EHCO Language Model",
+  "technology_class": "deterministic-language-technology",
+  "function_summary": "Deterministic zero-weight computational-language architecture for bounded lexical, syntactic, semantic, contextual, ambiguity-preserving, withholding, mathematical-language, replay, and service-boundary behavior.",
+  "build_statement": "Bounded deterministic zero-weight computational-language technology with historically qualified component capability and selected public fixture identity; October 6, 2026 R028 archive identity observation.",
+  "demonstrated_capabilities": [
+    "historically qualified deterministic zero-weight computational language",
+    "seven selected public fixture artifacts and 62 expected test dispositions",
+    "historical fixture expectations for ambiguity preservation, typed withholding and bounded mathematical language",
+    "historical whole-path compositional test design",
+    "October 6, 2026 R028 archive digest agreement"
+  ],
+  "key_public_metrics": [
+    "PUBLIC_TEST_SNAPSHOT=7 fixture artifacts / 62 explicit test cases (expected dispositions)",
+    "LM_R028_RELEASE_ARTIFACT_IDENTITY=MATCH"
+  ],
+  "deployment_or_application_adaptability": "Component architecture and immutable artifact controls support bounded integration design. Current product qualification, running image, integrated Runtime and customer deployment require separate evidence.",
+  "public_evidence_refs": [
+    "language-model/README.md",
+    "language-model/DETERMINISTIC-CAPABILITY-DEMONSTRATION.md",
+    "language-model/evidence/public-test-snapshot-v1/README.md",
+    "evidence/metrics/v1/METRICS.json"
+  ],
+  "public_verification_method": "Run python3 verification/verify_public_evidence_extension_v1.py for byte, record, claim and metric consistency; underlying technical measurements are not rerun by this command.",
+  "claim_boundary": "The historical snapshot records fixture bytes, inputs and expected dispositions, not 62 newly executed public passes. R028 digest equality is an archive-identity observation, not later R039 product evidence, a currently running image, formal conversational maturity, blind evaluation or general benchmark performance.",
+  "as_of_basis": "August 24, 2026 public fixture review and October 6, 2026 historical R028 archive observation; no new R039 performance claim.",
+  "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+}

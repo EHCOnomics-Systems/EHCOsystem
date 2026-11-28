@@ -1,0 +1,219 @@
+{
+  "schema": "EHCO_PUBLIC_EVIDENCE_EXTENSION_MANIFEST_V1",
+  "extension_id": "EHCO-PUBLIC-EVIDENCE-EXTENSION-V1",
+  "status": "PUBLIC_CANDIDATE_NOT_ACCEPTED",
+  "prepared_date": "2026-10-06",
+  "target_repository": "EHCOnomics-Systems/EHCOsystem",
+  "target_scope": "evidence-extension",
+  "accepted_public_baseline": {
+    "baseline_id": "EHCO_PUBLIC_LAUNCH_BASELINE_V1",
+    "tag": "v1.0.0-public",
+    "accepted_revision": "666634a271b2254fdefa8076dcb8f960ff2e9e4b",
+    "verifier": "verification/verify_all_public.py"
+  },
+  "staging_base_public_main_revision": "150d7111b648f64993d88836b16f66f1b22f41a0",
+  "extension_verifier": "verification/verify_public_evidence_extension_v1.py",
+  "files": [
+    {
+      "path": "evidence/README.md",
+      "git_blob_sha": "bc0b9c3793c1358f3a3ca01211edd1bd9c4aeea8",
+      "operation": "UPDATE"
+    },
+    {
+      "path": "evidence/metrics/v1/README.md",
+      "git_blob_sha": "71409936f2d657fead674b3948ad0f33ca567cf1",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/metrics/v1/METRICS.json",
+      "git_blob_sha": "6434bbf92e1d60b34713ebb6aaae923b4b9c817e",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/technology-proof/v1/README.md",
+      "git_blob_sha": "23da8991a1c726d60faaa8d13a888e891b9ad9ee",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/technology-proof/v1/EHCO_AI_OS.json",
+      "git_blob_sha": "3171ed53a084f6a8378751d2820026df0d225760",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/technology-proof/v1/EHCO_LANGUAGE_MODEL.json",
+      "git_blob_sha": "4b73a8280f2181ca70d0a50ff9671d29b38b2de7",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/technology-proof/v1/EHCO_RANGE_REACTOR.json",
+      "git_blob_sha": "b79fbdf63fd29767cfc3f4f78d1ece6604a8e3b8",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/CLAIMS.json",
+      "git_blob_sha": "271ee64f7d7df0e606f2ed33152507b6d793f596",
+      "operation": "ADD"
+    },
+    {
+      "path": "verification/validate_public_metrics_v1.py",
+      "git_blob_sha": "cc94a90c47e9c79edb433c257ae5c9d53d9ad5d6",
+      "operation": "ADD"
+    },
+    {
+      "path": "verification/validate_public_technology_proof_v1.py",
+      "git_blob_sha": "3cc2e8d722c532036becda1e3eee51a8169e1e1c",
+      "operation": "ADD"
+    },
+    {
+      "path": "verification/verify_public_evidence_extension_v1.py",
+      "git_blob_sha": "a0a6c8ac83984455b940cbaa18fbfd2fcf0f68d5",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/range-reactor/RECOMPUTATION_INPUT.json",
+      "git_blob_sha": "f29b49dd0beef010376c8520b02514ed67fc2d81",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/range-reactor/verify_recomputation.py",
+      "git_blob_sha": "665c8125a1680052d9526a711901402f87824c5e",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/range-reactor/README.md",
+      "git_blob_sha": "576d78ecb00c9e9412e9e910252df50baf74eb5e",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/language-model/MACHINE_QUALIFICATION.json",
+      "git_blob_sha": "af11330afe3ac286bac4a314db4f35bc517203c9",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/language-model/README.md",
+      "git_blob_sha": "4fe5c33068a291a2e48c17fed3072e3f41a6318a",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/ai-os-runtime/OPERATIONAL_METRICS.json",
+      "git_blob_sha": "0c499be53f3c6973a28a69a001acd2b425f30859",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/ai-os-runtime/README.md",
+      "git_blob_sha": "52afe6ee82c27613132edc334b5098a7d3f65663",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/research/REFERENCE_EVIDENCE.json",
+      "git_blob_sha": "8f28a1ca3880c964725e773d5e73e0cd6253a947",
+      "operation": "ADD"
+    },
+    {
+      "path": "evidence/extensions/v1/supplemental/research/README.md",
+      "git_blob_sha": "3e75e64bbf0a87e740004b88fbf7d895a210531a",
+      "operation": "ADD"
+    }
+  ],
+  "file_count": 20,
+  "public_story": [
+    "what was built",
+    "what it demonstrated",
+    "measured proof",
+    "deployment or application adaptability",
+    "public verification"
+  ],
+  "first_wave_technologies": [
+    "EHCO AI-OS",
+    "EHCO Language Model",
+    "EHCO Range Reactor"
+  ],
+  "metric_count": 9,
+  "nonclaims": [
+    "This extension does not rewrite or supersede the accepted v1.0.0-public baseline.",
+    "This extension does not publish proprietary source or private Runtime data.",
+    "Public verification of the extension validates the disclosed evidence objects and relationships; underlying technical measurements remain established by owning technical evidence.",
+    "Publication does not create Runtime authority, Runtime standing, deployment, commercial activation, legal standing, certification, or universal safety.",
+    "Supplemental records retain separate observation dates and verification classes. Public work-count and packet-threshold arithmetic do not reproduce undisclosed measurements, source tests, native effects or reference research."
+  ],
+  "effects": {
+    "runtime": "NONE",
+    "authority": "NONE",
+    "standing": "NONE",
+    "deployment": "NONE",
+    "release": "NONE"
+  },
+  "publication_acceptance": "NOT_ESTABLISHED",
+  "automatic_successor": "PROHIBITED",
+  "public_dependencies": [
+    {
+      "path": "runtime/README.md",
+      "git_blob_sha": "8618547385176f105022f927ee7a2c8544bd18bf"
+    },
+    {
+      "path": "evidence/runtime/full-flex/v1/README.md",
+      "git_blob_sha": "efd0330cbb207289d727f2c2d25051d9b854b995"
+    },
+    {
+      "path": "language-model/README.md",
+      "git_blob_sha": "989cf8385e38b1d3c5f8e1edf238bad1957f90bb"
+    },
+    {
+      "path": "language-model/DETERMINISTIC-CAPABILITY-DEMONSTRATION.md",
+      "git_blob_sha": "d40bef84eb921eab1a21ec17aca4a55962059131"
+    },
+    {
+      "path": "language-model/evidence/public-test-snapshot-v1/README.md",
+      "git_blob_sha": "b952b3d9674b4b3081d3132f0e22d8b4c7a3019a"
+    },
+    {
+      "path": "range-reactor/README.md",
+      "git_blob_sha": "4d899c654b42d7c0b0feaa4a21a69ad4b2fc317b"
+    },
+    {
+      "path": "range-reactor/evidence/operational-closure-v1/README.md",
+      "git_blob_sha": "28dc2ecd4843225e1585d9fdfd4089f07eb5a84b"
+    },
+    {
+      "path": "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json",
+      "git_blob_sha": "477dc4d740d29db8f478dc40fb952b608fadf938"
+    },
+    {
+      "path": "verification/verify_all_public.py",
+      "git_blob_sha": "020abd8f6d3430374b97399e4c99e6fa530a5e84"
+    },
+    {
+      "path": "PUBLIC_LAUNCH_BASELINE.json",
+      "git_blob_sha": "4263c6d07693bfc4796dabd3737186b5a169f4dd"
+    },
+    {
+      "path": "EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json",
+      "git_blob_sha": "5265c96a3ef40b71dbd0838c60806a6cf5f72ed6"
+    },
+    {
+      "path": "language-model/evidence/public-test-snapshot-v1/MANIFEST.json",
+      "git_blob_sha": "603579178eab3f32ab2c207843ffc2ad80b83df8"
+    },
+    {
+      "path": "assurance/PUBLIC-CLAIM-REGISTRY.json",
+      "git_blob_sha": "ac13018c64a20a73ce87125620a2abc036b9972d"
+    },
+    {
+      "path": "verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json",
+      "git_blob_sha": "15af3060a3b18ba8b4a014bdbc13cf2d016fbac0"
+    },
+    {
+      "path": "verification/public_disclosure_policy.py",
+      "git_blob_sha": "3b164308a3422a6b58117b99f6c9e479d5bc5ba6"
+    },
+    {
+      "path": "verification/pre_publication_gate.py",
+      "git_blob_sha": "7bde483ede96e7952a218e069477c86153198426"
+    }
+  ],
+  "revision_review_date": "2026-11-27",
+  "claim_registry_relationship": "ADDITIVE_EXTENSION_CLAIMS_NOT_A_REPLACEMENT_OF_ACCEPTED_BASELINE",
+  "supplemental_file_count": 9,
+  "supplemental_claim_count": 5,
+  "supplemental_metric_count": 8
+}

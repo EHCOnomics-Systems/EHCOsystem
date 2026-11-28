@@ -1,0 +1,38 @@
+{
+  "schema": "EHCO_PUBLIC_TECHNOLOGY_PROOF_CARD_V1",
+  "technology_id": "EHCO_AI_OS",
+  "technology_name": "EHCO AI-OS",
+  "technology_class": "governed-runtime",
+  "function_summary": "Tier One governed AI Runtime architecture controlling identity, authority, state, Range, evidence, release, continuity, persistence, and consequence.",
+  "build_statement": "Accepted historical Full Flex Runtime baseline: REALIZED / COMPLETE_IN_ACCEPTED_SCOPE, with a portable containerized delivery form. October 6, 2026 selected Runtime records supply additional event-time observations.",
+  "demonstrated_capabilities": [
+    "historical physical self-hosted local Docker Runtime operation",
+    "historical seven-artifact source binding",
+    "inspected audit chain hash/link validation and seal-reference presence",
+    "inspected session identifier reconciliation",
+    "declared Range threshold observations",
+    "recorded proof-stage validity",
+    "accepted historical release-gated operation",
+    "portable deployment architecture design"
+  ],
+  "key_public_metrics": [
+    "AIOS_RUNTIME_SOURCE_BINDING_CLOSURE=7/7",
+    "AUDIT_CHAIN_EVENT_HASH_VALIDITY=585/585",
+    "AUDIT_CHAIN_PREVIOUS_LINK_VALIDITY=585/585",
+    "RUNTIME_SEAL_REFERENCE_COVERAGE=585/585",
+    "AUDIT_CHAIN_HEAD_RECONCILIATION=MATCH",
+    "SESSION_CONTINUITY_RECONCILIATION=396/396",
+    "CURRENT_RANGE_THRESHOLD_SATISFACTION=5/5",
+    "CURRENT_PROOF_STAGE_CLOSURE=6/6"
+  ],
+  "deployment_or_application_adaptability": "Containerized delivery architecture is designed for controlled configuration across environments. Current deployment, customer realization and live Runtime health require separate owning Runtime evidence.",
+  "public_evidence_refs": [
+    "runtime/README.md",
+    "evidence/runtime/full-flex/v1/README.md",
+    "evidence/metrics/v1/METRICS.json"
+  ],
+  "public_verification_method": "Run python3 verification/verify_public_evidence_extension_v1.py for byte, record, claim and metric consistency; underlying technical measurements are not rerun by this command.",
+  "claim_boundary": "Accepted Full Flex and October 6, 2026 selected evidence only. Current Runtime state, current source/image agreement, full-byte coverage, transcript semantics, seal-equivalence, production deployment and fixed deployment time are not established by this card.",
+  "as_of_basis": "Accepted historical Full Flex public record and October 6, 2026 selected metrics.",
+  "verification_class": "PUBLIC_RECORD_CONSISTENCY"
+}
