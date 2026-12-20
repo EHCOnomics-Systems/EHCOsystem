@@ -72,6 +72,7 @@ active_operation:
   - Integrate only the eight declared new evidence files and necessary existing reader, claim and verifier bindings.
   - Complete cumulative disclosure review and the existing pre-provider disclosure gate or its explicitly permitted equivalent direct-provider scan for exact candidate bytes, message, ref and narrative before any public GitHub write.
   - Establish one draft pull request with the exact candidate tree and parent; read back provider identities and qualify the existing canonical verification and required GitHub checks.
+  - Align the existing Language Model snapshot verifier with the accepted immutable artifact qualification and release wording on the revised component page; preserve all other qualification checks and mechanically refresh dependent manifest bindings.
   - Return the exact qualified candidate for owner Source ACCEPT; do not mark ready or merge under this PUBLISH record.
   interaction_seams:
   - Drive-owned Workstream O and its owner-selected O-10 benchmark own public purpose and effect ceiling.
@@ -120,10 +121,12 @@ scope:
   - runtime/README.md
   - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
   - verification/validate_public_claim_registry.py
+  - verification/validate_public_lm_test_snapshot.py
   controlled_paths:
   - ehco.operation.yaml
   - assurance/PUBLIC-CLAIM-REGISTRY.json
   - verification/validate_public_claim_registry.py
+  - verification/validate_public_lm_test_snapshot.py
   - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
   - PUBLIC_LAUNCH_BASELINE.json
   prohibited_paths:

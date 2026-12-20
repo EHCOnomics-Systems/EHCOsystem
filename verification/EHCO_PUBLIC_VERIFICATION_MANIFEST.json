@@ -32,7 +32,7 @@
       {
         "id": "LANGUAGE_MODEL_PUBLIC_SNAPSHOT",
         "path": "verification/validate_public_lm_test_snapshot.py",
-        "git_blob_sha": "a4029620683491604baa8c7aaead6bc7fb722917"
+        "git_blob_sha": "64e47969f5a328826fed391dfd9fce710243fdad"
       },
       {
         "id": "RANGE_REACTOR_CAPABILITY_SNAPSHOT",
