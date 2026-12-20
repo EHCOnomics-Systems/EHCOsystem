@@ -2,6 +2,7 @@
 """Validate canonical public claims and resting-state presentation boundaries."""
 from __future__ import annotations
 import json
+import hashlib
 from pathlib import Path
 
 from public_disclosure_policy import find_disclosure_violations, run_synthetic_policy_self_test
@@ -25,6 +26,62 @@ def read(relative: str) -> str:
     path = ROOT / relative
     checked(path.is_file(), f"Required public file missing: {relative}")
     return path.read_text(encoding="utf-8-sig") if path.is_file() else ""
+
+
+def validate_dated_evidence_supplements(registry: dict) -> None:
+    """Bind selected dated public projections without rerunning the original workloads."""
+    expected = {
+        'RR-COMPLEXITY-20261214': ('range-reactor/evidence/complexity-v1', 'EHCO_RR_PUBLIC_COMPLEXITY_RESULT_V1', '2026-12-14'),
+        'RUNTIME-PERFORMANCE-20261214': ('evidence/runtime/operational-performance/v1', 'EHCO_RUNTIME_PUBLIC_OPERATIONAL_PERFORMANCE_V1', '2026-12-14'),
+        'LM-R036-MACHINE-20261021': ('language-model/evidence/machine-qualification-v1', 'EHCO_LM_PUBLIC_MACHINE_QUALIFICATION_SUPPLEMENT_V1', '2026-10-21'),
+        'DEVELOPMENT-CONTROL-20261128': ('evidence/research/development-control/v1', 'EHCO_DEVELOPMENT_CONTROL_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-11-28'),
+    }
+    supplements = registry.get("dated_evidence_supplements", [])
+    if not isinstance(supplements, list) or not all(isinstance(s, dict) for s in supplements):
+        checked(False, "Dated evidence supplement list invalid")
+        return
+    checked(len(supplements) == len(expected), "Dated evidence supplement count mismatch")
+    checked({s.get("supplement_id") for s in supplements} == set(expected), "Dated evidence supplement identity set mismatch")
+    for supplement in supplements:
+        identity = supplement.get("supplement_id")
+        if identity not in expected:
+            continue
+        directory, schema, date = expected[identity]
+        checked(supplement.get("evidence_date") == date, f"Supplement evidence date mismatch: {identity}")
+        checked(supplement.get("record_schema") == schema, f"Supplement schema binding mismatch: {identity}")
+        checked(bool(supplement.get("public_statement")) and bool(supplement.get("evidence_class")), f"Supplement proposition or class missing: {identity}")
+        paths = {f"{directory}/README.md", f"{directory}/PUBLIC_RESULT.json"}
+        artifacts = supplement.get("artifacts", [])
+        if not isinstance(artifacts, list) or not all(isinstance(a, dict) for a in artifacts):
+            checked(False, f"Supplement artifact list invalid: {identity}")
+            continue
+        checked(len(artifacts) == 2 and {a.get("path") for a in artifacts} == paths, f"Supplement artifact set mismatch: {identity}")
+        for artifact in artifacts:
+            relative = artifact.get("path")
+            if relative not in paths:
+                continue
+            target = ROOT / relative
+            checked(target.is_file(), f"Supplement artifact missing: {relative}")
+            if not target.is_file():
+                continue
+            data = target.read_bytes()
+            checked(hashlib.sha256(data).hexdigest() == artifact.get("sha256"), f"Supplement byte identity mismatch: {relative}")
+            try:
+                decoded = data.decode("utf-8")
+                checked(not find_disclosure_violations(decoded, relative), f"Protected content in supplement: {relative}")
+                if relative.endswith(".json"):
+                    record = json.loads(decoded)
+                    checked(record.get("schema") == schema, f"Supplement result schema mismatch: {relative}")
+                    checked(record.get("status") == "SELECTED_EVIDENCE_PROJECTION", f"Supplement evidence classification mismatch: {relative}")
+                    if identity in ("RR-COMPLEXITY-20261214", "RUNTIME-PERFORMANCE-20261214"):
+                        provenance = record.get("provenance", {})
+                        checked(provenance.get("measurement_date") == date, f"Supplement measurement date mismatch: {relative}")
+                        checked(provenance.get("subsequent_owner_decision", {}).get("status") == "OWNER_ACCEPTED_BOUNDED_CLOSEOUT", f"Supplement bounded acceptance mismatch: {relative}")
+                    else:
+                        checked(record.get("qualification_date") == date, f"Supplement qualification date mismatch: {relative}")
+                        checked(record.get("source_acceptance") == "OWNER_SOURCE_ACCEPTED_AND_MERGED", f"Supplement source acceptance mismatch: {relative}")
+            except (UnicodeDecodeError, ValueError, AttributeError) as exc:
+                checked(False, f"Supplement record invalid: {relative}: {type(exc).__name__}")
 
 
 def main() -> int:
@@ -94,6 +151,8 @@ def main() -> int:
 
     checked(RUNTIME_OWNER in str(by_id.get("AIOS-RUNTIME-REALIZED", {}).get("disclosure_ceiling", "")), "Runtime realized claim does not preserve the owning Runtime authority/state boundary")
     checked("not asserted here" in str(by_id.get("LM-MATURE-DETERMINISTIC-COMPUTATIONAL-LANGUAGE", {}).get("disclosure_ceiling", "")), "Language Model claim does not preserve Runtime-participation nonclaim")
+
+    validate_dated_evidence_supplements(registry)
 
     public_files = {
         "README.md": read("README.md"),

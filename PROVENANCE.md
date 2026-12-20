@@ -48,6 +48,10 @@ Language Model public fixtures, the Language Model deterministic capability demo
 
 Public hashes, manifests, fixture identities, workload identities, selected results, and repository validators provide the integrity route appropriate to each public artifact.
 
+## Dated evidence supplements
+
+The [Testing and Results](evidence/README.md#testing-and-results) records preserve selected measurements, derived calculations, qualification outcomes, evidence dates and source identities. Original review-pending M04 source bytes retain their historical status; the later bounded owner acceptance is separately recorded. Public extracts and explanatory pages are bound by SHA-256 in the [canonical claim registry](assurance/PUBLIC-CLAIM-REGISTRY.json). Original owning evidence and proprietary implementation remain in their established custody.
+
 ## Pre-publication clearance provenance
 
 A pre-publication clearance receipt is a transient publisher-control record, not technical evidence and not Runtime evidence. It binds the exact public candidate commit/tree, accepted public base, gate policy identity, object counts and PASS status for the disclosure scan performed before a normal public GitHub write.

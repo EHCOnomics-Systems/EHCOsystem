@@ -1,0 +1,53 @@
+{
+  "schema": "EHCO_DEVELOPMENT_CONTROL_PUBLIC_QUALIFICATION_SUPPLEMENT_V1",
+  "status": "SELECTED_EVIDENCE_PROJECTION",
+  "evidence_class": "BOUNDED_LOCAL_REFERENCE_AND_ACCEPTED_SOURCE_QUALIFICATION",
+  "qualification_date": "2026-11-28",
+  "source_acceptance": "OWNER_SOURCE_ACCEPTED_AND_MERGED",
+  "source_record_git_blob_sha1": "6f6ced46e8d61f8eec667dfbe5b33e35545ce48d",
+  "fixture_archive_sha256": "eecb14c98d45d816d540bea0dfb355b2a819b39e60b6e87bf56f57dfc9e58701",
+  "matched_families": [
+    {
+      "family": "transfer",
+      "correct_before": 4,
+      "correct_after": 8,
+      "total": 8
+    },
+    {
+      "family": "semantic countertests",
+      "correct_before": 7,
+      "correct_after": 16,
+      "total": 16
+    },
+    {
+      "family": "evidence independence",
+      "correct_before": 598,
+      "correct_after": 1029,
+      "total": 1029,
+      "false_qualifications_before": 431,
+      "false_qualifications_after": 0,
+      "correct_positive_before": 517,
+      "correct_positive_after": 517,
+      "correct_withhold_before": 81,
+      "correct_withhold_after": 512
+    }
+  ],
+  "retained_reference_counts": {
+    "admission_combinations": 73728,
+    "transition_cases": 21,
+    "finite_DAG_checks": 1099,
+    "FDR_scenarios": 8,
+    "semantic_fixtures": 12,
+    "guards": 12,
+    "recovery_checks": 9,
+    "fresh_local_processes": 10
+  },
+  "case_group_dispositions": {
+    "fresh_process_fixture_match": 7,
+    "local_typed_fixture_match": 12,
+    "reference_components_replayed": 11,
+    "not_executed": 1,
+    "integrated_operational_cases_closed": 0
+  },
+  "scope": "Retrospective matched frozen fixture matrix and bounded local reference/source qualification; separate test families; no independent live provider enforcement, independent semantic evaluation, independent assistant-session recovery or matched operational measurements established."
+}

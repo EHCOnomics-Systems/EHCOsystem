@@ -33,6 +33,19 @@ The Range Reactor public evidence route includes:
 - [Operational Closure Evidence v1](../range-reactor/evidence/operational-closure-v1/README.md) — selected matched A/B result and 82/0 semantic closure
 - [Public Capability Snapshot v1](../range-reactor/evidence/public-capability-snapshot-v1/README.md) — public-safe deterministic capability vectors
 
+## Testing and Results
+
+- [Range Reactor cross-environment results](../range-reactor/evidence/complexity-v1/README.md): 63 matched measurements, three workload sizes and derived CPU-only economics.
+- [Runtime operational performance and economics](runtime/operational-performance/v1/README.md): matched read/resource observations, governed execution, authorization renewal and dated resource-price scenarios.
+- [Language Model accepted machine qualification](../language-model/evidence/machine-qualification-v1/README.md): 93/93 sustained machine qualification and separate selected suites.
+- [Bounded development-control research](research/development-control/v1/README.md): 1,029 matched evidence-independence fixtures, with original and corrected dispositions.
+
+Each dated supplement identifies its measurement scope, acceptance and provenance. Existing accepted evidence remains separately identified.
+
+## Research and technical partnership
+
+EHCOnomics maintains computational evidence supporting the architecture, operation, governance, performance and economics of Instantiated AI. Third parties are currently examining this evidence. EHCOnomics welcomes partnerships with research institutions, computational scientists, technology organizations and industry participants interested in examining the evidence, advancing computational research and exploring applications of Instantiated AI. The [technical diligence route](../ECOSYSTEM-DILIGENCE.md) and [verification materials](../VERIFY.md) support examination and collaborative development.
+
 ## Historical Public Evidence Companion
 
 [`public-evidence-companion/v1/`](public-evidence-companion/v1/) contains immutable Packets 00–08. They preserve historical/event-time architecture, identity, observations, proof custody, manifests, receipts, and package closure.

@@ -24,6 +24,10 @@ Machine-readable discovery:
 
 `verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json`
 
+## Dated evidence verification
+
+The [Testing and Results](evidence/README.md#testing-and-results) supplements are routed through the existing canonical claim registry and its validator. The validator checks their exact public artifact identities, record classifications and dated acceptance scope. These integrity checks are distinct from reproducing the retained measurements and from the fresh bounded public proof below.
+
 ## Executable public proof
 
 Accepted proof identity:

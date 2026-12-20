@@ -1,0 +1,212 @@
+{
+  "status": "SELECTED_EVIDENCE_PROJECTION",
+  "source_claims": [
+    "C01",
+    "C02"
+  ],
+  "source_ledger_sha256": "b9f771ddcba1f33e38b34520ed3640f4b51ca2a91579a0137f20a03d624f9545",
+  "measurement_pairs": {
+    "local": 36,
+    "cloud": 27
+  },
+  "results": [
+    {
+      "obligations": 3,
+      "literal_states": 16,
+      "reduced_states": 8,
+      "literal_transitions": 15,
+      "reduced_transitions": 12,
+      "histories_preserved": 6,
+      "local_cpu_reduction_pct": 13.72662873069329,
+      "cloud_cpu_reduction_pct": 19.664058312335662,
+      "allocation_reduction_pct": 33.34694736320994,
+      "local_wall_speedup": 1.2261578842459546,
+      "cloud_wall_speedup": 1.2488417400133196,
+      "local_cpu_median_ms": [
+        1.7222,
+        1.4858
+      ],
+      "cloud_cpu_median_ms": [
+        0.947724,
+        0.761363
+      ],
+      "local_wall_median_ms": [
+        1.7367005,
+        1.5006
+      ],
+      "cloud_wall_median_ms": [
+        0.950418,
+        0.764293
+      ],
+      "local_wall_run_speedups": [
+        0.9329819869424998,
+        1.2855577976362065,
+        1.1667579708557028,
+        1.9290155936094902
+      ],
+      "cloud_wall_run_speedups": [
+        1.2488417400133196,
+        1.2625894549739423,
+        1.2386483756855193
+      ],
+      "local_pairs": 12,
+      "cloud_pairs": 9
+    },
+    {
+      "obligations": 4,
+      "literal_states": 65,
+      "reduced_states": 16,
+      "literal_transitions": 64,
+      "reduced_transitions": 32,
+      "histories_preserved": 24,
+      "local_cpu_reduction_pct": 58.853093081964936,
+      "cloud_cpu_reduction_pct": 54.346180087822106,
+      "allocation_reduction_pct": 65.02320582678459,
+      "local_wall_speedup": 2.284060637713841,
+      "cloud_wall_speedup": 2.1861052792889435,
+      "local_cpu_median_ms": [
+        4.3177,
+        1.7766
+      ],
+      "cloud_cpu_median_ms": [
+        2.85805,
+        1.304809
+      ],
+      "local_wall_median_ms": [
+        4.6733505,
+        1.7865505
+      ],
+      "cloud_wall_median_ms": [
+        2.860786,
+        1.30729
+      ],
+      "local_wall_run_speedups": [
+        4.3885678696471855,
+        2.116793425550681,
+        2.273175798493898,
+        2.294945476933784
+      ],
+      "cloud_wall_run_speedups": [
+        2.1755142422811375,
+        2.199698074031756,
+        2.1861052792889435
+      ],
+      "local_pairs": 12,
+      "cloud_pairs": 9
+    },
+    {
+      "obligations": 5,
+      "literal_states": 326,
+      "reduced_states": 32,
+      "literal_transitions": 325,
+      "reduced_transitions": 80,
+      "histories_preserved": 120,
+      "local_cpu_reduction_pct": 81.70300668464657,
+      "cloud_cpu_reduction_pct": 81.24440539274997,
+      "allocation_reduction_pct": 86.93879220048,
+      "local_wall_speedup": 5.314862006558462,
+      "cloud_wall_speedup": 5.322606495214567,
+      "local_cpu_median_ms": [
+        15.99935,
+        2.9274
+      ],
+      "cloud_cpu_median_ms": [
+        13.900663,
+        2.607152
+      ],
+      "local_wall_median_ms": [
+        16.011301,
+        2.93975
+      ],
+      "cloud_wall_median_ms": [
+        13.903386,
+        2.609729
+      ],
+      "local_wall_run_speedups": [
+        5.371844894858603,
+        5.644885322704706,
+        5.257879118258321,
+        4.758422539937654
+      ],
+      "cloud_wall_run_speedups": [
+        5.31534330284573,
+        5.349813776904962,
+        5.322606495214567
+      ],
+      "local_pairs": 12,
+      "cloud_pairs": 9
+    }
+  ],
+  "adverse_local_n3_wall_speedup": 0.9329819869424998,
+  "derived_cloud_cpu_only_USD_per_projected_million": {
+    "rate_per_vcpu_min": 0.000463,
+    "literal": [
+      0.0073132702,
+      0.022054619166666668,
+      0.10726678281666667
+    ],
+    "reduced": [
+      0.005875184483333334,
+      0.01006877611666667,
+      0.020118522933333334
+    ],
+    "rate_reference_date": "2026-12-14",
+    "classification": "DERIVED",
+    "source_tariff_sha256": "fa1d72b65472a46d72b5ca874059e048a44704c3343244c29a1a2ddddd5c54d7",
+    "local_literal": [
+      0.013289643333333332,
+      0.03331825166666667,
+      0.12346165083333333
+    ],
+    "local_reduced": [
+      0.011465423333333332,
+      0.013709429999999998,
+      0.02258977
+    ]
+  },
+  "scope": "Selected independent-obligation workload; Python allocation peak, not RSS; hardware not normalized; projections are not invoices.",
+  "provenance": {
+    "measurement_date": "2026-12-14",
+    "source_ledger_sha256": "b9f771ddcba1f33e38b34520ed3640f4b51ca2a91579a0137f20a03d624f9545",
+    "source_dossier_sha256": "864f71829f2def8b6617f2303d6ef2d2286404db93672171c33f9b684ff95a0b",
+    "recomputation_sha256": "ab5090af772a6b6ec5d48ea90594bf988fa25352aaebc5adb4838a10cfbeb502",
+    "internal_offline_recomputation": {
+      "status": "PASS",
+      "receipts": 26,
+      "unique_records": 103
+    },
+    "historical_source_status": "BOUNDED_OWNER_REVIEW_REQUIRED",
+    "subsequent_owner_decision": {
+      "date_atlantic": "2026-12-14",
+      "status": "OWNER_ACCEPTED_BOUNDED_CLOSEOUT",
+      "scope": "Selected computational-economics exercise at measured range and evidence custody closeout."
+    },
+    "source_claim_dispositions": {
+      "bounded_pass": 9,
+      "continuity_fail": 1,
+      "not_established": 6
+    },
+    "qualification_ceiling": "Selected bounded measured exercise; full M04 technical qualification not asserted."
+  },
+  "schema": "EHCO_RR_PUBLIC_COMPLEXITY_RESULT_V1",
+  "measurement_conditions": {
+    "local_runs": 4,
+    "cloud_runs": 3,
+    "pairs_per_condition_per_run": 3,
+    "workload": "synthetic independent-obligation reference fixture",
+    "cpu_reduction": "pooled median CPU time within host class",
+    "wall_speedup": "median of run-level median ratios",
+    "allocation": "Python tracemalloc peak allocation",
+    "container_cpu": 1,
+    "container_memory_mib": 512,
+    "network": "none",
+    "read_only": true,
+    "live_volume_mounts": false,
+    "hardware_normalized": false
+  },
+  "source_measurement_sha256": [
+    "4cee0a6bb9565a569b6978c1152d45c8cbb7b805fad6d5a0c00e144d22f95989",
+    "7ae871f0fc05ae1d05347aab9895943d9b5cddd9e64522488ad3e39ae46d9185",
+    "2ae25657b2755d407842d31305a7750528072aef5f0f1f5a70610a1fe3ba2ddf"
+  ]
+}

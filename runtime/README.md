@@ -30,6 +30,10 @@ The public repository publishes a **public-safe Full Flex record**, the accepted
 
 The Full Flex evidence route binds the accepted Runtime posture to established Docker portability, physical local Runtime operation, Dashboard/bridge/worker relationships, persistent Runtime/proof/data surfaces, networking, hardened image identity, operating independence, engineering-scale Runtime characterization, Range Reactor qualification/performance, public claim relationships, and artifact integrity.
 
+## Operational performance and computational economics
+
+The [December 14, 2026 operational-performance record](../evidence/runtime/operational-performance/v1/README.md) documents the owner-accepted bounded exercise, including verified reads, governed completion and withholding, authorization renewal observations and derived resource-price scenarios. Full Flex retains its separate accepted Runtime evidence identity.
+
 ## Historical evidence lineage
 
 The [Public Evidence Companion Packets 00–08](../evidence/public-evidence-companion/v1/) remain immutable historical/event-time evidence. They preserve the bounded propositions and observations recorded at their event time.

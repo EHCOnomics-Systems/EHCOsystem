@@ -1,0 +1,34 @@
+{
+  "schema": "EHCO_LM_PUBLIC_MACHINE_QUALIFICATION_SUPPLEMENT_V1",
+  "status": "SELECTED_EVIDENCE_PROJECTION",
+  "evidence_class": "ACCEPTED_BOUNDED_MACHINE_QUALIFICATION_PUBLIC_SAFE_PROJECTION",
+  "qualification_date": "2026-10-21",
+  "revision": "LM-R036",
+  "source_acceptance": "OWNER_SOURCE_ACCEPTED_AND_MERGED",
+  "architecture": "DETERMINISTIC_COMPUTATIONAL_LANGUAGE / SINGLE_PATH / ZERO_WEIGHT_ONLY / ZERO WEIGHTS TRAINED",
+  "selected_machine_suites": [
+    {
+      "name": "integration",
+      "passed": 14,
+      "total": 14
+    },
+    {
+      "name": "inherited qualification",
+      "passed": 58,
+      "total": 58
+    },
+    {
+      "name": "control gates",
+      "passed": 49,
+      "total": 49
+    },
+    {
+      "name": "sustained machine construction qualification",
+      "passed": 93,
+      "total": 93
+    }
+  ],
+  "source_record_git_blob_sha1": "f34db298f24173bfae8ac24f067806e3144fa7fe",
+  "qualification_control_git_blob_sha1": "7d0c91f217e819c44bacfebf61e70247f86b8cc7",
+  "limits": "Distinct suite denominators; no pooled count. Historical exact source qualification; owner-human unscripted/statistical maturity, frontier benchmark superiority, production artifact status, Dashboard and Runtime participation require their own evidence."
+}
