@@ -50,6 +50,8 @@ The [Deterministic Capability Demonstration](DETERMINISTIC-CAPABILITY-DEMONSTRAT
 
 The [October 21, 2026 accepted machine qualification](evidence/machine-qualification-v1/README.md) records the LM-R036 selected sustained machine-construction suite at **93/93**, with separate integration, inherited qualification and control suites. That dated source evidence retains its own scope, separate from human/statistical conversational maturity and later artifact or Runtime participation evidence.
 
+The [selected estate supplement](../evidence/estate/qualification-v1/README.md#native-computational-language-and-reasoning) adds later accepted zero-weight source capability, separate source qualification and security remediation, and the December 12 isolated native-language interface measurement. These do not change the identity of the accepted released artifact or establish general conversational accuracy.
+
 ## EHCOsystem relationship
 
 The Language Model supplies deterministic computational language as a **downstream governed component** of EHCOsystem. **Instantiated AI** remains the architectural category, and **EHCO AI-OS** remains the Tier One Runtime identity. The component's role is complementary to Range Reactor reasoning/range computation, governed retrieval/evidence, and the other technologies in the EHCOsystem estate.

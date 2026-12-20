@@ -35,6 +35,7 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
         'RUNTIME-PERFORMANCE-20261214': ('evidence/runtime/operational-performance/v1', 'EHCO_RUNTIME_PUBLIC_OPERATIONAL_PERFORMANCE_V1', '2026-12-14'),
         'LM-R036-MACHINE-20261021': ('language-model/evidence/machine-qualification-v1', 'EHCO_LM_PUBLIC_MACHINE_QUALIFICATION_SUPPLEMENT_V1', '2026-10-21'),
         'DEVELOPMENT-CONTROL-20261128': ('evidence/research/development-control/v1', 'EHCO_DEVELOPMENT_CONTROL_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-11-28'),
+        'ESTATE-QUALIFICATION-20261219': ('evidence/estate/qualification-v1', 'EHCO_ESTATE_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-12-19'),
     }
     supplements = registry.get("dated_evidence_supplements", [])
     if not isinstance(supplements, list) or not all(isinstance(s, dict) for s in supplements):
@@ -77,6 +78,9 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
                         provenance = record.get("provenance", {})
                         checked(provenance.get("measurement_date") == date, f"Supplement measurement date mismatch: {relative}")
                         checked(provenance.get("subsequent_owner_decision", {}).get("status") == "OWNER_ACCEPTED_BOUNDED_CLOSEOUT", f"Supplement bounded acceptance mismatch: {relative}")
+                    elif identity == "ESTATE-QUALIFICATION-20261219":
+                        checked(record.get("coverage_cutoff_date") == date, f"Estate supplement cutoff mismatch: {relative}")
+                        checked(record.get("evidence_class") == "MIXED_BOUNDED_RETAINED_ESTATE_EVIDENCE", f"Estate supplement evidence class mismatch: {relative}")
                     else:
                         checked(record.get("qualification_date") == date, f"Supplement qualification date mismatch: {relative}")
                         checked(record.get("source_acceptance") == "OWNER_SOURCE_ACCEPTED_AND_MERGED", f"Supplement source acceptance mismatch: {relative}")

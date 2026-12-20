@@ -54,9 +54,13 @@ Its selected physical matched A/B result records **14.304307x wall-clock improve
 - [Public Capability Snapshot v1](../range-reactor/evidence/public-capability-snapshot-v1/README.md)
 - [Operational Closure Evidence v1](../range-reactor/evidence/operational-closure-v1/README.md)
 
+### EHCO Anchor — governed evidence preparation and custody
+
+EHCO Anchor establishes customer-local source custody, version and currentness accountability, deterministic evidence derivatives, portable accounted-evidence bundles and integrity checkpoints. Its accepted source and service-packaging work establish a governed evidence preparation and handoff capability; Anchor does not confer Runtime authority.
+
 ### EHCO RAG — governed retrieval and evidence
 
-EHCO RAG owns governed retrieval, context, source custody, provenance, evidence services, contracts, stores, service architecture, verification strategy, and release planning. Its accepted controlled baseline remains part of the shared component spine.
+EHCO RAG supplies governed retrieval and answer-evidence services. Its accepted implementation resolves retrieval intent and scope, checks authorization before retrieval, ranks and reconciles results deterministically while preserving provenance, constructs answers from sealed admitted evidence, reconstructs citations against their exact targets, and explicitly withholds when applicable authorization, currentness, integrity or evidence conditions are not satisfied. Twenty-three accepted controls establish the selected source/control coverage, not twenty-three independent live workloads.
 
 ### EHCO Prime — relationship continuity and coordination
 
@@ -65,6 +69,10 @@ EHCO Prime provides persistent individual-facing relationship continuity, intent
 ### EHCO Agent Connect — registry, discovery, and routing coordination
 
 EHCO Agent Connect provides registry, discovery, compatibility analysis, candidate routing, health observation, and route evidence.
+
+### Shared assurance and evidence custody
+
+Offline structural assurance and non-Runtime evidence custody support bounded review, integrity and controlled qualification. Neither confers Runtime authority. See [selected assurance and custody results](../evidence/estate/qualification-v1/README.md#runtime-portability-and-assurance).
 
 ## Governed research and foundation estates
 
@@ -80,17 +88,21 @@ The downstream governed application estate includes:
 - **EHCO Energy** — deterministic facility-power, energy, overhead, and cost intelligence;
 - **Noble Law** — matter-scoped legal decision support, source/citation processing, provenance, and controlled adoption workflows;
 - **EHCO War Room** — strategy, simulation, leadership development, coaching, collaboration, and learning;
-- **HTPI** — Human Trafficking Prevention Intelligence with survivor-sensitive evidence, privacy, human review, and controlled referral/coordination architecture;
-- **EHCO Project Construct** — construction, infrastructure, project, and built-asset intelligence;
+- **HTPI** — proposed Human Trafficking Prevention Intelligence architecture with survivor-sensitive evidence, privacy, human review, and controlled referral/coordination;
+- **EHCO Project Construct** — design-stage construction, infrastructure, project, and built-asset intelligence;
 - **EHCO Luminis** — governed media applications with schema-bound records and deterministic content identity;
-- **EHCO Nexus** — governed commercial relationship and operations intelligence; and
+- **EHCO Nexus** — governed commercial relationship and operations intelligence, including project-scoped persistence, permission handling, evidence references and idempotency; and
 - **EHCO Permit Trace** — deterministic permit-domain intelligence with revision custody, source-bound observations, rules, findings, review, persistence, replay, APIs, and container source.
+
+A bounded safety-domain application also establishes deterministic synthetic workflow and source-archive capability. The [selected domain application results](../evidence/estate/qualification-v1/README.md#domain-application-evidence) distinguish accepted source, qualification, fixture and archive accomplishments from proposed or deployed applications.
 
 ## Architectural relationship
 
 EHCOsystem deliberately keeps component capability, artifact/release state, service/application realization, deployment, Runtime participation, and Tier Three projection as separate dimensions. Strong maturity in one dimension is preserved without being flattened by the status of another.
 
 Downstream components contribute specialized computation. **EHCO AI-OS remains the Tier One Runtime identity**, and **`INSTANTIATED_EHCO_RUNTIME` remains the owner of Tier One Runtime authority and Runtime state**.
+
+The [selected technology-estate qualifications and results](../evidence/estate/qualification-v1/README.md) provide the retained evidence for these capabilities, including the [established integrated relationships](ecosystem-components-and-participation.md#established-computational-relationships), rather than implying all components have the same lifecycle or operating status.
 
 ## Public review
 

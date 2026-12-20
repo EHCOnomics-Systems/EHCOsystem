@@ -80,6 +80,7 @@ Its accepted selected matched A/B result records:
 
 ### Other shared components
 
+- **EHCO Anchor** — customer-local source and currentness accountability, deterministic evidence preparation, integrity and governed handoff.
 - **EHCO RAG** — governed retrieval, context, source custody, provenance, and evidence services.
 - **EHCO Prime** — relationship continuity, intent clarification, bounded capability coordination, and individual-facing explanation.
 - **EHCO Agent Connect** — registry, discovery, compatibility analysis, candidate routing, health observation, and route evidence.

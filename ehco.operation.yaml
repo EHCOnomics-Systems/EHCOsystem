@@ -5,22 +5,19 @@ protocol_reference:
   profile_version: 1.0.0
   protocol_version: 1.0.0
 repository: EHCOnomics-Systems/EHCOsystem
-governed_object: EHCOSYSTEM_SOW010_WORKSTREAM_O_PUBLIC_DISTRIBUTION_V1
+governed_object: EHCOSYSTEM_SOW010_WORKSTREAM_O_O10S1_PUBLIC_EVIDENCE_V1
 source_owner:
   repository: EHCOnomics-Systems/EHCOsystem
-  revision: 150d7111b648f64993d88836b16f66f1b22f41a0
+  revision: 2081506957d426518150bb02c1c70af5600ae3e7
   repository_manifest_path: ehco.repository.yaml
   controlling_source_reference: OWNER_SELECTED_PUBLIC_LAUNCH_SCOPE
 selection:
   selected_by: Edward Henry
   selection_class: EXPLICIT_OWNER_DIRECTION
   durable_reference: |-
-    Edward Henry directed continuation of the previously described exact owner acceptance, merge, canonical-main verification and O-10 closeout after the qualified PR #74 and successful gate run were presented on December 19, 2026. The selected scope is EHCO-PUB-SOW-010 Workstream O-10, public evidence and provenance benchmark only.
-    Exact reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb is qualified by the EHCO Assistant Operation Gate (run 50562895650), Validate public repository (run 50562895321), and CodeQL (run 50562895556). The qualified object set is limited to the 23 paths declared below. The original two PUBLISH commits and all evidence identities are preserved.
-    This ACCEPT transition changes only ehco.operation.yaml relative to the reviewed PUBLISH head. It does not recreate the accepted Public Launch Baseline v1 receipt, assert independent certification, or create Runtime, deployment, release, authority, standing, admission or participation effects. No automatic successor.
+    Edward Henry selected the finite O-10-S1 supplement within existing SOW-010 Workstream O on December 19, 2026, directed continuation using existing evidence and GitHub, and clarified that only necessary missing representations and dependent bindings are selected. Prepare and qualify one bounded public-evidence candidate. Preserve accepted evidence identities, original conditions, protected implementation and existing verification. Stop before Source ACCEPT, Ready or merge.
     OPERATION_STABLE_ENVELOPE_CHANGE=true
-    SOURCE_MAIN=150d7111b648f64993d88836b16f66f1b22f41a0
-    REVIEWED_PUBLISH_HEAD=9d95ac960ce4d553c7c605a47735257ba534e9eb
+    SOURCE_MAIN=2081506957d426518150bb02c1c70af5600ae3e7
     PUBLIC_LAUNCH_BASELINE_ACCEPTANCE=true
     BASELINE_ACCEPTED_REVISION=666634a271b2254fdefa8076dcb8f960ff2e9e4b
     PROVIDER_TAG_NAME=v1.0.0-public
@@ -31,45 +28,36 @@ selection:
     C1D_EXTERNAL_REPRODUCTION_CLASS=OPTIONAL_SUPPLEMENTAL_EVIDENCE
     INDEPENDENT_CERTIFICATION_CLAIMED=false
     AUTOMATIC_SUCCESSOR=false
-    NEW_PATH:evidence/research/development-control/v1/PUBLIC_RESULT.json
-    NEW_PATH:evidence/research/development-control/v1/README.md
-    NEW_PATH:evidence/runtime/operational-performance/v1/PUBLIC_RESULT.json
-    NEW_PATH:evidence/runtime/operational-performance/v1/README.md
-    NEW_PATH:language-model/evidence/machine-qualification-v1/PUBLIC_RESULT.json
-    NEW_PATH:language-model/evidence/machine-qualification-v1/README.md
-    NEW_PATH:range-reactor/evidence/complexity-v1/PUBLIC_RESULT.json
-    NEW_PATH:range-reactor/evidence/complexity-v1/README.md
-  source_base_revision: 150d7111b648f64993d88836b16f66f1b22f41a0
-  expected_reviewed_head_revision: 9d95ac960ce4d553c7c605a47735257ba534e9eb
+    NEW_REMOTE_OBJECT:new-branch:workstream-o/o10s1-public-evidence-20261219
+    NEW_PATH:evidence/estate/qualification-v1/PUBLIC_RESULT.json
+    NEW_PATH:evidence/estate/qualification-v1/README.md
+  source_base_revision: 2081506957d426518150bb02c1c70af5600ae3e7
+  expected_reviewed_head_revision: NOT_APPLICABLE_UNTIL_ACCEPT
 control_anchor: AGENTS.md
 status_owner_path: ehco.operation.yaml
 accepted_standing: 52/53
 active_operation:
-  operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-PUBLIC-DISTRIBUTION-001
+  operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-O10S1-PUBLIC-EVIDENCE-001
   state: ACTIVE
-  authorization_mode: ACCEPT
-  bounded_outcome: Accept and merge only the exact qualified PR #74 O-10 public evidence candidate, verify canonical main and record closure of the selected O-10 publication scope in the existing owning master without expanding Workstream O or selecting a successor.
+  authorization_mode: PUBLISH
+  bounded_outcome: Qualify one selected whole-estate public evidence supplement using existing retained evidence and public verification, then return the exact candidate for owner Source ACCEPT.
   remaining_bounded_work:
-    - Verify this ACCEPT transition changes only ehco.operation.yaml relative to reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb.
-    - Require the EHCO Assistant Operation Gate, Validate public repository, and CodeQL to succeed on the exact operation-record-only ACCEPT head.
-    - Mark PR #74 ready only after exact-head qualification succeeds and the pull request still resolves to the declared 23-path object set based on canonical main 150d7111b648f64993d88836b16f66f1b22f41a0.
-    - Merge PR #74 only using the exact qualified ACCEPT head and read back the resulting canonical main revision and changed paths.
-    - Verify the public evidence routes, exact retained evidence and dependent verifier bindings, accepted baseline receipt, tag and registered release identity.
-    - Stop the repository ACCEPT transition after canonical-main readback. Record only the selected O-10 publication completion in its existing owning record; no successor is selected.
+    - Reuse the prepared consolidated result and reader summary, adding only the two declared new public evidence files and necessary existing routes and bindings.
+    - Preserve the accepted baseline, claim and evidence identities, measurement populations, disclosure boundaries and protected implementation.
+    - Complete equivalent fail-closed exact-payload pre-provider disclosure scanning before any public GitHub object is created.
+    - Establish one draft pull request on the exact declared candidate tree and canonical source base, then read back and qualify through existing canonical and required provider checks.
+    - Return for explicit owner Source ACCEPT; do not mark ready or merge under this PUBLISH record.
   interaction_seams:
-    - The owner-selected O-10 benchmark owns public purpose, selected evidence and effect ceiling.
-    - Exact reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb owns the qualified repository candidate bytes.
-    - GitHub owns PR #74 lifecycle and canonical main identity.
-    - Existing public claim registry, child validators, verifier discovery manifest and baseline discovery digest retain their exact qualified bindings.
-    - Owning technical evidence retains technical-effect authority and original evidence identities.
+    - The selected O-10-S1 scope owns the public purpose, frozen evidence selection and effect ceiling.
+    - Canonical public main owns repository source identity; retained owning evidence owns technical results and acceptance.
+    - Existing claim registry and validator bind the supplement; refresh only dependent discovery and active baseline discovery digest.
     - INSTANTIATED_EHCO_RUNTIME retains Tier One Runtime authority and Runtime state.
   non_overlap:
-    - No modification of accepted baseline receipt, proof or comparison bytes, stable repository identity, tag or provider release.
-    - No new computational experiment, qualification program, evidence repository or verification entrypoint.
-    - No proprietary implementation source, protected topology, private custody routing or credentials.
-    - No independent certification, universal superiority, industry or regulatory recognition claim.
-    - No Runtime, deployment, authority, standing, admission, participation or release effect.
-    - No automatic successor or closure of unselected Workstream O work.
+    - No new SOW, technical experiment, computational qualification, development or verification entrypoint.
+    - No modification of accepted baseline receipt, proof/comparison bytes, prior evidence, accepted release checkpoint or standing.
+    - No proprietary implementation, private topology, protected routing, credentials or privileged endpoints.
+    - No independent certification, universal superiority, deployment, authority, Runtime, standing or release effect.
+    - No automatic successor or Workstream O closure.
   automatic_successor: PROHIBITED
   successor_operation: NOT_SELECTED
 execution_continuity:
@@ -84,44 +72,41 @@ execution_continuity:
   local_override: MAY_TIGHTEN_NOT_WEAKEN
 scope:
   permitted_paths:
-  - PROVENANCE.md
-  - PUBLIC_LAUNCH_BASELINE.json
-  - README.md
-  - VERIFY.md
-  - assurance/ECOSYSTEM-CLAIM-EVIDENCE-MATRIX.md
-  - assurance/PUBLIC-CLAIM-REGISTRY.json
-  - ehco.operation.yaml
-  - evidence/README.md
-  - evidence/research/development-control/v1/PUBLIC_RESULT.json
-  - evidence/research/development-control/v1/README.md
-  - evidence/runtime/operational-performance/v1/PUBLIC_RESULT.json
-  - evidence/runtime/operational-performance/v1/README.md
-  - language-model/README.md
-  - language-model/evidence/machine-qualification-v1/PUBLIC_RESULT.json
-  - language-model/evidence/machine-qualification-v1/README.md
-  - range-reactor/README.md
-  - range-reactor/evidence/complexity-v1/PUBLIC_RESULT.json
-  - range-reactor/evidence/complexity-v1/README.md
-  - releases/PUBLIC-RELEASE-REGISTER.md
-  - runtime/README.md
-  - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
-  - verification/validate_public_claim_registry.py
-  - verification/validate_public_lm_test_snapshot.py
+    - PUBLIC_LAUNCH_BASELINE.json
+    - README.md
+    - architecture/EHCO-TECHNOLOGY-ESTATE.md
+    - architecture/ecosystem-components-and-participation.md
+    - assurance/ECOSYSTEM-CLAIM-EVIDENCE-MATRIX.md
+    - assurance/PUBLIC-CLAIM-REGISTRY.json
+    - ehco.operation.yaml
+    - evidence/README.md
+    - evidence/estate/qualification-v1/PUBLIC_RESULT.json
+    - evidence/estate/qualification-v1/README.md
+    - language-model/README.md
+    - range-reactor/README.md
+    - runtime/README.md
+    - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
+    - verification/validate_public_claim_registry.py
   controlled_paths:
-  - ehco.operation.yaml
-  - assurance/PUBLIC-CLAIM-REGISTRY.json
-  - verification/validate_public_claim_registry.py
-  - verification/validate_public_lm_test_snapshot.py
-  - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
-  - PUBLIC_LAUNCH_BASELINE.json
+    - PUBLIC_LAUNCH_BASELINE.json
+    - assurance/PUBLIC-CLAIM-REGISTRY.json
+    - ehco.operation.yaml
+    - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
+    - verification/validate_public_claim_registry.py
   prohibited_paths:
-  - ehco.repository.yaml
-  - EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json
-  - CITATION.cff
-  - proof/public-kernel/v1/**
-  - comparison/c1b/v1/**
-  - architecture/**
-  - .github/**
+    - ehco.repository.yaml
+    - EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json
+    - CITATION.cff
+    - proof/public-kernel/v1/**
+    - comparison/c1b/v1/**
+    - evidence/public-evidence-companion/**
+    - evidence/runtime/full-flex/**
+    - evidence/runtime/operational-performance/**
+    - evidence/research/development-control/**
+    - language-model/evidence/**
+    - range-reactor/evidence/**
+    - architecture/diagrams/**
+    - .github/**
 change_control:
   control_change_declared: true
   delete_or_move_authorized: false
@@ -129,24 +114,24 @@ change_control:
     - read_source
     - compare_source
     - audit
+    - propose
+    - create_file
     - update_file
     - run_checks
   local_actions_prohibited:
-    - propose
-    - create_file
     - move_file
     - delete_file
     - generate_artifact
   remote_actions_authorized:
-    - mark_pull_request_ready_for_review
-    - merge_pull_request
-    - record_owner_acceptance
-  remote_actions_prohibited:
     - create_branch
     - commit
     - push
     - open_draft_pull_request
     - update_draft_pull_request
+  remote_actions_prohibited:
+    - mark_pull_request_ready_for_review
+    - merge_pull_request
+    - record_owner_acceptance
     - close_operation
     - activate_selected_successor
     - modify_repository_settings
@@ -168,30 +153,27 @@ effects:
   external_effect: NONE
 bridge:
   applicability: NOT_APPLICABLE_NON_PARTICIPANT
-  non_applicability_reason: Repository source acceptance does not establish Tier One Runtime participation.
+  non_applicability_reason: Public evidence supplementation does not establish Tier One Runtime participation.
   direct_invocation: PROHIBITED
   runtime_admission_status: NOT_ESTABLISHED
   participation_binding_status: NOT_ESTABLISHED
   canonical_runtime_receipt_status: NOT_ESTABLISHED
 evidence:
-  evidence_class: OWNER_ACCEPTANCE_RECORD
+  evidence_class: REPOSITORY_SOURCE_AND_DIFF_VALIDATION
   required_checks:
-    - Exact reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb passed the EHCO Assistant Operation Gate, Validate public repository, and CodeQL before this ACCEPT transition.
-    - The ACCEPT transition changes only ehco.operation.yaml relative to the reviewed PUBLISH head.
-    - The exact ACCEPT head must pass the EHCO Assistant Operation Gate, Validate public repository, and CodeQL before PR #74 is marked ready or merged.
-    - PR #74 must remain based on canonical main 150d7111b648f64993d88836b16f66f1b22f41a0 and contain only the declared 23-path O-10 candidate object set.
-    - Canonical main readback must preserve exact evidence artifacts, existing verification bindings, accepted baseline receipt, tag, release and standing 52/53.
+    - Exact selected changed paths and public-safe evidence identities preserved.
+    - Existing ten canonical public validators and required provider checks pass on the exact candidate.
+    - Exact pre-provider confidentiality qualification of new bytes, paths, message, ref and narrative before provider write.
+    - Accepted baseline receipt, original evidence, immutable release checkpoint and standing 52/53 unchanged.
   proves:
-    - Successful ACCEPT-head qualification and exact-head merge establish source acceptance of the bounded O-10 repository candidate only.
-    - Canonical-main readback establishes the merged public repository source and exact evidence and verification bindings only.
-    - This source acceptance does not establish a new technical qualification, external corroboration, Runtime, deployment, release, authority, admission or participation effect.
+    - Repository validation qualifies public representation and evidence bindings only.
+    - Provider readback establishes actual candidate identity and draft PR state.
   evidence_not_created:
-    - New Public Launch Baseline v1 acceptance receipt
-    - Independent external reproduction, certification or endorsement receipt
-    - Website or social-provider publication receipt
-    - New Runtime, deployment, authority, standing, admission, participation or release state
-    - Automatic successor or closure of unselected work
+    - New computational qualification or independent replication
+    - Owner Source ACCEPT or final merge
+    - Runtime, deployment, authority, standing, release or certification effect
+    - Automatic successor or Workstream O closure
 stop_condition:
-  - Stop on unresolved exact-head qualification failure, candidate drift, base drift, undeclared changed path, disclosure conflict or merge conflict.
-  - Stop this repository ACCEPT transition after exact-head merge and canonical-main readback. Record O-10 closure only in the existing owner-selected scope record after verified publication.
-  - Do not deploy, invoke Runtime, mutate authority or standing, publish proprietary source, assert external recognition, or activate a successor automatically.
+  - Stop on unresolved disclosure, authority, exact source, base drift or provider qualification conflict.
+  - Stop at the exact qualified PUBLISH candidate for explicit owner Source ACCEPT.
+  - Do not alter technical-effect ownership or expand the selected O-10-S1 scope.

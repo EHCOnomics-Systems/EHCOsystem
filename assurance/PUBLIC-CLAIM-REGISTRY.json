@@ -41,7 +41,12 @@
       "public_statement": "EHCO AI-OS is the realized Tier One Runtime of EHCOsystem with accepted standing 52/53.",
       "maturity": "REALIZED / COMPLETE_IN_ACCEPTED_SCOPE",
       "evidence_class": "controlled architecture + accepted standing projection",
-      "public_references": ["runtime/README.md", "evidence/runtime/full-flex/v1/README.md", "README.md", "architecture/EHCO-TECHNOLOGY-ESTATE.md"],
+      "public_references": [
+        "runtime/README.md",
+        "evidence/runtime/full-flex/v1/README.md",
+        "README.md",
+        "architecture/EHCO-TECHNOLOGY-ESTATE.md"
+      ],
       "verification_method": "Begin with the accepted Full Flex Runtime evidence route, then inspect the public architecture and claim mapping.",
       "disclosure_ceiling": "Tier One system identity and accepted standing representation; Runtime-state propositions remain owned by INSTANTIATED_EHCO_RUNTIME and applicable owning Runtime evidence.",
       "status": "ESTABLISHED"
@@ -51,7 +56,11 @@
       "public_statement": "The accepted EHCO AI-OS Runtime baseline is REALIZED / COMPLETE_IN_ACCEPTED_SCOPE at standing 52/53.",
       "maturity": "REALIZED / COMPLETE_IN_ACCEPTED_SCOPE",
       "evidence_class": "controlled architecture + accepted standing projection",
-      "public_references": ["runtime/README.md", "evidence/runtime/full-flex/v1/README.md", "architecture/EHCO-AI-OS-SYSTEM-CARD.md"],
+      "public_references": [
+        "runtime/README.md",
+        "evidence/runtime/full-flex/v1/README.md",
+        "architecture/EHCO-AI-OS-SYSTEM-CARD.md"
+      ],
       "verification_method": "Inspect the accepted Runtime evidence route and accepted public architecture.",
       "disclosure_ceiling": "Accepted baseline maturity and standing representation; Runtime authority and Runtime state remain owned by INSTANTIATED_EHCO_RUNTIME.",
       "status": "ESTABLISHED"
@@ -61,7 +70,11 @@
       "public_statement": "EHCO_DOCKER_PORTABILITY is the PRIMARY_ACCESSIBLE_RUNTIME_PROJECTION and the fully containerized, deployment-ready portable delivery form of the established hardened EHCO AI-OS Runtime/root-image lineage.",
       "maturity": "ESTABLISHED / DEPLOYMENT_READY / LOCAL_RELAUNCH_EVIDENCED",
       "evidence_class": "controlled architecture + accepted Docker/host execution evidence",
-      "public_references": ["runtime/README.md", "evidence/runtime/full-flex/v1/README.md", "architecture/EHCO-TECHNOLOGY-ESTATE.md"],
+      "public_references": [
+        "runtime/README.md",
+        "evidence/runtime/full-flex/v1/README.md",
+        "architecture/EHCO-TECHNOLOGY-ESTATE.md"
+      ],
       "verification_method": "Inspect the accepted Full Flex public-safe Runtime record and technical diligence route.",
       "disclosure_ceiling": "Portable delivery form and deployment-readiness representation for the established hardened Runtime launch lineage.",
       "status": "ESTABLISHED"
@@ -71,7 +84,11 @@
       "public_statement": "EHCO AI-OS has physically operated as a self-hosted local Docker Runtime with Dashboard, Runtime bridge, worker service, Docker networking, persistent Runtime/proof/data surfaces, health behavior and hardened image identity.",
       "maturity": "PHYSICALLY_OBSERVED_LOCAL_OPERATION",
       "evidence_class": "accepted Docker/host execution evidence",
-      "public_references": ["runtime/README.md", "evidence/runtime/full-flex/v1/README.md", "architecture/EHCO-AI-OS-SYSTEM-CARD.md"],
+      "public_references": [
+        "runtime/README.md",
+        "evidence/runtime/full-flex/v1/README.md",
+        "architecture/EHCO-AI-OS-SYSTEM-CARD.md"
+      ],
       "verification_method": "Inspect the Full Flex public-safe record and technical diligence route.",
       "disclosure_ceiling": "Established self-hosted local Docker operating posture and service/persistence relationships; this event-time evidence does not by itself assert a later Runtime-state observation.",
       "status": "ESTABLISHED"
@@ -81,7 +98,11 @@
       "public_statement": "EHCO Language Model is a mature deterministic computational-language system built as DETERMINISTIC_COMPUTATIONAL_LANGUAGE / SINGLE_PATH / EXPLICIT_EHCO_COMPUTATION / ZERO_WEIGHT_ONLY / ZERO WEIGHTS TRAINED.",
       "maturity": "MATURE_DETERMINISTIC_COMPONENT",
       "evidence_class": "accepted component source, qualification and public-safe evidence",
-      "public_references": ["language-model/README.md", "language-model/evidence/public-test-snapshot-v1/README.md", "language-model/DETERMINISTIC-CAPABILITY-DEMONSTRATION.md"],
+      "public_references": [
+        "language-model/README.md",
+        "language-model/evidence/public-test-snapshot-v1/README.md",
+        "language-model/DETERMINISTIC-CAPABILITY-DEMONSTRATION.md"
+      ],
       "verification_method": "Inspect the component record, public snapshot and deterministic capability demonstration.",
       "disclosure_ceiling": "Component capability and accepted lifecycle representation; Tier One Runtime participation is a separately owned evidence dimension and is not asserted here.",
       "status": "ESTABLISHED"
@@ -91,7 +112,10 @@
       "public_statement": "EHCO Language Model has deep final capability/source closure, a qualified and released immutable component artifact, and governed staging execution and verification established in their applicable evidence classes.",
       "maturity": "CAPABILITY_SOURCE_CLOSED / ARTIFACT_QUALIFIED_RELEASED / STAGING_VERIFIED",
       "evidence_class": "accepted component lifecycle and technical evidence",
-      "public_references": ["language-model/README.md", "architecture/EHCO-TECHNOLOGY-ESTATE.md"],
+      "public_references": [
+        "language-model/README.md",
+        "architecture/EHCO-TECHNOLOGY-ESTATE.md"
+      ],
       "verification_method": "Use the public component record for the public-safe maturity statement; exact lifecycle effects remain owned by their accepted technical evidence.",
       "disclosure_ceiling": "Established component capability/source, artifact qualification/release and governed staging verification; production deployment and Tier One Runtime participation are separate dimensions.",
       "status": "ESTABLISHED"
@@ -101,7 +125,11 @@
       "public_statement": "EHCO Range Reactor is a mature deterministic proof-carrying implication, reachability, range and reasoning system.",
       "maturity": "MATURE_ESTABLISHED_SYSTEM_CAPABILITY",
       "evidence_class": "governed architecture + accepted qualification evidence",
-      "public_references": ["range-reactor/README.md", "range-reactor/evidence/public-capability-snapshot-v1/README.md", "range-reactor/evidence/operational-closure-v1/README.md"],
+      "public_references": [
+        "range-reactor/README.md",
+        "range-reactor/evidence/public-capability-snapshot-v1/README.md",
+        "range-reactor/evidence/operational-closure-v1/README.md"
+      ],
       "verification_method": "Inspect the component route, public capability snapshot and public-safe operational-closure result.",
       "disclosure_ceiling": "Deterministic Range Reactor capability and selected public qualification evidence; Tier One Runtime participation is not implied by component maturity.",
       "status": "ESTABLISHED"
@@ -111,7 +139,11 @@
       "public_statement": "Range Reactor matched exploration-time A/B evidence on the selected benchmark recorded 14.304307x wall-clock improvement, 14.208722x CPU-time improvement, 94.755854% Python peak-allocation reduction, 96.729688% state-work reduction and 90.184049% transition-work reduction while preserving all 720 histories.",
       "maturity": "ACCEPTED_MATCHED_AB_OPERATIONAL_CLOSURE_EVIDENCE",
       "evidence_class": "accepted physical Docker/Linux matched-workload benchmark evidence",
-      "public_references": ["range-reactor/evidence/operational-closure-v1/README.md", "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json", "range-reactor/README.md"],
+      "public_references": [
+        "range-reactor/evidence/operational-closure-v1/README.md",
+        "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json",
+        "range-reactor/README.md"
+      ],
       "verification_method": "Run verification/validate_public_range_reactor_operational_closure.py and inspect the public-safe result.",
       "disclosure_ceiling": "Selected matched benchmark only; 2 warm-up pairs and 10 measured pairs; memory is Python tracemalloc peak allocation.",
       "status": "ESTABLISHED"
@@ -121,7 +153,11 @@
       "public_statement": "Range Reactor selected semantic-closure corpus completed 82 passed and 0 failed with deterministic replay and bounded semantic-preservation evidence for the selected corpus.",
       "maturity": "COMPLETE_FOR_SELECTED_RANGE_REACTOR_V1_SCOPE",
       "evidence_class": "accepted deterministic selected-corpus semantic closure evidence",
-      "public_references": ["range-reactor/evidence/operational-closure-v1/README.md", "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json", "range-reactor/README.md"],
+      "public_references": [
+        "range-reactor/evidence/operational-closure-v1/README.md",
+        "range-reactor/evidence/operational-closure-v1/PUBLIC_RESULT.json",
+        "range-reactor/README.md"
+      ],
       "verification_method": "Run verification/validate_public_range_reactor_operational_closure.py and inspect the selected-corpus scope and deterministic replay digest.",
       "disclosure_ceiling": "Selected semantic closure corpus.",
       "status": "ESTABLISHED"
@@ -195,7 +231,24 @@
           "sha256": "6ba514dd957749b9721fb518e57a635cea41382c4b6da054b9f91cb53af45c49"
         }
       ]
+    },
+    {
+      "supplement_id": "ESTATE-QUALIFICATION-20261219",
+      "evidence_date": "2026-12-19",
+      "public_statement": "Selected bounded technology-estate capability, source qualification, measured component results, governed evidence and reasoning relationships, artifact lifecycle, historical operation, research and application evidence. Date denotes coverage cutoff, not a shared qualification date.",
+      "evidence_class": "MIXED_BOUNDED_RETAINED_ESTATE_EVIDENCE",
+      "record_schema": "EHCO_ESTATE_PUBLIC_QUALIFICATION_SUPPLEMENT_V1",
+      "artifacts": [
+        {
+          "path": "evidence/estate/qualification-v1/README.md",
+          "sha256": "56f09097bc2d50ccda2dd521d42f5958bc775e1b1b2f6f427d6b73381399db57"
+        },
+        {
+          "path": "evidence/estate/qualification-v1/PUBLIC_RESULT.json",
+          "sha256": "26da61a3fd5aa29b291c81a68ed1811d8622b9260bf8729bb30063b8adce30ce"
+        }
+      ]
     }
   ],
-  "dated_evidence_supplements_semantics": "Dated supplements preserve their source qualification and measurement boundaries; baseline registry identity and original claims are unchanged. Repository verification establishes public artifact integrity, not new workload execution or Runtime authority."
+  "dated_evidence_supplements_semantics": "Dated supplements preserve their source qualification and measurement boundaries; baseline registry identity and original claims are unchanged. Repository verification establishes public artifact integrity, not new workload execution or Runtime authority. The estate supplement uses a coverage cutoff rather than a shared execution date and preserves separate evidence classes, populations and limits."
 }
