@@ -8,36 +8,39 @@ repository: EHCOnomics-Systems/EHCOsystem
 governed_object: EHCOSYSTEM_SOW010_WORKSTREAM_O_PUBLIC_DISTRIBUTION_V1
 source_owner:
   repository: EHCOnomics-Systems/EHCOsystem
-  revision: 34a12c9408c04338a551a72bb7d00f9e98592fa3
+  revision: 150d7111b648f64993d88836b16f66f1b22f41a0
   repository_manifest_path: ehco.repository.yaml
   controlling_source_reference: OWNER_SELECTED_PUBLIC_LAUNCH_SCOPE
 selection:
   selected_by: Edward Henry
   selection_class: EXPLICIT_OWNER_DIRECTION
   durable_reference: |-
-    Edward Henry explicitly selected continuation into EHCO-PUB-SOW-010 Workstream O and the dependent repair, qualification, and merge of PR #72 without weakening the public verifier or reopening accepted proof/acceptance artifacts.
-    Exact reviewed PUBLISH head 9a7735e208b8a03de08f1f40379f8a207ba4fa2d is qualified by the EHCO Assistant Operation Gate, Validate public repository, and CodeQL on the exact candidate. The qualified object set is limited to ehco.operation.yaml, verification/validate_public_launch_candidate.py, verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json, and PUBLIC_LAUNCH_BASELINE.json.
-    The validator-recognition repair explicitly recognizes EHCOSYSTEM-SOW010-WORKSTREAM-O-PUBLIC-DISTRIBUTION-001; the launch-validator blob binding is a6ee1906b79cfde1a1bf5e2f617e9dc0e86624a9; the verifier-discovery manifest SHA-256 is 0f9c0189d2d5c3f6bbf7daf3403b5893579f27131beaf052a85a2f2549414dab and is bound by PUBLIC_LAUNCH_BASELINE.json.
-    This ACCEPT transition accepts only the exact qualified PR #72 repository candidate. It does not close Workstream O, activate Workstream P, reopen or recreate the accepted Public Launch Baseline v1 acceptance receipt, create external certification/corroboration, or create Runtime, deployment, release, authority, standing, admission, or participation effects.
+    Edward Henry directed continuation of the previously described exact owner acceptance, merge, canonical-main verification and O-10 closeout after the qualified PR #74 and successful gate run were presented on December 19, 2026. The selected scope is EHCO-PUB-SOW-010 Workstream O-10, public evidence and provenance benchmark only.
+    Exact reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb is qualified by the EHCO Assistant Operation Gate (run 50562895650), Validate public repository (run 50562895321), and CodeQL (run 50562895556). The qualified object set is limited to the 23 paths declared below. The original two PUBLISH commits and all evidence identities are preserved.
+    This ACCEPT transition changes only ehco.operation.yaml relative to the reviewed PUBLISH head. It does not recreate the accepted Public Launch Baseline v1 receipt, assert independent certification, or create Runtime, deployment, release, authority, standing, admission or participation effects. No automatic successor.
     OPERATION_STABLE_ENVELOPE_CHANGE=true
-    SOURCE_MAIN=34a12c9408c04338a551a72bb7d00f9e98592fa3
-    REVIEWED_PUBLISH_HEAD=9a7735e208b8a03de08f1f40379f8a207ba4fa2d
+    SOURCE_MAIN=150d7111b648f64993d88836b16f66f1b22f41a0
+    REVIEWED_PUBLISH_HEAD=9d95ac960ce4d553c7c605a47735257ba534e9eb
     PUBLIC_LAUNCH_BASELINE_ACCEPTANCE=true
     BASELINE_ACCEPTED_REVISION=666634a271b2254fdefa8076dcb8f960ff2e9e4b
     PROVIDER_TAG_NAME=v1.0.0-public
     PROVIDER_RELEASE_ID=388874688
     INSTANTIATED_AI_CATEGORY_PRIMARY=true
     EHCOSYSTEM_REFERENCE_IMPLEMENTATION_RELATIONSHIP=true
-    CONSEQUENTIAL_INTELLIGENCE_CATEGORY_NAME=false
     C1D_EXTERNAL_REPRODUCTION_STATUS=NOT_ESTABLISHED
     C1D_EXTERNAL_REPRODUCTION_CLASS=OPTIONAL_SUPPLEMENTAL_EVIDENCE
-    C1D_ABSENCE_BLOCKS_PROMOTION=false
     INDEPENDENT_CERTIFICATION_CLAIMED=false
-    WORKSTREAM_O_EXTERNAL_DISTRIBUTION_SELECTED=true
-    WORKSTREAM_O_VALIDATOR_RECOGNITION_REPAIR_SELECTED=true
     AUTOMATIC_SUCCESSOR=false
-  source_base_revision: 34a12c9408c04338a551a72bb7d00f9e98592fa3
-  expected_reviewed_head_revision: 9a7735e208b8a03de08f1f40379f8a207ba4fa2d
+    NEW_PATH:evidence/research/development-control/v1/PUBLIC_RESULT.json
+    NEW_PATH:evidence/research/development-control/v1/README.md
+    NEW_PATH:evidence/runtime/operational-performance/v1/PUBLIC_RESULT.json
+    NEW_PATH:evidence/runtime/operational-performance/v1/README.md
+    NEW_PATH:language-model/evidence/machine-qualification-v1/PUBLIC_RESULT.json
+    NEW_PATH:language-model/evidence/machine-qualification-v1/README.md
+    NEW_PATH:range-reactor/evidence/complexity-v1/PUBLIC_RESULT.json
+    NEW_PATH:range-reactor/evidence/complexity-v1/README.md
+  source_base_revision: 150d7111b648f64993d88836b16f66f1b22f41a0
+  expected_reviewed_head_revision: 9d95ac960ce4d553c7c605a47735257ba534e9eb
 control_anchor: AGENTS.md
 status_owner_path: ehco.operation.yaml
 accepted_standing: 52/53
@@ -45,33 +48,28 @@ active_operation:
   operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-PUBLIC-DISTRIBUTION-001
   state: ACTIVE
   authorization_mode: ACCEPT
-  bounded_outcome: Accept and merge only the exact qualified PR #72 Workstream O repository candidate, verify the resulting canonical-main source state, and preserve the still-active Workstream O provider-publication/distribution work without activating Workstream P or creating any Runtime, deployment, release, authority, standing, admission, participation, certification, or proprietary-source-transfer effect.
+  bounded_outcome: Accept and merge only the exact qualified PR #74 O-10 public evidence candidate, verify canonical main and record closure of the selected O-10 publication scope in the existing owning master without expanding Workstream O or selecting a successor.
   remaining_bounded_work:
-    - Verify this ACCEPT transition changes only ehco.operation.yaml relative to reviewed PUBLISH head 9a7735e208b8a03de08f1f40379f8a207ba4fa2d.
+    - Verify this ACCEPT transition changes only ehco.operation.yaml relative to reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb.
     - Require the EHCO Assistant Operation Gate, Validate public repository, and CodeQL to succeed on the exact operation-record-only ACCEPT head.
-    - Mark PR #72 ready only after those exact-head checks succeed and the pull request still resolves to the qualified Workstream O object set based on canonical main 34a12c9408c04338a551a72bb7d00f9e98592fa3.
-    - Merge PR #72 only using the exact qualified ACCEPT head and read back the resulting canonical main revision and changed paths.
-    - Verify canonical main retains explicit Workstream O validator recognition, verifier-manifest child-validator blob binding a6ee1906b79cfde1a1bf5e2f617e9dc0e86624a9, and discovery-manifest SHA-256 binding 0f9c0189d2d5c3f6bbf7daf3403b5893579f27131beaf052a85a2f2549414dab.
-    - Preserve the accepted Public Launch Baseline v1 identity, acceptance receipt, v1.0.0-public tag, Release ID 388874688, and 52/53 standing unchanged.
-    - Stop the repository ACCEPT transition after canonical-main readback. Workstream O publication/distribution remains the selected active workstream and Workstream P remains unselected.
+    - Mark PR #74 ready only after exact-head qualification succeeds and the pull request still resolves to the declared 23-path object set based on canonical main 150d7111b648f64993d88836b16f66f1b22f41a0.
+    - Merge PR #74 only using the exact qualified ACCEPT head and read back the resulting canonical main revision and changed paths.
+    - Verify the public evidence routes, exact retained evidence and dependent verifier bindings, accepted baseline receipt, tag and registered release identity.
+    - Stop the repository ACCEPT transition after canonical-main readback. Record only the selected O-10 publication completion in its existing owning record; no successor is selected.
   interaction_seams:
-    - Drive-owned EHCO-PUB-SOW-010 owns Workstream O purpose, selected channels, effect ceiling, and the Instantiated AI first-contact/public-distribution requirements.
-    - Exact reviewed PUBLISH head 9a7735e208b8a03de08f1f40379f8a207ba4fa2d owns the qualified repository candidate bytes for this acceptance transition.
-    - GitHub owns PR #72 lifecycle and canonical main identity.
-    - verification/validate_public_launch_candidate.py owns the SOW-10 launch-binding recognition set; verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json owns the verifier child-validator blob binding; PUBLIC_LAUNCH_BASELINE.json owns the current discovery-manifest digest binding.
-    - EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json remains prohibited and unchanged; it retains accepted-baseline receipt meaning.
-    - Owning technical evidence retains technical-effect authority; this source acceptance does not create Runtime or provider-publication evidence.
+    - The owner-selected O-10 benchmark owns public purpose, selected evidence and effect ceiling.
+    - Exact reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb owns the qualified repository candidate bytes.
+    - GitHub owns PR #74 lifecycle and canonical main identity.
+    - Existing public claim registry, child validators, verifier discovery manifest and baseline discovery digest retain their exact qualified bindings.
+    - Owning technical evidence retains technical-effect authority and original evidence identities.
     - INSTANTIATED_EHCO_RUNTIME retains Tier One Runtime authority and Runtime state.
   non_overlap:
-    - No mutation to ehco.repository.yaml or EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json.
-    - No movement, deletion, overwrite, or recreation of tag v1.0.0-public or Release ID 388874688.
-    - No semantic mutation to accepted Baseline v1 identity, proof identities, result identities, provider checkpoint, publication date, standing, or evidence ceilings.
-    - No proprietary implementation source, private repository/source topology, private control routing, credentials, privileged endpoints, or protected infrastructure publication.
-    - No representation that EHCOsystem is open source.
-    - No independent third-party certification, external corroboration, industry recognition, regulatory recognition, or standards-body recognition claim absent separately established evidence.
-    - No standing change from 52/53.
-    - No Runtime, deployment, production, authority, admission, participation, or release effect.
-    - No Workstream O closure and no automatic activation of Workstream P or another successor in this repository acceptance transition.
+    - No modification of accepted baseline receipt, proof or comparison bytes, stable repository identity, tag or provider release.
+    - No new computational experiment, qualification program, evidence repository or verification entrypoint.
+    - No proprietary implementation source, protected topology, private custody routing or credentials.
+    - No independent certification, universal superiority, industry or regulatory recognition claim.
+    - No Runtime, deployment, authority, standing, admission, participation or release effect.
+    - No automatic successor or closure of unselected Workstream O work.
   automatic_successor: PROHIBITED
   successor_operation: NOT_SELECTED
 execution_continuity:
@@ -86,26 +84,44 @@ execution_continuity:
   local_override: MAY_TIGHTEN_NOT_WEAKEN
 scope:
   permitted_paths:
-    - ehco.operation.yaml
-    - verification/validate_public_launch_candidate.py
-    - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
-    - PUBLIC_LAUNCH_BASELINE.json
+  - PROVENANCE.md
+  - PUBLIC_LAUNCH_BASELINE.json
+  - README.md
+  - VERIFY.md
+  - assurance/ECOSYSTEM-CLAIM-EVIDENCE-MATRIX.md
+  - assurance/PUBLIC-CLAIM-REGISTRY.json
+  - ehco.operation.yaml
+  - evidence/README.md
+  - evidence/research/development-control/v1/PUBLIC_RESULT.json
+  - evidence/research/development-control/v1/README.md
+  - evidence/runtime/operational-performance/v1/PUBLIC_RESULT.json
+  - evidence/runtime/operational-performance/v1/README.md
+  - language-model/README.md
+  - language-model/evidence/machine-qualification-v1/PUBLIC_RESULT.json
+  - language-model/evidence/machine-qualification-v1/README.md
+  - range-reactor/README.md
+  - range-reactor/evidence/complexity-v1/PUBLIC_RESULT.json
+  - range-reactor/evidence/complexity-v1/README.md
+  - releases/PUBLIC-RELEASE-REGISTER.md
+  - runtime/README.md
+  - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
+  - verification/validate_public_claim_registry.py
+  - verification/validate_public_lm_test_snapshot.py
   controlled_paths:
-    - ehco.operation.yaml
-    - verification/validate_public_launch_candidate.py
-    - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
-    - PUBLIC_LAUNCH_BASELINE.json
+  - ehco.operation.yaml
+  - assurance/PUBLIC-CLAIM-REGISTRY.json
+  - verification/validate_public_claim_registry.py
+  - verification/validate_public_lm_test_snapshot.py
+  - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
+  - PUBLIC_LAUNCH_BASELINE.json
   prohibited_paths:
-    - ehco.repository.yaml
-    - EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json
-    - CITATION.cff
-    - proof/public-kernel/v1/**
-    - comparison/c1b/v1/**
-    - architecture/**
-    - evidence/**
-    - language-model/**
-    - range-reactor/**
-    - runtime/**
+  - ehco.repository.yaml
+  - EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json
+  - CITATION.cff
+  - proof/public-kernel/v1/**
+  - comparison/c1b/v1/**
+  - architecture/**
+  - .github/**
 change_control:
   control_change_declared: true
   delete_or_move_authorized: false
@@ -152,7 +168,7 @@ effects:
   external_effect: NONE
 bridge:
   applicability: NOT_APPLICABLE_NON_PARTICIPANT
-  non_applicability_reason: Repository acceptance of the Workstream O source candidate does not establish Tier One Runtime participation.
+  non_applicability_reason: Repository source acceptance does not establish Tier One Runtime participation.
   direct_invocation: PROHIBITED
   runtime_admission_status: NOT_ESTABLISHED
   participation_binding_status: NOT_ESTABLISHED
@@ -160,25 +176,22 @@ bridge:
 evidence:
   evidence_class: OWNER_ACCEPTANCE_RECORD
   required_checks:
-    - Exact reviewed PUBLISH head 9a7735e208b8a03de08f1f40379f8a207ba4fa2d passed the EHCO Assistant Operation Gate, Validate public repository, and CodeQL before this ACCEPT transition.
+    - Exact reviewed PUBLISH head 9d95ac960ce4d553c7c605a47735257ba534e9eb passed the EHCO Assistant Operation Gate, Validate public repository, and CodeQL before this ACCEPT transition.
     - The ACCEPT transition changes only ehco.operation.yaml relative to the reviewed PUBLISH head.
-    - The exact ACCEPT head must pass the EHCO Assistant Operation Gate, Validate public repository, and CodeQL before PR #72 is marked ready or merged.
-    - PR #72 must remain based on canonical main 34a12c9408c04338a551a72bb7d00f9e98592fa3 and contain only the declared Workstream O candidate object set.
-    - Canonical main readback after merge must retain the validator recognition and exact dependent hash bindings while the accepted baseline receipt remains unchanged.
-    - Accepted numerical standing remains 52/53.
+    - The exact ACCEPT head must pass the EHCO Assistant Operation Gate, Validate public repository, and CodeQL before PR #74 is marked ready or merged.
+    - PR #74 must remain based on canonical main 150d7111b648f64993d88836b16f66f1b22f41a0 and contain only the declared 23-path O-10 candidate object set.
+    - Canonical main readback must preserve exact evidence artifacts, existing verification bindings, accepted baseline receipt, tag, release and standing 52/53.
   proves:
-    - Successful ACCEPT-head qualification and exact-head merge establish source acceptance of the bounded Workstream O repository candidate only.
-    - Canonical-main readback establishes only the merged repository source state and exact validator/hash-chain bindings in Git.
-    - This acceptance does not establish website, LinkedIn, outreach, provider publication, Runtime, deployment, release, authority, admission, participation, certification, external corroboration, or Workstream O closure.
+    - Successful ACCEPT-head qualification and exact-head merge establish source acceptance of the bounded O-10 repository candidate only.
+    - Canonical-main readback establishes the merged public repository source and exact evidence and verification bindings only.
+    - This source acceptance does not establish a new technical qualification, external corroboration, Runtime, deployment, release, authority, admission or participation effect.
   evidence_not_created:
     - New Public Launch Baseline v1 acceptance receipt
-    - Independent external reproduction receipt
-    - Independent certification or third-party endorsement
+    - Independent external reproduction, certification or endorsement receipt
     - Website or social-provider publication receipt
-    - New Runtime, deployment, authority, standing, admission, participation, or release state
-    - PUBLIC_PROOF_DISCOVERY_PARTICIPATION_LOOP_ESTABLISHED
-    - Workstream P activation or any automatic successor
+    - New Runtime, deployment, authority, standing, admission, participation or release state
+    - Automatic successor or closure of unselected work
 stop_condition:
-  - Stop this repository ACCEPT transition on any exact-head qualification failure, candidate drift, base drift, undeclared changed path, or merge conflict that cannot be corrected within the selected scope.
-  - After exact-head merge and canonical-main readback establish the bounded repository source acceptance, stop the ACCEPT transition; Workstream O provider publication/distribution remains active under the owner-selected SOW and Workstream P remains unselected.
-  - Do not deploy, invoke Runtime, mutate authority or standing, publish proprietary implementation source, create certification/recognition claims, close Workstream O, or activate a successor automatically.
+  - Stop on unresolved exact-head qualification failure, candidate drift, base drift, undeclared changed path, disclosure conflict or merge conflict.
+  - Stop this repository ACCEPT transition after exact-head merge and canonical-main readback. Record O-10 closure only in the existing owner-selected scope record after verified publication.
+  - Do not deploy, invoke Runtime, mutate authority or standing, publish proprietary source, assert external recognition, or activate a successor automatically.

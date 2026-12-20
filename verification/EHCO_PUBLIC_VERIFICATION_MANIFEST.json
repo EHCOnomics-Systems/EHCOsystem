@@ -17,7 +17,7 @@
       {
         "id": "PUBLIC_CLAIM_REGISTRY",
         "path": "verification/validate_public_claim_registry.py",
-        "git_blob_sha": "017aa3bd8c007fbd13378a5a1d7639529ed0fbbd"
+        "git_blob_sha": "a44263d7e8d9e43b059d222017d41cac4eb80a43"
       },
       {
         "id": "PUBLIC_PROOF_KERNEL",
@@ -32,7 +32,7 @@
       {
         "id": "LANGUAGE_MODEL_PUBLIC_SNAPSHOT",
         "path": "verification/validate_public_lm_test_snapshot.py",
-        "git_blob_sha": "a4029620683491604baa8c7aaead6bc7fb722917"
+        "git_blob_sha": "64e47969f5a328826fed391dfd9fce710243fdad"
       },
       {
         "id": "RANGE_REACTOR_CAPABILITY_SNAPSHOT",

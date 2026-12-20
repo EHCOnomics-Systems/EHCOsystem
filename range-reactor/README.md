@@ -43,6 +43,10 @@ The selected semantic-closure corpus records **82 passed / 0 failed** with deter
 
 The benchmark and semantic corpus define the scope of those measured results. Range Reactor's mature component capability is broader than one benchmark, while the numerical measurements remain attached to the selected workload that produced them.
 
+## Cross-environment computational results
+
+The [December 14, 2026 matched complexity record](evidence/complexity-v1/README.md) reports 63 matched measurement pairs across local and cloud execution. Selected five-obligation exploration reduced 326 states to 32 with all 120 histories preserved; measured CPU reductions were 81.70% locally and 81.24% in cloud execution. Measurement conditions, the adverse initial three-obligation observation and derived CPU-only economics remain attached to that workload. The earlier operational-closure evidence retains its own identity.
+
 ## Public evidence
 
 - **[Operational Closure Evidence v1](evidence/operational-closure-v1/README.md)** — the selected matched A/B result, selected semantic closure, public-safe integrity hashes, and accepted container/service qualification summary.

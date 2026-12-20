@@ -59,6 +59,17 @@ This is a repository-registered release identity. It does not by itself establis
 | Canonical Public Claim Registry | PRESENT_IN_REVISION | `assurance/PUBLIC-CLAIM-REGISTRY.json` | Machine-readable public claims |
 | Public validation | PRESENT_IN_REVISION | `verification/` | Exact-revision public repository qualification |
 
+## Dated evidence supplements
+
+| Artifact | Canonical path | Evidence class |
+|---|---|---|
+| Range Reactor cross-environment results | `range-reactor/evidence/complexity-v1/` | Selected measured and derived component results, December 14, 2026 |
+| Runtime operational performance | `evidence/runtime/operational-performance/v1/` | Selected operational observations and derived resource economics, December 14, 2026 |
+| Language Model machine qualification | `language-model/evidence/machine-qualification-v1/` | Accepted dated source qualification, October 21, 2026 |
+| Development-control research qualification | `evidence/research/development-control/v1/` | Bounded local reference and accepted source qualification, November 2026 |
+
+These supplements retain their individual evidence identities; their public artifact SHA-256 bindings are in the canonical claim registry. They do not replace the registered baseline release identity.
+
 ## Historical evidence package identity
 
 The canonical dossier retains SHA-256:

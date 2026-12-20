@@ -126,5 +126,76 @@
       "disclosure_ceiling": "Selected semantic closure corpus.",
       "status": "ESTABLISHED"
     }
-  ]
+  ],
+  "dated_evidence_supplements": [
+    {
+      "supplement_id": "RR-COMPLEXITY-20261214",
+      "evidence_date": "2026-12-14",
+      "public_statement": "63 matched component pairs preserve the selected oracle projection and history counts; selected workload measurements and derived CPU-only economics.",
+      "evidence_class": "MEASURED_AND_DERIVED_BOUNDED_COMPONENT_RESULTS",
+      "record_schema": "EHCO_RR_PUBLIC_COMPLEXITY_RESULT_V1",
+      "artifacts": [
+        {
+          "path": "range-reactor/evidence/complexity-v1/README.md",
+          "sha256": "dba1f9e5d61314ff2be9d39cee540df35f8a99675fc2ecb59910783216c8235c"
+        },
+        {
+          "path": "range-reactor/evidence/complexity-v1/PUBLIC_RESULT.json",
+          "sha256": "3253fa98408d2e94328c444fde5df8976765af2485344810ce38e85cde3a7d62"
+        }
+      ]
+    },
+    {
+      "supplement_id": "RUNTIME-PERFORMANCE-20261214",
+      "evidence_date": "2026-12-14",
+      "public_statement": "360 verified reads in matched resource-accounting windows; separate fixed-rate and permission fixture observations, governed completion and withholding, renewal observations and derived tariff scenarios.",
+      "evidence_class": "MEASURED_AND_DERIVED_BOUNDED_OPERATIONAL_RESULTS",
+      "record_schema": "EHCO_RUNTIME_PUBLIC_OPERATIONAL_PERFORMANCE_V1",
+      "artifacts": [
+        {
+          "path": "evidence/runtime/operational-performance/v1/README.md",
+          "sha256": "89ad0f9636a0da4677b344c582ec5b8e54dd6cda9f5826d96b9e5a1c4be6443f"
+        },
+        {
+          "path": "evidence/runtime/operational-performance/v1/PUBLIC_RESULT.json",
+          "sha256": "16c867cf5e7145ced679d758c9a2359c9d0d84aebbbf593ef674cd917cb72302"
+        }
+      ]
+    },
+    {
+      "supplement_id": "LM-R036-MACHINE-20261021",
+      "evidence_date": "2026-10-21",
+      "public_statement": "93/93 selected sustained machine-construction qualification; three distinct additional selected suites. Historical accepted source qualification.",
+      "evidence_class": "ACCEPTED_BOUNDED_MACHINE_QUALIFICATION",
+      "record_schema": "EHCO_LM_PUBLIC_MACHINE_QUALIFICATION_SUPPLEMENT_V1",
+      "artifacts": [
+        {
+          "path": "language-model/evidence/machine-qualification-v1/README.md",
+          "sha256": "8321cab7470a58ee654c41b2a14e2186c6f573f149dc4d3e72a051a530d4758c"
+        },
+        {
+          "path": "language-model/evidence/machine-qualification-v1/PUBLIC_RESULT.json",
+          "sha256": "20b5b14d848a3c54ae3d524aac5d40da6a1fbcdd8da2145bf60a05c8bbbb63e8"
+        }
+      ]
+    },
+    {
+      "supplement_id": "DEVELOPMENT-CONTROL-20261128",
+      "evidence_date": "2026-11-28",
+      "public_statement": "Matched bounded local reference matrix improved from 598/1029 to 1029/1029 correct dispositions; 431 false qualifications eliminated, 517 correct positives preserved.",
+      "evidence_class": "BOUNDED_LOCAL_REFERENCE_AND_ACCEPTED_SOURCE_QUALIFICATION",
+      "record_schema": "EHCO_DEVELOPMENT_CONTROL_PUBLIC_QUALIFICATION_SUPPLEMENT_V1",
+      "artifacts": [
+        {
+          "path": "evidence/research/development-control/v1/README.md",
+          "sha256": "5e640d6bd0305da6fdc480b4659f9cf5aeee59de05e06982f5fc5a47e911ae95"
+        },
+        {
+          "path": "evidence/research/development-control/v1/PUBLIC_RESULT.json",
+          "sha256": "6ba514dd957749b9721fb518e57a635cea41382c4b6da054b9f91cb53af45c49"
+        }
+      ]
+    }
+  ],
+  "dated_evidence_supplements_semantics": "Dated supplements preserve their source qualification and measurement boundaries; baseline registry identity and original claims are unchanged. Repository verification establishes public artifact integrity, not new workload execution or Runtime authority."
 }

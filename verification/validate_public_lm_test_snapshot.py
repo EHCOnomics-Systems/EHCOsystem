@@ -91,7 +91,7 @@ def validate_public_boundary_and_demonstration() -> None:
         "mature deterministic computational-language system",
         "DETERMINISTIC_COMPUTATIONAL_LANGUAGE / SINGLE_PATH / EXPLICIT_EHCO_COMPUTATION / ZERO_WEIGHT_ONLY / ZERO WEIGHTS TRAINED",
         "deep final capability/source closure established",
-        "built, qualified, and released",
+        "immutable component artifact was **qualified and released under governed custody**",
         "governed staging execution and verification",
         "DETERMINISTIC-CAPABILITY-DEMONSTRATION.md",
     ):

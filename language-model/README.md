@@ -38,7 +38,7 @@ The accepted component includes deterministic capability across:
 
 ## Established maturity
 
-The Language Model has **deep final capability/source closure established**. Its immutable component artifact has been **built, qualified, and released under governed custody**, and **governed staging execution and verification of that released artifact are established** in their applicable evidence classes.
+The Language Model has **deep final capability/source closure established** within its accepted scope. The accepted immutable component artifact was **qualified and released under governed custody**, and **governed staging execution and verification of that released artifact are established** at its recorded identity.
 
 Those accomplishments are separate lifecycle dimensions and are stated at their established maturity. Production deployment and Tier One Runtime participation remain separately owned evidence dimensions; they do not reduce the maturity already established for component capability, source closure, artifact qualification/release, or staging verification.
 
@@ -47,6 +47,8 @@ Those accomplishments are separate lifecycle dimensions and are stated at their 
 The [Language Model Public Test Snapshot v1](evidence/public-test-snapshot-v1/README.md) publishes **seven exact synthetic fixture artifacts covering 62 cases**, expected dispositions, artifact identity/provenance, a qualification-test index, and validation tooling.
 
 The [Deterministic Capability Demonstration](DETERMINISTIC-CAPABILITY-DEMONSTRATION.md) turns that accepted evidence into a concise reader-facing demonstration across composition, context/reference, ambiguity, Language Math, whole-path failure-frontier behavior, deterministic replay, round-trip preservation, and service-boundary equivalence.
+
+The [October 21, 2026 accepted machine qualification](evidence/machine-qualification-v1/README.md) records the LM-R036 selected sustained machine-construction suite at **93/93**, with separate integration, inherited qualification and control suites. That dated source evidence retains its own scope, separate from human/statistical conversational maturity and later artifact or Runtime participation evidence.
 
 ## EHCOsystem relationship
 

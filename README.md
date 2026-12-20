@@ -15,7 +15,7 @@ Consequential intelligence should carry a proof burden proportional to the conse
 - **[Reader reference](reference/Home.md)**
 - **[Citation metadata](CITATION.cff)**
 
-> **Launch state:** **Public Launch Baseline v1 is accepted.** Its provider checkpoint is tag `v1.0.0-public`, resolving to exact revision `666634a271b2254fdefa8076dcb8f960ff2e9e4b`, with GitHub Release ID `388874688`; authoritative acceptance state is carried by [`EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json`](EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json) on canonical `main`. The repository publishes a clean-environment reproduction procedure for optional external corroboration. Baseline v1 does not include a third-party reproduction receipt, so EHCOnomics makes no claim of third-party certification or external corroboration. That separate evidence class is supplemental, not an unresolved technical-validation, launch-acceptance, Runtime, standing, or promotion requirement.
+> **Launch state:** **Public Launch Baseline v1 is accepted.** Its provider checkpoint is tag `v1.0.0-public`, resolving to exact revision `666634a271b2254fdefa8076dcb8f960ff2e9e4b`, with GitHub Release ID `388874688`; authoritative acceptance state is carried by [`EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json`](EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json) on canonical `main`. The repository publishes a clean-environment reproduction procedure for optional external corroboration. Baseline v1 records independent external reproduction as a separate optional supplemental evidence class; third-party certification is not claimed.
 
 ## What EHCOsystem is
 
@@ -50,13 +50,13 @@ Accepted technical evidence establishes physical self-hosted local Docker operat
 
 ### EHCO Language Model
 
-The **EHCO Language Model** is a mature deterministic computational-language system built as:
+The **EHCO Language Model** is a mature deterministic computational-language system governed by:
 
 > **DETERMINISTIC_COMPUTATIONAL_LANGUAGE / SINGLE_PATH / EXPLICIT_EHCO_COMPUTATION / ZERO_WEIGHT_ONLY / ZERO WEIGHTS TRAINED**
 
 Its established capability includes lexical/morphological computation, syntax and semantic composition, context/reference, ambiguity preservation, typed withholding, deterministic Language Math, replay, semantic preservation, explicit failure-frontier handling, and deterministic service-boundary behavior.
 
-Deep final capability/source closure is established. Its immutable component artifact has been built, qualified, and released, and governed staging execution and verification of that released artifact are established in their applicable evidence classes.
+Deep final capability/source closure is established in the accepted scope. The accepted immutable component artifact, its qualification and release, and governed staging execution and verification remain established at their recorded identities. Later source qualifications and artifact lifecycle evidence retain their own dates and scope.
 
 **[See the Language Model →](language-model/README.md)**  
 **[Open the Deterministic Capability Demonstration →](language-model/DETERMINISTIC-CAPABILITY-DEMONSTRATION.md)**
@@ -112,6 +112,10 @@ Public evidence follows the technology it supports:
 - **Machine-readable claims:** [Canonical Public Claim Registry](assurance/PUBLIC-CLAIM-REGISTRY.json)
 
 The Full Flex public route preserves the accepted packet identity and receipt through a public-safe record; internal source-routing metadata remains outside the public repository.
+
+## Testing and Results
+
+The [public evidence landing page](evidence/README.md#testing-and-results) presents dated computational results, operational observations, derived resource economics and accepted qualification records. It also provides the route for [research and technical partnership](evidence/README.md#research-and-technical-partnership).
 
 ## Verify
 

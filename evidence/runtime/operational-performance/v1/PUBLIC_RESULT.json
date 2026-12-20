@@ -1,0 +1,184 @@
+{
+  "status": "SELECTED_EVIDENCE_PROJECTION",
+  "source_claims": [
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09"
+  ],
+  "source_ledger_sha256": "b9f771ddcba1f33e38b34520ed3640f4b51ca2a91579a0137f20a03d624f9545",
+  "measured": {
+    "verified_reads": 360,
+    "active_windows": 2,
+    "seconds_per_window_approx": 45,
+    "cgroups_measured": 12,
+    "cgroups_selected": 13,
+    "active_mean_cores": [
+      0.990317475468843,
+      1.0379723895731872
+    ],
+    "active_mean_memory_GB": [
+      0.5465750649787127,
+      0.553137360660711
+    ],
+    "control_mean_cores": [
+      0.6998745474458467,
+      0.7073293426966594
+    ],
+    "control_mean_memory_GB": [
+      0.5547305585114697,
+      0.5471628524538645
+    ],
+    "governed_attempts": 3,
+    "verified_completions": 2,
+    "withheld": 1,
+    "all_attempts_cpu_s": 106.41536599999999,
+    "renewal_samples": 121,
+    "renewal_pass": 112,
+    "renewal_withheld": 9,
+    "renewals": 3,
+    "matched_windows": [
+      {
+        "condition": "control_1",
+        "cpu_core_seconds": 33.389371,
+        "sampled_decimal_GB_seconds": 26.442720776524176,
+        "mean_cpu_cores": 0.6998745474458467,
+        "mean_sampled_decimal_GB": 0.5547305585114697,
+        "verified_reads": 0,
+        "workload_seconds": 45.00473950000014
+      },
+      {
+        "condition": "active_1",
+        "cpu_core_seconds": 46.493201,
+        "sampled_decimal_GB_seconds": 25.649138157913264,
+        "mean_cpu_cores": 0.990317475468843,
+        "mean_sampled_decimal_GB": 0.5465750649787127,
+        "verified_reads": 180,
+        "workload_seconds": 45.007833199983
+      },
+      {
+        "condition": "control_2",
+        "cpu_core_seconds": 33.453813,
+        "sampled_decimal_GB_seconds": 25.900344048120424,
+        "mean_cpu_cores": 0.7073293426966594,
+        "mean_sampled_decimal_GB": 0.5471628524538645,
+        "verified_reads": 0,
+        "workload_seconds": 45.001345600001514
+      },
+      {
+        "condition": "active_2",
+        "cpu_core_seconds": 49.550104,
+        "sampled_decimal_GB_seconds": 26.442582168697776,
+        "mean_cpu_cores": 1.0379723895731872,
+        "mean_sampled_decimal_GB": 0.553137360660711,
+        "verified_reads": 180,
+        "workload_seconds": 45.005535100004636
+      }
+    ],
+    "authorization_continuity_disposition": "FAIL_UNINTERRUPTED_CURRENTNESS; FAIL_CLOSED_WITHHOLDING_OBSERVED",
+    "fixed_rate_read_diagnostic": {
+      "offered": 192,
+      "verified": 192,
+      "trials": 6,
+      "seconds_per_trial": 8,
+      "offered_rates_per_second": [
+        2,
+        6
+      ],
+      "trials_per_rate": 3,
+      "scope": "one existing authorized principal; unchanged semantic result; short diagnostic, not capacity or soak",
+      "source_sha256": "903bfe3e5864e2db1b5abf917baa824e498bbf3009b5df9a85dd9ca890648856"
+    },
+    "isolated_permission_fixture": {
+      "checks_passed": 17,
+      "checks_total": 17,
+      "fixture_principals": 10,
+      "permission_decisions_verified": 100,
+      "bounded_grants": 20,
+      "revocations": 20,
+      "audit_rows": 40,
+      "scope": "isolated fixture, not live independently authenticated sessions",
+      "source_sha256": "5497943f836195bf76ffdab9e2ff89dd3d5565ccd924504f3749408d42e1527b"
+    }
+  },
+  "derived_USD": {
+    "pooled_per_1000_reads": 0.0026157980375207013,
+    "projected_million_reads": 2.6157980375207015,
+    "two_cgroup_per_1000_reads": 0.0008128682242342085,
+    "per_verified_completion": 0.0004893570929270639,
+    "730h_control": [
+      19.80568874238065,
+      19.880298980840344
+    ],
+    "730h_active": [
+      25.61318140446447,
+      26.645990464803432
+    ],
+    "730h_maintenance_overlapping": 7.377460049873065,
+    "tariff_reference": "Railway public resource tariff",
+    "tariff_date": "2026-12-14",
+    "vcpu_minute": 0.000463,
+    "decimal_GB_minute": 0.000231,
+    "formula": "(CPU core-seconds * 0.000463 + sampled decimal GB-seconds * 0.000231) / 60",
+    "730h_scenario_hours": 730,
+    "per_1000_active_window_1": 0.002541787312729441,
+    "per_1000_active_window_2": 0.0026898087623119615,
+    "classification": "DERIVED_RESOURCE_PRICE_SCENARIOS"
+  },
+  "internal_offline_recomputation": {
+    "receipts": 26,
+    "unique_records": 103
+  },
+  "scope": "Dashboard excluded; background and instrumentation included; separate coverage groups not additive; external model charges unknown; withholding reason unrecorded for third governed attempt; no uninterrupted continuity or capacity ceiling established.",
+  "schema": "EHCO_RUNTIME_PUBLIC_OPERATIONAL_PERFORMANCE_V1",
+  "provenance": {
+    "measurement_date": "2026-12-14",
+    "source_ledger_sha256": "b9f771ddcba1f33e38b34520ed3640f4b51ca2a91579a0137f20a03d624f9545",
+    "source_dossier_sha256": "864f71829f2def8b6617f2303d6ef2d2286404db93672171c33f9b684ff95a0b",
+    "recomputation_sha256": "ab5090af772a6b6ec5d48ea90594bf988fa25352aaebc5adb4838a10cfbeb502",
+    "internal_offline_recomputation": {
+      "status": "PASS",
+      "receipts": 26,
+      "unique_records": 103
+    },
+    "historical_source_status": "BOUNDED_OWNER_REVIEW_REQUIRED",
+    "subsequent_owner_decision": {
+      "date_atlantic": "2026-12-14",
+      "status": "OWNER_ACCEPTED_BOUNDED_CLOSEOUT",
+      "scope": "Selected computational-economics exercise at measured range and evidence custody closeout."
+    },
+    "source_claim_dispositions": {
+      "bounded_pass": 9,
+      "continuity_fail": 1,
+      "not_established": 6
+    },
+    "qualification_ceiling": "Selected bounded measured exercise; full M04 technical qualification not asserted."
+  },
+  "source_measurement_sha256": {
+    "matched_windows": [
+      "7499ed1a28da45cb4af32b2d2bc1ef5f1a5d8c64d02a49a6b75b236663bd7b24",
+      "20f4048a74f71a6384474cb65991c4ab01df3caae1f6f63b38117a714a27deeb"
+    ],
+    "earlier_two_cgroup": "86b6c8b877ace48a6740bfb2b305c395d08840b73e4ac192775dc9a0461244a7",
+    "governed_and_renewal": [
+      "25021f4dfc77c3b504d1b83745d324ac6dd35f68ef46db0e3d259fb1ad2849d4",
+      "8c2d37502d364ba93789c4a110fe53a6ead5e8e997008f89819dcf19396c8f39",
+      "7a3abc4c87bbde33bad82a8249b2a38f1b48cc22956edac8d9119f27ed5f2e3c"
+    ],
+    "maintenance": "726f67b5a4bb3fd78e70b1e76e40541abaf35a69e9b8f8223fd07581a46a5a7e"
+  },
+  "controlled_diligence": {
+    "C10": "External model telemetry and native withholding; equivalent task substitution not established."
+  },
+  "interpretation_boundaries": {
+    "C11": "Independent replication, minimum profile, marginal environment cost and density not established.",
+    "C12": "Independent authenticated population, mixed capacity and saturation not established.",
+    "C13": "Equivalent full-task baseline, model substitution and labour productivity not established.",
+    "C14": "Energy, actual bills, complete storage/network and sustainable delivery cost not established.",
+    "C15": "Full continuity, recovery, production isolation/security under mixed strain and 39 prior uncertain invocations remain unresolved.",
+    "C16": "Independent external replication and persistent whole-environment cross-host portability not established by this exercise."
+  }
+}
