@@ -34,6 +34,10 @@ The Full Flex evidence route binds the accepted Runtime posture to established D
 
 The [December 14, 2026 operational-performance record](../evidence/runtime/operational-performance/v1/README.md) documents the owner-accepted bounded exercise, including verified reads, governed completion and withholding, authorization renewal observations and derived resource-price scenarios. Full Flex retains its separate accepted Runtime evidence identity.
 
+## Additional selected portability and persistence evidence
+
+The [selected estate supplement](../evidence/estate/qualification-v1/README.md#runtime-portability-and-assurance) records accepted same-host portability, isolated recovery and rejection qualification, bounded integrated Runtime/Range dispatch and replay, separate persistence and historical state-continuity observations. These retain their own conditions and limitations and do not replace Full Flex or the accepted December 14 operational record.
+
 ## Historical evidence lineage
 
 The [Public Evidence Companion Packets 00–08](../evidence/public-evidence-companion/v1/) remain immutable historical/event-time evidence. They preserve the bounded propositions and observations recorded at their event time.

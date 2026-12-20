@@ -47,6 +47,8 @@ The benchmark and semantic corpus define the scope of those measured results. Ra
 
 The [December 14, 2026 matched complexity record](evidence/complexity-v1/README.md) reports 63 matched measurement pairs across local and cloud execution. Selected five-obligation exploration reduced 326 states to 32 with all 120 histories preserved; measured CPU reductions were 81.70% locally and 81.24% in cloud execution. Measurement conditions, the adverse initial three-obligation observation and derived CPU-only economics remain attached to that workload. The earlier operational-closure evidence retains its own identity.
 
+The [selected estate supplement](../evidence/estate/qualification-v1/README.md#native-computational-language-and-reasoning) adds a separate December 12 isolated reasoning-interface result, distinct from the matched A/B exploration benchmarks and from the integrated Runtime/Range exercise.
+
 ## Public evidence
 
 - **[Operational Closure Evidence v1](evidence/operational-closure-v1/README.md)** — the selected matched A/B result, selected semantic closure, public-safe integrity hashes, and accepted container/service qualification summary.

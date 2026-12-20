@@ -1,0 +1,740 @@
+{
+  "schema": "EHCO_ESTATE_PUBLIC_QUALIFICATION_SUPPLEMENT_V1",
+  "status": "SELECTED_EVIDENCE_PROJECTION",
+  "evidence_class": "MIXED_BOUNDED_RETAINED_ESTATE_EVIDENCE",
+  "coverage_cutoff_date": "2026-12-19",
+  "date_semantics": "Coverage cutoff, not a shared qualification or execution date. Record dates identify the dated source/observation or bounded historical description where exact event date is not represented.",
+  "evidence_scope": "Selected established capability, accepted source, retained qualification, manufacture and registry custody, isolated measurements and fixtures, and historical integration/installation observations. No new technical result.",
+  "areas": [
+    {
+      "area": "runtime-portability-assurance",
+      "records": [
+        {
+          "record_id": "runtime-realization-isolation",
+          "evidence_time": "2026-12-02",
+          "evidence_class": "RETAINED_OPERATIONAL_OBSERVATION",
+          "result": {
+            "realization": "selected assembly observed running",
+            "isolation_correction": "PASS"
+          },
+          "conditions": "Selected assembly and bounded finish-path isolation observation.",
+          "limits": "Event-time observation; not a new release, current live-state readback or standing change."
+        },
+        {
+          "record_id": "portable-recovery",
+          "evidence_time": "2026-12-03",
+          "evidence_class": "ACCEPTED_BOUNDED_PORTABILITY_QUALIFICATION",
+          "result": {
+            "retained_image_identities": 7,
+            "online_database_snapshots": 3,
+            "same_host_reproduction": "PASS",
+            "isolated_restore_restart_rollback": "PASS"
+          },
+          "conditions": "Same-host isolated compatible synthetic reproduction; real per-database online snapshots; subsequent owner acceptance of the selected qualification.",
+          "limits": "No cross-host persistent restore, production readiness or external independent corroboration."
+        },
+        {
+          "record_id": "isolated-security-structural-handoff",
+          "evidence_time": "2026-12-03",
+          "evidence_class": "ACCEPTED_BOUNDED_ASSURANCE_QUALIFICATION",
+          "result": {
+            "synthetic_rejection_cases_passed": 13,
+            "synthetic_database_identities_preserved": true,
+            "offline_structural_objects": 20,
+            "retained_image_identities": 7
+          },
+          "conditions": "Same accepted portability qualification; isolated negatives and offline structural handoff.",
+          "limits": "Not penetration testing, production security or operational cluster enforcement; no detailed topology."
+        },
+        {
+          "record_id": "integrated-runtime-range",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_ISOLATED_INTEGRATED_MEASUREMENT",
+          "result": {
+            "successful_responses": 100,
+            "dispatches": 80,
+            "matching_replays": 20,
+            "distinct_receipts": 80,
+            "same_key_race_dispatches": 1,
+            "interruption_uncertain_invocations": 39,
+            "post_restoration_new_successes": 10
+          },
+          "conditions": "Selected isolated integrated workload and separate interruption observation; retained reconciled records rather than complete raw export.",
+          "limits": "The 39 uncertain invocations have no success receipts; restoration does not resolve them. Not independent raw replay, production workload or customer capacity."
+        },
+        {
+          "record_id": "offline-assurance",
+          "evidence_time": "Pre-cutoff retained source",
+          "evidence_class": "SOURCE_CANDIDATE_OFFLINE_ASSURANCE",
+          "result": {
+            "coverage": "Structural posture, supplied evidence and threat/control/case mapping, static deployment hardening",
+            "coverage_limitations": "Documented open checker-coverage classes"
+          },
+          "conditions": "Offline source and fictional desired-state fixtures.",
+          "limits": "Not live enforcement, complete security, production qualification or customer certification; do not publish exploit-specific gaps."
+        },
+        {
+          "record_id": "state-continuity",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_QUALIFICATION_AND_INSTALLATION_OBSERVATION",
+          "result": {
+            "isolated_state_continuity": "PASS",
+            "historical_state_preserved": true,
+            "subsequent_reader_operation": true,
+            "read_only_boundary": "PASS",
+            "runtime_write_restriction": "PASS"
+          },
+          "conditions": "Bounded migration, continuity and observed installed reader operation.",
+          "limits": "No hidden session memory, autonomous learning, Runtime mutation or count of independently qualified historical operations."
+        },
+        {
+          "record_id": "invocation-persistence",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_ISOLATED_PERSISTENCE_FIXTURE",
+          "result": {
+            "same_identity_dispatches": 1,
+            "same_identity_completions": 1,
+            "matching_completed_replays": 10,
+            "replay_receipt_identities": 1,
+            "changed_payload": "WITHHELD",
+            "pending_invocation": "WITHHELD",
+            "distinct_key_dispatches_same_request": 2,
+            "completed_journal_packet_receipt_sets": 4,
+            "pending_journals": 1
+          },
+          "conditions": "Actual persistence implementation in disposable state with a synthetic effect counter.",
+          "limits": "Not live authority, participant dispatch, canonical operational receipt or demonstrated crash recovery. Separate from integrated-runtime-range."
+        }
+      ]
+    },
+    {
+      "area": "language-reasoning",
+      "records": [
+        {
+          "record_id": "language-source-security",
+          "evidence_time": "2026-12-01",
+          "evidence_class": "ACCEPTED_SOURCE_REMEDIATION",
+          "result": {
+            "deterministic_language_paths": 1,
+            "weights_trained": 0,
+            "workflows_successful": 41,
+            "workflows_applicability_skipped": 8,
+            "indexed_packages": 159,
+            "reported_critical_or_high_findings": 0
+          },
+          "conditions": "Recorded exact accepted source/package remediation and selected package screening; non-release source qualification.",
+          "limits": "Not a new image release, unrestricted language maturity or absence of all vulnerabilities."
+        },
+        {
+          "record_id": "native-language-interface",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_ISOLATED_COMPONENT_MEASUREMENT",
+          "result": {
+            "cpu_limit": 1,
+            "memory_limit_mib": 512,
+            "logical_clients": 10,
+            "input_cases": 10,
+            "http_success": 100,
+            "total_requests": 100,
+            "output_identities_per_case": 1,
+            "elapsed_seconds": 4.828159,
+            "requests_per_second": 20.711828,
+            "cgroup_cpu_seconds": 4.835921,
+            "process_cpu_seconds": 4.5881711,
+            "peak_sampled_memory_bytes": 83718144,
+            "cgroup_memory_peak_bytes": 84221952,
+            "p50_ms": 426.262789,
+            "p95_ms": 825.531889,
+            "external_paid_model_calls": 0,
+            "internet_access": false
+          },
+          "conditions": "One retained component image; disposable network-disabled loopback HTTP; ten selected input cases.",
+          "limits": "Some responses require evidence or withhold. Transport success and identity are not semantic-answer accuracy or equivalence to a paid model. Do not equate retained image with later accepted source."
+        },
+        {
+          "record_id": "range-reasoning-interface",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_ISOLATED_COMPONENT_MEASUREMENT",
+          "result": {
+            "cpu_limit": 1,
+            "memory_limit_mib": 512,
+            "logical_clients": 10,
+            "selected_reasoning_fixtures": 1,
+            "http_success": 100,
+            "total_requests": 100,
+            "expected_graph_result_identity_verified": true,
+            "elapsed_seconds": 9.238494,
+            "requests_per_second": 10.824275,
+            "cgroup_cpu_seconds": 9.192665,
+            "process_cpu_seconds": 8.2123191,
+            "peak_sampled_memory_bytes": 45785088,
+            "cgroup_memory_peak_bytes": 46460928,
+            "p50_ms": 626.78384,
+            "p95_ms": 1904.850519,
+            "external_provider_used": false,
+            "internet_access": false
+          },
+          "conditions": "Separate retained component image and selected reasoning fixture in a disposable network-disabled loopback HTTP measurement.",
+          "limits": "Not the Language Model workload or matched A/B comparison; no live Runtime dispatch or customer effect."
+        },
+        {
+          "record_id": "language-capability-and-semantic-qualification",
+          "evidence_time": "Pre-cutoff accepted R039 and later repair; earlier local corrective record 2026-11-15",
+          "evidence_class": "ACCEPTED_SOURCE_AND_DISTINCT_RETAINED_LOCAL_QUALIFICATIONS",
+          "result": {
+            "weights_trained": 0,
+            "deterministic_language_paths": 1,
+            "bounded_tasks": [
+              "write",
+              "rewrite",
+              "brainstorm",
+              "summarize",
+              "grounded translation"
+            ],
+            "language_profiles": [
+              "English",
+              "Spanish",
+              "French",
+              "German",
+              "Portuguese",
+              "Italian",
+              "Japanese",
+              "Chinese"
+            ],
+            "r039_retained_local_suites": {
+              "focused": [
+                58,
+                58
+              ],
+              "program": [
+                239,
+                239
+              ],
+              "integration": [
+                1377,
+                1377
+              ]
+            },
+            "november_15_earlier_corrective_local_suites": {
+              "conversation_intent": [
+                490,
+                490
+              ],
+              "material_qualification": [
+                397,
+                397
+              ],
+              "program_architecture": [
+                241,
+                241
+              ],
+              "integration": [
+                1591,
+                1591
+              ],
+              "focused_dependency": [
+                60,
+                60
+              ]
+            },
+            "later_accepted_operation_suites": {
+              "program": [
+                240,
+                240
+              ],
+              "repair": [
+                8,
+                8
+              ]
+            },
+            "formal_human_evaluation": "Preparation only"
+          },
+          "conditions": "Explicit semantic witnesses and withholding; distinct earlier local corrective candidate and later accepted operation. Source-level research-consumption relationship only.",
+          "limits": "No pooled test count or attribution of all local cases to later exact accepted head; no human/statistical maturity, broad translation, frontier parity, replacement release or production participation."
+        }
+      ]
+    },
+    {
+      "area": "anchor-rag",
+      "records": [
+        {
+          "record_id": "rag-retrieval-source",
+          "evidence_time": "2026-09-17 retrieval work-package owner acceptance; integrated source retained before cutoff",
+          "evidence_class": "ACCEPTED_INTEGRATED_SOURCE_CONTROL",
+          "result": {
+            "accepted_controls": [
+              23,
+              23
+            ],
+            "capability": "Deterministic retrieval scope, authorization before materialization, bounded ranking, provenance preservation, explicit stop"
+          },
+          "conditions": "Accepted controlled source and safeguards.",
+          "limits": "Control coverage is not a live workload count; no formal verification campaign or production semantic backend asserted."
+        },
+        {
+          "record_id": "rag-answer-evidence",
+          "evidence_time": "Pre-cutoff accepted integrated answer-evidence source",
+          "evidence_class": "ACCEPTED_INTEGRATED_SOURCE_CONTROL",
+          "result": {
+            "capability": "Sealed evidence binding, exact citation target reconstruction, currentness/integrity and authorization restriction, bounded release or abstention"
+          },
+          "conditions": "Accepted answer-construction source and safeguards.",
+          "limits": "Structural identity and admissibility do not prove arbitrary natural-language truth; no production answering or formal verification campaign."
+        },
+        {
+          "record_id": "anchor-source-custody",
+          "evidence_time": "2026-12-01",
+          "evidence_class": "ACCEPTED_SOURCE_AND_PACKAGING_REMEDIATION",
+          "result": {
+            "capability": "Customer-local source/version/currentness accountability, deterministic derivatives, portable accounted evidence, integrity checkpoints and governed handoff"
+          },
+          "conditions": "Accepted source and service-packaging repair.",
+          "limits": "Not a new replacement-image manufacture/release, legal admissibility or authority."
+        },
+        {
+          "record_id": "anchor-rag-handoff",
+          "evidence_time": "2026-12-11/12",
+          "evidence_class": "RETAINED_ISOLATED_HANDOFF_QUALIFICATION",
+          "result": {
+            "checks": [
+              20,
+              20
+            ],
+            "selected_source_identities": 12,
+            "denial_before_retrieval": true,
+            "withdrawal_persistent": true
+          },
+          "conditions": "Synthetic distinct source and tenant scope; permission exclusions, currentness, supersession, integrity, deterministic packet/provenance and withdrawal across reopen.",
+          "limits": "Earlier subset of expanded 38 checks; not additive, deployed retrieval or customer use."
+        },
+        {
+          "record_id": "runtime-governed-retrieval",
+          "evidence_time": "2026-12-11/12",
+          "evidence_class": "RETAINED_EXPANDED_ISOLATED_RETRIEVAL_QUALIFICATION",
+          "result": {
+            "checks": [
+              38,
+              38
+            ],
+            "includes_earlier_checks": 20,
+            "denied_cases_zero_retrieval": 11,
+            "permitted_retrieval_observed": true,
+            "changed_authority_or_invalid_return": "WITHHELD"
+          },
+          "conditions": "Synthetic authority operands, isolated retrieval adapter, deterministic permitted retrieval and denial before additional retrieval.",
+          "limits": "No live registration, production authorization, external dispatch or canonical operational Runtime receipt."
+        },
+        {
+          "record_id": "retrieval-return-and-project-reference",
+          "evidence_time": "2026-12-11/12",
+          "evidence_class": "RETAINED_DISTINCT_ISOLATED_SIGNED_QUALIFICATIONS",
+          "result": {
+            "signed_return_checks": [
+              9,
+              9
+            ],
+            "signed_transport_checks": [
+              16,
+              16
+            ],
+            "actual_retrievals_in_transport_fixture": 1,
+            "validated_return": true,
+            "same_project_reference": true,
+            "prime_reference_consumption": true,
+            "idempotency": true,
+            "suspension_blocks_new_resolution_read": true
+          },
+          "conditions": "Distinct overlapping fixture stages; disposable signatures and isolated HTTP; return validated before persistence, unauthorized scope denied.",
+          "limits": "Do not sum populations or label as sixteen commercial transactions; no customer browser, live authorization, model invocation or production deployment."
+        }
+      ]
+    },
+    {
+      "area": "prime-agent-integration",
+      "records": [
+        {
+          "record_id": "prime-coordination",
+          "evidence_time": "Pre-cutoff retained implemented source",
+          "evidence_class": "IMPLEMENTED_COMPONENT_SOURCE",
+          "result": {
+            "capability": "Persistent relationship/project and activity continuity, intent clarification, bounded requests, evidence intake, explanation, retry and cancellation requests"
+          },
+          "conditions": "Component source role.",
+          "limits": "No independent invocation authority, grants, consequence or canonical receipt ownership."
+        },
+        {
+          "record_id": "agent-connect-coordination",
+          "evidence_time": "Pre-cutoff retained implemented source",
+          "evidence_class": "IMPLEMENTED_COMPONENT_SOURCE",
+          "result": {
+            "capability": "Descriptive registration, discovery, compatibility, health observation, candidate route and failure reporting"
+          },
+          "conditions": "Component source role.",
+          "limits": "Registration is not admission; candidate routing is not authoritative selection."
+        },
+        {
+          "record_id": "prime-agent-artifact-lifecycle",
+          "evidence_time": "2026-11-20",
+          "evidence_class": "RETAINED_MANUFACTURE_QUALIFICATION_AND_REGISTRY_CUSTODY",
+          "result": {
+            "distinct_component_images": 2,
+            "builds_per_selected_image": 2,
+            "deterministic_source_dated_exports": true,
+            "selected_archive_identity_verified": true,
+            "isolated_qualification": "PASS",
+            "sbom_screening_completed": true,
+            "registry_custody_verified": true,
+            "rebuild_for_registry_publication": false
+          },
+          "conditions": "Selected Prime and Agent Connect artifacts; separate exact artifact identities and health/capability/failure/recovery/security screening.",
+          "limits": "No later replacement-release equivalence, all-vulnerability absence, production deployment or Runtime admission. A separate readiness manifest is not post-effect custody."
+        },
+        {
+          "record_id": "contextual-project-interaction",
+          "evidence_time": "2026-12-02",
+          "evidence_class": "RETAINED_BOUNDED_INTEGRATION_OBSERVATION",
+          "result": {
+            "synthetic_projects": 1,
+            "successful_contextual_turns": 2,
+            "non_authoritative_candidate_proposals": 1,
+            "healthy_candidate_services": 7,
+            "external_expression_model_used": true
+          },
+          "conditions": "Same stable synthetic project and associated session; bounded Prime correction.",
+          "limits": "No production identity issuance, reasoning transaction within this stage or native Language Model expression asserted."
+        },
+        {
+          "record_id": "governed-reasoning-transaction",
+          "evidence_time": "Subsequent stage of December 2 bounded sequence",
+          "evidence_class": "RETAINED_GOVERNED_RUNTIME_TRANSACTION",
+          "result": {
+            "completed_selected_reasoning_transactions": 1,
+            "canonical_receipt_integrity_verified": true,
+            "participant_result_preserved": true
+          },
+          "conditions": "Governed Runtime and Range Reactor exercise, separate from the contextual turns.",
+          "limits": "No Nexus return in this stage, full participant admission, production capacity, release or standing effect."
+        },
+        {
+          "record_id": "persistent-reasoning-return",
+          "evidence_time": "Subsequent stage of December 2 bounded sequence",
+          "evidence_class": "RETAINED_INTEGRATION_AND_PERSISTENT_RETURN",
+          "result": {
+            "exact_result_persisted": true,
+            "return_http_status": 201,
+            "authenticated_readback": true,
+            "same_project_result_reference_consumed": true,
+            "subsequent_contextual_turns": 1,
+            "external_expression_model_used": true,
+            "healthy_candidate_services": 7
+          },
+          "conditions": "Same-project return of the preceding governed result; authenticated readback consumed by deployed application code in the continuation.",
+          "limits": "Readback supplied to the deployed binder rather than customer ingress; no reinvocation, native-LM expression, production customer identity or complete end-to-end commercial certification."
+        }
+      ]
+    },
+    {
+      "area": "nexus-dashboard",
+      "records": [
+        {
+          "record_id": "nexus-idempotency-correction",
+          "evidence_time": "2026-12-12 retained correction and qualification",
+          "evidence_class": "RETAINED_CORRECTED_ISOLATED_WORKLOAD",
+          "result": {
+            "logical_clients": 10,
+            "duplicate_effects_before": 8,
+            "duplicate_effects_after": 0,
+            "corrected_http_success": 50,
+            "corrected_requests": 50,
+            "matching_retries": 10,
+            "same_key_first_write_versions_events": 1,
+            "foreign_records": 0,
+            "corrected_requests_per_second": 55.501,
+            "corrected_p95_ms": 288.1886
+          },
+          "conditions": "Corrected half of selected isolated contention exercise.",
+          "limits": "No latency comparison with original mixed workload, independent authenticated customer sessions or live Runtime effect."
+        },
+        {
+          "record_id": "nexus-installed-preservation",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_HISTORICAL_INSTALLATION_VERIFICATION",
+          "result": {
+            "logical_database_fingerprints_preserved": true,
+            "databases": 3,
+            "tables": 13,
+            "rows": 54
+          },
+          "conditions": "Accepted source correction installed and verified in existing service.",
+          "limits": "Not a new manufactured image, independent backup/recovery or customer write."
+        },
+        {
+          "record_id": "dashboard-static-browser",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_DEPLOYED_READ_ONLY_OBSERVATION",
+          "result": {
+            "static_http_success": 100,
+            "static_requests": 100,
+            "concurrent_logical_clients": 10,
+            "browsers": 1,
+            "independent_authenticated_sessions": 0,
+            "blocked_dynamic_or_nonallowlisted_requests": 6,
+            "p50_ms": 54.9,
+            "p95_ms": 122.9,
+            "requests_per_second": 150.9668,
+            "first_contentful_paint_ms": 432,
+            "uncaught_exceptions": 0
+          },
+          "conditions": "Selected deployed browser read-only slice; static reads only.",
+          "limits": "No independent customer capacity, dynamic/write throughput, full integrated latency or SLA."
+        },
+        {
+          "record_id": "issuer-boundary",
+          "evidence_time": "2026-12-14",
+          "evidence_class": "RETAINED_ISOLATED_ISSUER_FIXTURE",
+          "result": {
+            "checks": [
+              12,
+              12
+            ],
+            "distinct_credentials": 10,
+            "subjects": 1,
+            "old_credentials_revoked": 10,
+            "persisted_revocations": 10,
+            "replacement_permission": "READ_ONLY",
+            "fixture_elapsed_seconds": 0.4766
+          },
+          "conditions": "Network-disabled disposable signed-policy narrowing fixture; one subject.",
+          "limits": "Not ten independently authenticated users, production login throughput, live Nexus requests or Runtime admission. Separate from the existing permission fixture."
+        },
+        {
+          "record_id": "nexus-source-permission-qualification",
+          "evidence_time": "Pre-cutoff accepted source and December 12 custody readback",
+          "evidence_class": "ACCEPTED_SOURCE_AND_DISTINCT_FIXTURE_QUALIFICATIONS",
+          "result": {
+            "adapter_imports": [
+              9,
+              9
+            ],
+            "permission_lifecycle_checks": [
+              30,
+              30
+            ],
+            "signed_permission_checks": [
+              21,
+              21
+            ],
+            "affected_native_http_build_admission_checks": [
+              31,
+              31
+            ]
+          },
+          "conditions": "Separate accepted source and fixture scopes; detailed installed-source custody retained.",
+          "limits": "No pooled denominator, shared issuer authority or new packaging/Runtime effect."
+        },
+        {
+          "record_id": "nexus-native-read-baseline",
+          "evidence_time": "2026-12-12",
+          "evidence_class": "RETAINED_NATIVE_APPLICATION_LOCAL_MEASUREMENT",
+          "result": {
+            "identical_results": 900,
+            "total_reads": 900,
+            "profiles": [
+              {
+                "workers": 1,
+                "reads": 300,
+                "reads_per_second": 1345.1,
+                "p95_ms": 0.4089,
+                "cpu_seconds": 0.203125
+              },
+              {
+                "workers": 2,
+                "reads": 300,
+                "reads_per_second": 949.23,
+                "p95_ms": 0.8507,
+                "cpu_seconds": 0.3125
+              },
+              {
+                "workers": 4,
+                "reads": 300,
+                "reads_per_second": 954.61,
+                "p95_ms": 0.7932,
+                "cpu_seconds": 0.34375
+              }
+            ],
+            "highest_observed_throughput_workers": 1
+          },
+          "conditions": "Native application-local synthetic store reads; scheduling and hashing included.",
+          "limits": "Adverse scaling preserved. No HTTP, live network/customer throughput, Runtime, energy or universal concurrency comparison."
+        }
+      ]
+    },
+    {
+      "area": "research-custody",
+      "records": [
+        {
+          "record_id": "memory-owner-contract",
+          "evidence_time": "Pre-cutoff accepted research source",
+          "evidence_class": "ACCEPTED_BOUNDED_RESEARCH_SOURCE_AND_EXECUTED_TESTS",
+          "result": {
+            "executed_tests": 9,
+            "capability": "Frame identity, explicit-state reconstruction, retained loss/boundary references, typed failures and restart reconstruction"
+          },
+          "conditions": "Selected accepted owner contract with successful qualification.",
+          "limits": "No universal reconstruction, hidden memory, live persistence or Runtime adoption."
+        },
+        {
+          "record_id": "recursion-owner-contract",
+          "evidence_time": "Pre-cutoff accepted research source",
+          "evidence_class": "ACCEPTED_BOUNDED_RESEARCH_SOURCE_AND_EXECUTED_TESTS",
+          "result": {
+            "executed_tests": 11,
+            "capability": "Explicit descend/return/stop, state binding, step and depth bounds, cycle and fixed-point-candidate classification"
+          },
+          "conditions": "Selected accepted owner contract with successful qualification.",
+          "limits": "No universal recursion claim, semantic fixed-point identity, orchestration authority or Runtime activation."
+        },
+        {
+          "record_id": "fractal-owner-contract",
+          "evidence_time": "Pre-cutoff accepted research source",
+          "evidence_class": "ACCEPTED_BOUNDED_RESEARCH_SOURCE_AND_EXECUTED_TESTS",
+          "result": {
+            "executed_tests": 7,
+            "capability": "Named invariant preservation, scale/depth distinction, transformation evidence, declared-loss rejection and changed-identity requalification"
+          },
+          "conditions": "Selected accepted owner contract with successful qualification.",
+          "limits": "No universal self-similarity, total identity, global exhaustion or Runtime promotion."
+        },
+        {
+          "record_id": "evidence-custody-bootstrap",
+          "evidence_time": "2026-11-01 owner acceptance",
+          "evidence_class": "ACCEPTED_NON_RUNTIME_CUSTODY_BOOTSTRAP",
+          "result": {
+            "deterministic_tests": [
+              12,
+              12
+            ],
+            "imported_packets": 0,
+            "registered_claims": 0
+          },
+          "conditions": "Bounded evidence-integrity, review and custody bootstrap.",
+          "limits": "No historical packet import, new proof count, claim acceptance or Runtime authority."
+        },
+        {
+          "record_id": "primordia-observed-recurrence",
+          "evidence_time": "2026-10-04",
+          "evidence_class": "ACCEPTED_RESEARCH_BRANCH_NOT_DEFAULT_BRANCH_INTEGRATION",
+          "result": {
+            "accepted_research_revision": "v0.32",
+            "observed_recurrence_geometry_dimensions": 6,
+            "capability": "Bounded semantic evidence identity, temporal continuity, constituent persistence and structural recurrence"
+          },
+          "conditions": "Accepted exact research branch; qualification at its scope; not default-branch integration.",
+          "limits": "Observed recurrence is not prediction, periodicity, probability, causation or universal law. No operational Runtime participation or activation; unaccepted research excluded."
+        }
+      ]
+    },
+    {
+      "area": "domain-applications",
+      "records": [
+        {
+          "record_id": "permit-domain",
+          "evidence_time": "Pre-cutoff retained implementation and qualification",
+          "evidence_class": "IMPLEMENTED_APPLICATION_SOURCE_AND_DEVELOPMENT_RECORD",
+          "result": {
+            "capability": "Authenticated interfaces, deterministic normalization/applicability/rule findings, persistence and replay, human review and audit custody",
+            "signed_registry_stage": "DEVELOPMENT",
+            "recorded_source_qualification": "SUCCESS"
+          },
+          "conditions": "Selected application source and signed development record.",
+          "limits": "Historical job logs unavailable; no invented test count, field validation, regulatory approval, deployment or production adoption."
+        },
+        {
+          "record_id": "safety-domain-workflow",
+          "evidence_time": "Pre-cutoff retained controlled source and synthetic fixtures",
+          "evidence_class": "BOUNDED_SYNTHETIC_APPLICATION_SOURCE",
+          "result": {
+            "declared_transitions": 31,
+            "declared_reason_codes": 24,
+            "declared_actions": 16,
+            "accepted_synthetic_regression_cases": 20,
+            "declared_entity_types": 63,
+            "declared_relationship_types": 40,
+            "declared_time_dimensions": 24,
+            "accepted_synthetic_validation_cases": 12
+          },
+          "conditions": "Deterministic synthetic workflow, role projection, lineage and bounded business/time graph; source-declared dimensions distinguished from cases.",
+          "limits": "No actual field inspection, engineering limit, regulatory compliance or customer claim; generic domain identification only."
+        },
+        {
+          "record_id": "legal-domain",
+          "evidence_time": "Pre-cutoff retained local source archive qualification",
+          "evidence_class": "RETAINED_APPLICATION_SOURCE_QUALIFICATION",
+          "result": {
+            "recorded_tests_passed": 25,
+            "operation_contract_count": 12,
+            "migration_reversal_and_reapplication": "PASS",
+            "readiness_http_status": 200,
+            "no_secret_scan": "PASS"
+          },
+          "conditions": "Matter-scoped decision support and provenance; selected historical locally verified source archive.",
+          "limits": "Not hosted CI/container execution, legal correctness, professional approval, legal consequence or production service."
+        },
+        {
+          "record_id": "energy-domain",
+          "evidence_time": "Pre-cutoff retained implementation and container-foundation records",
+          "evidence_class": "IMPLEMENTED_SCENARIO_CALCULATION_AND_RETAINED_QUALIFICATION",
+          "result": {
+            "capability": "Deterministic facility, IT and overhead scenario calculations with rate/assumption provenance",
+            "recorded_implementation_regression": "SUCCESS",
+            "recorded_container_foundation": "SUCCESS"
+          },
+          "conditions": "Caller-supplied inputs and rates; historical workflow results.",
+          "limits": "Historical logs unavailable; no invented case count, measured energy, actual savings, verified tariff or equipment control."
+        },
+        {
+          "record_id": "strategy-coaching-domain",
+          "evidence_time": "2026-10-24",
+          "evidence_class": "ACCEPTED_BOUNDED_APPLICATION_SOURCE",
+          "result": {
+            "capability": "Deterministic strategy and coaching slice, reporting, persistence and replay",
+            "recorded_qualification": "PASS"
+          },
+          "conditions": "Accepted bounded synthetic application slice and its source/control/compatibility qualification.",
+          "limits": "No approved production binding, deployment, release or external effect."
+        },
+        {
+          "record_id": "media-domain",
+          "evidence_time": "Pre-cutoff retained schema foundation",
+          "evidence_class": "DEFINITION_VALIDATION_FOUNDATION_WITH_RETAINED_WORKFLOW",
+          "result": {
+            "defined_schemas": 37,
+            "source_declared_positive_fixtures": 37,
+            "source_declared_fail_closed_negative_fixtures": 37,
+            "foundation_workflow": "SUCCESS"
+          },
+          "conditions": "Deterministic content identity and schema-bound records. Fixture counts are source-declared, not reconstructed execution counts.",
+          "limits": "Historical logs unavailable; not full application acceptance, executable media production or deployment."
+        },
+        {
+          "record_id": "safety-domain-source-archive",
+          "evidence_time": "Pre-cutoff accepted source archive construction",
+          "evidence_class": "ACCEPTED_SOURCE_ARTIFACT_CONSTRUCTION",
+          "result": {
+            "deterministic_source_archive_construction": true,
+            "file_level_source_sbom": true,
+            "unsigned_provenance": true,
+            "paired_render_specified_in_ci": true
+          },
+          "conditions": "Separate tracked-source artifact construction and source identity qualification.",
+          "limits": "Historical provider logs limit executed-output claim; no manufactured image, registry release, standard-profile SBOM certification, field or production qualification."
+        }
+      ]
+    }
+  ],
+  "scope_limits": [
+    "Each record retains its own evidence class and denominator. Do not sum checks, requests, cases, source-declared structures or overlapping populations.",
+    "Public projection integrity is not independent replication, live Runtime state, general comparative superiority, complete production readiness, actual cost or energy, or external certification.",
+    "No assertion of independent authenticated commercial mixed capacity, cross-host persistent recovery, full security or universal task equivalence. Original owning evidence and proprietary implementation remain controlled. Existing accepted public proof and prior evidence retain their own identities."
+  ]
+}

@@ -40,6 +40,8 @@ The Range Reactor public evidence route includes:
 - [Language Model accepted machine qualification](../language-model/evidence/machine-qualification-v1/README.md): 93/93 sustained machine qualification and separate selected suites.
 - [Bounded development-control research](research/development-control/v1/README.md): 1,029 matched evidence-independence fixtures, with original and corrected dispositions.
 
+- [Selected technology-estate qualifications and results](estate/qualification-v1/README.md): bounded retained evidence across Runtime and portability, native computational language and reasoning, Anchor/RAG, Prime/Agent Connect, Nexus/Dashboard, research/custody and applications; with distinct evidence dates, classes and limits.
+
 Each dated supplement identifies its measurement scope, acceptance and provenance. Existing accepted evidence remains separately identified.
 
 ## Research and technical partnership
