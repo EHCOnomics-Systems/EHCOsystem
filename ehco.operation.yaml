@@ -87,12 +87,14 @@ scope:
     - runtime/README.md
     - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
     - verification/validate_public_claim_registry.py
+    - verification/validate_public_launch_candidate.py
   controlled_paths:
     - PUBLIC_LAUNCH_BASELINE.json
     - assurance/PUBLIC-CLAIM-REGISTRY.json
     - ehco.operation.yaml
     - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
     - verification/validate_public_claim_registry.py
+    - verification/validate_public_launch_candidate.py
   prohibited_paths:
     - ehco.repository.yaml
     - EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED.json
