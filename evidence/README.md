@@ -35,6 +35,7 @@ The Range Reactor public evidence route includes:
 
 ## Testing and Results
 
+- [Recursive computational integrity](research/recursion-history/v1/README.md). Two calculations ended at 2.175. Try changing an earlier score offline, then see how the Runtime handled changed records in separate trials.
 - [Range Reactor cross-environment results](../range-reactor/evidence/complexity-v1/README.md): 63 matched measurements, three workload sizes and derived CPU-only economics.
 - [Runtime operational performance and economics](runtime/operational-performance/v1/README.md): matched read/resource observations, governed execution, authorization renewal and dated resource-price scenarios.
 - [Language Model accepted machine qualification](../language-model/evidence/machine-qualification-v1/README.md): 93/93 sustained machine qualification and separate selected suites.

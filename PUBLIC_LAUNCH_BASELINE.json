@@ -55,7 +55,7 @@
   },
   "public_verifier": {
     "discovery_manifest": "verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json",
-    "discovery_manifest_sha256": "227ad2587700f2a807f09338e8dcb55292bdc4720e020af73f3768f37fc2830b",
+    "discovery_manifest_sha256": "e5da8fa6334d6265d73990a515aa1cd5bb972d39b762f2e23112adfd5049d9cb",
     "entrypoint": "verification/verify_all_public.py",
     "status": "EHCO_PUBLIC_LAUNCH_BASELINE_V1_ACCEPTED"
   },

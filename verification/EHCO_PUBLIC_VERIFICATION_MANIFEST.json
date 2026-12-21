@@ -17,7 +17,7 @@
       {
         "id": "PUBLIC_CLAIM_REGISTRY",
         "path": "verification/validate_public_claim_registry.py",
-        "git_blob_sha": "2d81a58421be72d38c1b462238ccf2838a1fdab7"
+        "git_blob_sha": "2f1285b3e9644847a5bf0b420b20fbf4bf8ef671"
       },
       {
         "id": "PUBLIC_PROOF_KERNEL",
@@ -52,7 +52,7 @@
       {
         "id": "PUBLIC_LAUNCH_CANDIDATE_BINDINGS",
         "path": "verification/validate_public_launch_candidate.py",
-        "git_blob_sha": "8259bf6f4d857af3c6d8254188c3cc6b6b2e9e71"
+        "git_blob_sha": "5c2137f402db5a85233c8c22ca5b8c033cb98767"
       }
     ],
     "execution_command": "python3 verification/verify_all_public.py",
