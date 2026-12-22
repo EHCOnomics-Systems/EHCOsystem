@@ -248,6 +248,27 @@
           "sha256": "26da61a3fd5aa29b291c81a68ed1811d8622b9260bf8729bb30063b8adce30ce"
         }
       ]
+    },
+    {
+      "supplement_id": "RECURSION-HISTORY-20261221",
+      "evidence_date": "2026-12-21",
+      "public_statement": "The Runtime withheld 16 altered records and allowed the 16 corresponding originals on one isolated path. All had the same final score. The offline example compares displayed scores only.",
+      "evidence_class": "ISOLATED_REPLAY_AND_RUNTIME_OBSERVATIONS",
+      "record_schema": "EHCO_RECURSION_HISTORY_OFFLINE_EXAMPLE_V1",
+      "artifacts": [
+        {
+          "path": "evidence/research/recursion-history/v1/README.md",
+          "sha256": "1cf7f7a5319e45dbfabf58ffe93d40171125bb0131f63d66ab7c8226897b74da"
+        },
+        {
+          "path": "evidence/research/recursion-history/v1/index.html",
+          "sha256": "1e76bc56a8acfbde25e39d1415c789d732c68a038abb35d9c59d8e6f8b273558"
+        },
+        {
+          "path": "evidence/research/recursion-history/v1/check.py",
+          "sha256": "4a723f428c9a7c98e4dce1e43171a3e9207942c0438c19bff58264bcf6d71d72"
+        }
+      ]
     }
   ],
   "dated_evidence_supplements_semantics": "Dated supplements preserve their source qualification and measurement boundaries; baseline registry identity and original claims are unchanged. Repository verification establishes public artifact integrity, not new workload execution or Runtime authority. The estate supplement uses a coverage cutoff rather than a shared execution date and preserves separate evidence classes, populations and limits."

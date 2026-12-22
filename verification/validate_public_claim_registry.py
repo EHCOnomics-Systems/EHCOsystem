@@ -35,6 +35,7 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
         'RUNTIME-PERFORMANCE-20261214': ('evidence/runtime/operational-performance/v1', 'EHCO_RUNTIME_PUBLIC_OPERATIONAL_PERFORMANCE_V1', '2026-12-14'),
         'LM-R036-MACHINE-20261021': ('language-model/evidence/machine-qualification-v1', 'EHCO_LM_PUBLIC_MACHINE_QUALIFICATION_SUPPLEMENT_V1', '2026-10-21'),
         'DEVELOPMENT-CONTROL-20261128': ('evidence/research/development-control/v1', 'EHCO_DEVELOPMENT_CONTROL_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-11-28'),
+        'RECURSION-HISTORY-20261221': ('evidence/research/recursion-history/v1', 'EHCO_RECURSION_HISTORY_OFFLINE_EXAMPLE_V1', '2026-12-21'),
         'ESTATE-QUALIFICATION-20261219': ('evidence/estate/qualification-v1', 'EHCO_ESTATE_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-12-19'),
     }
     supplements = registry.get("dated_evidence_supplements", [])
@@ -52,11 +53,15 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
         checked(supplement.get("record_schema") == schema, f"Supplement schema binding mismatch: {identity}")
         checked(bool(supplement.get("public_statement")) and bool(supplement.get("evidence_class")), f"Supplement proposition or class missing: {identity}")
         paths = {f"{directory}/README.md", f"{directory}/PUBLIC_RESULT.json"}
+        if identity == "RECURSION-HISTORY-20261221":
+            paths = {f"{directory}/{name}" for name in ("README.md", "check.py", "index.html")}
+            checked(supplement.get("evidence_class") == "ISOLATED_REPLAY_AND_RUNTIME_OBSERVATIONS", "Recursion evidence class mismatch")
+            checked("research/recursion-history/v1/README.md" in read("evidence/README.md"), "Missing recursion history link")
         artifacts = supplement.get("artifacts", [])
         if not isinstance(artifacts, list) or not all(isinstance(a, dict) for a in artifacts):
             checked(False, f"Supplement artifact list invalid: {identity}")
             continue
-        checked(len(artifacts) == 2 and {a.get("path") for a in artifacts} == paths, f"Supplement artifact set mismatch: {identity}")
+        checked(len(artifacts) == len(paths) and {a.get("path") for a in artifacts} == paths, f"Supplement artifact set mismatch: {identity}")
         for artifact in artifacts:
             relative = artifact.get("path")
             if relative not in paths:

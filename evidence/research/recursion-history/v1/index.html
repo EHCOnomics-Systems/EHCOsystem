@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Same final score. Same steps? | EHCOnomics</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#11294a;background:#f4f7fb;font:16px/1.48 system-ui,sans-serif}
+main{width:min(100% - 36px,740px);margin:clamp(16px,5vh,60px) auto}
+header,.bar,.buttons,.out{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{color:#425977;font-size:13px;border-bottom:1px solid #d3dfed;padding-bottom:14px}
+.brand{color:#11399b;font-weight:800;font-size:19px;letter-spacing:-.6px}
+h1{font-size:clamp(28px,5.8vw,44px);letter-spacing:-.045em;line-height:1.1;margin:24px 0 10px}
+p{margin:0 0 18px}.intro{max-width:57ch;color:#364e6a}
+section{padding:clamp(13px,3.5vw,26px);border-radius:18px;border:1px solid #d6e1ef;background:white;box-shadow:0 8px 26px #15396708}
+button{font:inherit;font-weight:650;background:white;color:#174398;border:1px solid #bfd0e6;padding:10px 16px;cursor:pointer;border-radius:9px;min-height:44px}
+button:hover{background:#eef5ff}button:focus-visible,summary:focus-visible{outline:3px solid #c77604;outline-offset:3px}
+.bar{font-size:15px}.pick{display:flex;gap:4px}.pick button{padding:8px 12px;min-width:44px}
+button[aria-pressed=true],#change{background:#164ac0;color:white;border-color:#164ac0}
+#change:hover{background:#123890}
+#reset:disabled{color:#667b94;background:#f3f6fb;border-color:#dae4ef;cursor:default}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:16px 0 18px;table-layout:fixed}
+th,td{padding:9px 8px;text-align:right;border-bottom:1px solid #e2e9f2}
+th:first-child{text-align:left;width:31%}th{font-size:14px;font-weight:550;color:#3e5672}
+td{font-size:18px}thead th.active{color:#153fa9;font-weight:750}
+tr:nth-child(2) td.active{font-weight:700;background:#e6efff;color:#103b99}
+tr:nth-child(2) td.edited{background:#fff0d7;color:#873900}
+tr:last-child td,tr:last-child th{font-weight:750;color:#102f66;background:#f1f5fa}
+.buttons{justify-content:flex-start;gap:8px}#change{flex:1}
+.out{margin-top:20px;border-top:1px solid #d8e3f1;padding-top:15px;font-size:14px;color:#3a536f}
+#verdict{border-radius:7px;background:#e3f5ed;color:#13583e;padding:5px 10px;font-weight:700}
+#verdict.fail{background:#ffefda;color:#803509}
+#reason{margin:10px 0 0;min-height:3em}
+details{margin:18px 2px;color:#36516f;font-size:14px}summary{cursor:pointer;color:#163c84;font-weight:650}details p{margin:10px 0}
+@media(max-width:460px){main{width:calc(100% - 24px)}header{gap:4px}th,td{padding:8px 5px}.buttons{font-size:14px}.buttons button{padding:9px 11px}.out{gap:6px}#reason{font-size:15px}.intro{font-size:15px}.bar{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<header><span class="brand">EHCOnomics</span><span>Recorded test · Dec 21, 2026</span></header>
+<h1>Same final score. Same steps?</h1>
+<p class="intro">Two calculations finished at <strong>2.175</strong>. What happens when we copy one earlier score from the other record?</p>
+<section aria-label="Compare two calculation records">
+<div class="bar"><strong>Record to check</strong><div class="pick" role="group" aria-label="Choose a record"><button type="button" aria-pressed="true" id="chooseA" aria-label="Record A">A</button><button type="button" aria-pressed="false" id="chooseB" aria-label="Record B">B</button></div></div>
+<table aria-label="Scores in the two records">
+<thead><tr><th scope="col">Stage</th><th scope="col" id="headA">Record A</th><th scope="col" id="headB">Record B</th></tr></thead>
+<tbody id="values"></tbody>
+</table>
+<div class="buttons"><button type="button" id="change">Change step 1</button><button type="button" id="reset">Reset</button></div>
+<div aria-live="polite" aria-atomic="true"><div class="out"><span id="label"></span><strong id="verdict"></strong></div><p id="reason"></p></div>
+<noscript>Open the accompanying README to see both records and the test results.</noscript>
+</section>
+<details><summary>What does this check show?</summary>
+<p>Each time a calculation went one step deeper, we recorded its score. The original test reran the calculation from its input and checked the saved values at each step. It stopped at the first mismatch.</p>
+<p>Windows and Linux each checked their own records. Both gave the outcomes shown here. The score measures part of the calculation. It does not rate the quality of an answer.</p>
+<p>This page compares the displayed scores on your device and shows the recorded test decisions. The full calculation ran in a separate, private test. This example covers two records and one change in each. It makes no claim about detecting every change or stopping an external action.</p>
+</details>
+</main>
+<script id="observations" type="application/json">{"version":1,"records":{"A":{"original":{"scores":["1.760","1.935","2.059","2.145","2.175"],"checked":5,"decision":"Accepted"},"changed":{"scores":["1.760","1.932","2.059","2.145","2.175"],"checked":2,"decision":"Rejected"},"restored":{"scores":["1.760","1.935","2.059","2.145","2.175"],"checked":5,"decision":"Accepted"}},"B":{"original":{"scores":["1.757","1.932","2.059","2.145","2.175"],"checked":5,"decision":"Accepted"},"changed":{"scores":["1.757","1.935","2.059","2.145","2.175"],"checked":2,"decision":"Rejected"},"restored":{"scores":["1.757","1.932","2.059","2.145","2.175"],"checked":5,"decision":"Accepted"}}}}</script>
+<script>
+'use strict';
+const get = id => document.getElementById(id);
+const records = JSON.parse(get('observations').textContent).records;
+const names = ['A','B'];
+const labels = ['Start','Step 1','Step 2','Step 3','Final'];
+let focusName = 'A';
+let phase = 'original';
+function draw(){
+  const other = focusName==='A'?'B':'A';
+  const original = records[focusName].original.scores;
+  const observed = records[focusName][phase];
+  const offered = original.slice();
+  if(phase==='changed') offered[1] = records[other].original.scores[1];
+  const first = original.findIndex((v,i) => v!==offered[i]);
+  if(!offered.every((v,i)=>v===observed.scores[i]) || (first<0?'Accepted':'Rejected')!==observed.decision ||
+    observed.checked!==(first<0?offered.length:first+1)){
+    get('reason').textContent='The comparison and the test record disagree.';
+    get('verdict').textContent='Check failed';
+    get('values').replaceChildren();
+    return;
+  }
+  for(const key of names){
+    get('choose'+key).setAttribute('aria-pressed',String(focusName===key));
+    get('head'+key).classList.toggle('active',focusName===key);
+  }
+  get('values').replaceChildren();
+  labels.forEach((s,i)=>{
+    const tr=document.createElement('tr');
+    const th=document.createElement('th');
+    th.scope='row'; th.textContent=s;tr.append(th);
+    for(const name of names){
+      const td=document.createElement('td');
+      const active=name===focusName;
+      td.textContent=active?offered[i]:records[name].original.scores[i];
+      if(active)td.classList.add('active');
+      if(active && first===i)td.classList.add('edited');
+      tr.append(td);
+    }
+    get('values').append(tr);
+  });
+  get('label').textContent='Recorded check · '+focusName+' · '+({original:'Original',changed:'Changed',restored:'Restored'})[phase];
+  get('verdict').textContent=observed.decision;
+  get('verdict').classList.toggle('fail',first>=0);
+  get('reason').textContent=first>=0?
+    'Step 1 should read '+original[1]+'. The copy reads '+offered[1]+'. The check stopped there, even though the final score still reads '+offered[4]+'.':
+    (phase==='restored'?'We put '+original[1]+' back. All five scores matched again.':'All five scores matched when we checked record '+focusName+'. The two records first differ at the start.');
+  get('change').textContent=first>=0?'Restore '+original[1]:'Copy '+records[other].original.scores[1]+' into '+focusName;
+  get('reset').disabled=phase==='original' && focusName==='A';
+}
+for(const name of names) get('choose'+name).onclick=()=>{if(focusName!==name){focusName=name;phase='original';draw();}};
+get('change').onclick=()=>{phase=phase==='changed'?'restored':'changed';draw();};
+get('reset').onclick=()=>{focusName='A';phase='original';draw();};
+draw();
+</script>
+</body>
+</html>
