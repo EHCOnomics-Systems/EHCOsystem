@@ -15,9 +15,10 @@ selection:
   selected_by: Edward Henry
   selection_class: EXPLICIT_OWNER_DIRECTION
   durable_reference: |-
-    Edward Henry directed one addition to Testing and Results on December 21, 2026 under SOW-010 Workstream O. Reuse the offline comparison, include the six scoped observations and qualify the resulting draft for owner review.
+    Edward Henry gave Source ACCEPT for PR #76 at reviewed PUBLISH head ac96b0967259b31262b64c1e45fc9bc72951b4b8 on December 21, 2026. The approved scope covers the offline comparison and six reported results. All ten public validators, the disclosure check, the Assistant Operation Gate and CodeQL passed on the reviewed version.
     OPERATION_STABLE_ENVELOPE_CHANGE=true
     SOURCE_MAIN=f9bbb84d13364ad76c82a69c7a88603142cca427
+    REVIEWED_PUBLISH_HEAD=ac96b0967259b31262b64c1e45fc9bc72951b4b8
     PUBLIC_LAUNCH_BASELINE_ACCEPTANCE=true
     BASELINE_ACCEPTED_REVISION=666634a271b2254fdefa8076dcb8f960ff2e9e4b
     PROVIDER_TAG_NAME=v1.0.0-public
@@ -28,26 +29,24 @@ selection:
     C1D_EXTERNAL_REPRODUCTION_CLASS=OPTIONAL_SUPPLEMENTAL_EVIDENCE
     INDEPENDENT_CERTIFICATION_CLAIMED=false
     AUTOMATIC_SUCCESSOR=false
-    NEW_REMOTE_OBJECT:new-branch:workstream-o/recursion-history-20261221
     NEW_PATH:evidence/research/recursion-history/v1/README.md
     NEW_PATH:evidence/research/recursion-history/v1/index.html
     NEW_PATH:evidence/research/recursion-history/v1/check.py
   source_base_revision: f9bbb84d13364ad76c82a69c7a88603142cca427
-  expected_reviewed_head_revision: NOT_APPLICABLE_UNTIL_ACCEPT
+  expected_reviewed_head_revision: ac96b0967259b31262b64c1e45fc9bc72951b4b8
 control_anchor: AGENTS.md
 status_owner_path: ehco.operation.yaml
 accepted_standing: 52/53
 active_operation:
   operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-RECURSION-HISTORY-001
   state: ACTIVE
-  authorization_mode: PUBLISH
-  bounded_outcome: Qualify one dated recursion history example and its accompanying result table for owner Source ACCEPT.
+  authorization_mode: ACCEPT
+  bounded_outcome: Publish the accepted recursion evidence through PR #76 and verify the result on main.
   remaining_bounded_work:
-    - Verify the two recorded score sequences, the six observations and the distinction between offline comparison and isolated Runtime trials.
-    - Preserve the accepted baseline, claim and evidence identities, measurement populations, disclosure boundaries and protected implementation.
-    - Complete equivalent fail-closed exact-payload pre-provider disclosure scanning before any public GitHub object is created.
-    - Establish one draft pull request on the exact declared candidate tree and canonical source base, then read back and qualify through existing canonical and required provider checks.
-    - Return for explicit owner Source ACCEPT; do not mark ready or merge under this PUBLISH record.
+    - Preserve every reviewed file except this operation record.
+    - Verify the acceptance revision with the existing disclosure, repository, Assistant Operation Gate and CodeQL checks.
+    - Mark PR #76 ready and merge only the exact qualified revision.
+    - Verify the merged tree, public evidence links, post-merge checks, baseline, release and standing.
   interaction_seams:
     - The selected publication covers the offline example and six aggregate observations only.
     - Canonical public main owns repository source identity; retained owning evidence owns technical results and acceptance.
@@ -112,24 +111,24 @@ change_control:
     - read_source
     - compare_source
     - audit
-    - propose
-    - create_file
     - update_file
     - run_checks
   local_actions_prohibited:
+    - propose
+    - create_file
     - move_file
     - delete_file
     - generate_artifact
   remote_actions_authorized:
+    - mark_pull_request_ready_for_review
+    - merge_pull_request
+    - record_owner_acceptance
+  remote_actions_prohibited:
     - create_branch
     - commit
     - push
     - open_draft_pull_request
     - update_draft_pull_request
-  remote_actions_prohibited:
-    - mark_pull_request_ready_for_review
-    - merge_pull_request
-    - record_owner_acceptance
     - close_operation
     - activate_selected_successor
     - modify_repository_settings
@@ -157,21 +156,21 @@ bridge:
   participation_binding_status: NOT_ESTABLISHED
   canonical_runtime_receipt_status: NOT_ESTABLISHED
 evidence:
-  evidence_class: REPOSITORY_SOURCE_AND_DIFF_VALIDATION
+  evidence_class: OWNER_ACCEPTANCE_RECORD
   required_checks:
-    - Exact selected changed paths and public-safe evidence identities preserved.
-    - Existing ten canonical public validators and required provider checks pass on the exact candidate.
-    - Exact pre-provider confidentiality qualification of new bytes, paths, message, ref and narrative before provider write.
-    - Accepted baseline receipt, original evidence, immutable release checkpoint and standing 52/53 unchanged.
+    - Exact owner-accepted PUBLISH head ac96b0967259b31262b64c1e45fc9bc72951b4b8 qualified all required existing public checks.
+    - ACCEPT transition changes only ehco.operation.yaml; exact declared 11-path candidate set and reviewed evidence bytes preserved.
+    - Exact ACCEPT-head public verification, Assistant Operation Gate, CodeQL and pre-provider confidentiality clearance.
+    - Guarded merge, canonical-main readback, applicable post-merge checks and unchanged immutable baseline, original evidence, release checkpoint and standing 52/53.
   proves:
-    - Repository validation qualifies public representation and evidence bindings only.
-    - Provider readback establishes actual candidate identity and draft PR state.
+    - Source ACCEPT and provider readback establish accepted public representation only.
+    - Existing verification qualifies exact public content and integrity bindings, not new technical outcomes.
+    - Terminal publication and closure require verified canonical main.
   evidence_not_created:
     - New computational qualification or independent replication
-    - Owner Source ACCEPT or final merge
-    - Runtime, deployment, authority, standing, release or certification effect
+    - New Runtime, deployment, authority, standing, release or certification effect
     - Automatic successor or Workstream O closure
 stop_condition:
   - Stop on unresolved disclosure, authority, exact source, base drift or provider qualification conflict.
-  - Stop at the exact qualified PUBLISH candidate for explicit owner Source ACCEPT.
-  - Do not alter technical-effect ownership or expand the selected publication scope.
+  - Stop after guarded publication and verified recursion evidence closeout; no automatic successor.
+  - Do not alter technical-effect ownership or expand the selected recursion evidence scope.
