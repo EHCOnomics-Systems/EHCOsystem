@@ -4,14 +4,26 @@
 
 ## Why this exists
 
-Consequential intelligence should carry a proof burden proportional to the consequence it may create. EHCOsystem publishes a technically inspectable, evidence-backed implementation of Instantiated AI: governing computational conditions are established before intelligence is permitted to act, remain proof-relevant while it participates, and leave durable evidence afterward.
+**When your AI tools fail, what is still governing your system?**
+
+An AI answer is not permission to act.
+
+EHCOsystem establishes the operating conditions before the language model or other AI tools take part. It governs what they may do while they participate and retains evidence of what happened afterward.
+
+This is Instantiated AI.
+
+This repository explains the architecture, shows what we tested and gives readers a way to examine the evidence.
+
+- **[Understand the architecture](architecture/INSTANTIATED-AI.md)** — how the governing environment works.
+- **[See the testing and results](evidence/README.md#testing-and-results)** — what was measured and what the results establish.
+- **[Examine the 48-hour study](evidence/runtime/governance-continuity/v1/README.md)** — 2,881 of 2,881 scheduled samples passed in a controlled study of three isolated governance mechanisms without a language model. This was not a full-system uptime test.
 
 ## Verify first
 
 - **[Human verification front door](VERIFY.md)**
 - **[Machine-readable verification discovery](verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json)**
 - **[Bounded executable public proof](proof/public-kernel/v1/)**
-- **[Preregistered fair comparative proof and official result](comparison/c1b/v1/)**
+- **[Official comparative result](comparison/c1b/v1/results/README.md)** and [frozen comparison protocol](comparison/c1b/v1/README.md)
 - **[Reader reference](reference/Home.md)**
 - **[Citation metadata](CITATION.cff)**
 
