@@ -15,9 +15,10 @@ selection:
   selected_by: Edward Henry
   selection_class: EXPLICIT_OWNER_DIRECTION
   durable_reference: |-
-    Edward Henry selected the finite O-10-S2 evidence scope under SOW-010 Workstream O on December 23, 2026, and directed local candidate preparation and qualification. This prospective PUBLISH envelope is prepared for review. No provider-visible write is authorized by Step 6; the exact qualified candidate and metadata require separate explicit owner authorization under Step 7 before transport. Source ACCEPT is not yet recorded.
+    Edward Henry gave final Source ACCEPT for PR #77 at reviewed PUBLISH head 66e4fa79c45a09e6597daef9188314ec38efdf09 on December 23, 2026. The accepted scope covers the dated 48-hour isolated component study and retained record consistency checker. All ten public validators, the disclosure check, the Assistant Operation Gate and CodeQL passed on the reviewed version.
     OPERATION_STABLE_ENVELOPE_CHANGE=true
     SOURCE_MAIN=213dbb06a1430112dea60e50f06f08676a985d20
+    REVIEWED_PUBLISH_HEAD=66e4fa79c45a09e6597daef9188314ec38efdf09
     PUBLIC_LAUNCH_BASELINE_ACCEPTANCE=true
     BASELINE_ACCEPTED_REVISION=666634a271b2254fdefa8076dcb8f960ff2e9e4b
     PROVIDER_TAG_NAME=v1.0.0-public
@@ -28,27 +29,25 @@ selection:
     C1D_EXTERNAL_REPRODUCTION_CLASS=OPTIONAL_SUPPLEMENTAL_EVIDENCE
     INDEPENDENT_CERTIFICATION_CLAIMED=false
     AUTOMATIC_SUCCESSOR=false
-    NEW_REMOTE_OBJECT:new-branch:workstream-o/governance-continuity-20261223
     NEW_PATH:evidence/runtime/governance-continuity/v1/README.md
     NEW_PATH:evidence/runtime/governance-continuity/v1/PUBLIC_RESULT.json
     NEW_PATH:evidence/runtime/governance-continuity/v1/check.py
     NEW_PATH:evidence/runtime/governance-continuity/v1/elapsed.jsonl
   source_base_revision: 213dbb06a1430112dea60e50f06f08676a985d20
-  expected_reviewed_head_revision: NOT_APPLICABLE_UNTIL_ACCEPT
+  expected_reviewed_head_revision: 66e4fa79c45a09e6597daef9188314ec38efdf09
 control_anchor: AGENTS.md
 status_owner_path: ehco.operation.yaml
 accepted_standing: 52/53
 active_operation:
   operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-O10S2-GOVERNANCE-CONTINUITY-001
   state: ACTIVE
-  authorization_mode: PUBLISH
-  bounded_outcome: Qualify one dated isolated component governance continuity record and offline checker for owner review, followed only by separately authorized guarded publication.
+  authorization_mode: ACCEPT
+  bounded_outcome: Publish the accepted governance continuity evidence through PR #77 and verify the result on main.
   remaining_bounded_work:
-    - Preserve the four qualified files exactly and bind their dated scope, measured sample counts and derived expected conditions to the existing registry.
-    - Preserve the accepted baseline, prior evidence, release, standing, disclosure boundaries and protected implementation.
-    - Qualify the exact local candidate, declared paths, candidate tree, planned provider ref, commit message and narrative through the existing validators and complete pre-provider disclosure gate.
-    - Stop at the local-qualified candidate for separate explicit owner authorization before any provider-visible operation. No transport is selected by Step 6.
-    - Only after that authorization, establish one exact draft pull request and qualify the actual provider readback with the mandatory provider checks. Source ACCEPT requires the exact reviewed head; do not mark ready or merge under this PUBLISH record.
+    - Preserve every reviewed file except this operation record.
+    - Verify the acceptance revision with the existing disclosure, repository, Assistant Operation Gate and CodeQL checks.
+    - Mark PR #77 ready and merge only the exact qualified revision.
+    - Verify the merged tree, public evidence links, post-merge checks, baseline, release and standing.
   interaction_seams:
     - The dated record represents sampled isolated component enforcement and independent record consistency checking, not full-stack uptime or independent reproduction of enforcement.
     - Canonical public main owns repository source identity; retained owning evidence owns technical results and acceptance.
@@ -117,24 +116,24 @@ change_control:
     - read_source
     - compare_source
     - audit
-    - propose
-    - create_file
     - update_file
     - run_checks
   local_actions_prohibited:
+    - propose
+    - create_file
     - move_file
     - delete_file
     - generate_artifact
   remote_actions_authorized:
+    - mark_pull_request_ready_for_review
+    - merge_pull_request
+    - record_owner_acceptance
+  remote_actions_prohibited:
     - create_branch
     - commit
     - push
     - open_draft_pull_request
     - update_draft_pull_request
-  remote_actions_prohibited:
-    - mark_pull_request_ready_for_review
-    - merge_pull_request
-    - record_owner_acceptance
     - close_operation
     - activate_selected_successor
     - modify_repository_settings
@@ -162,22 +161,21 @@ bridge:
   participation_binding_status: NOT_ESTABLISHED
   canonical_runtime_receipt_status: NOT_ESTABLISHED
 evidence:
-  evidence_class: REPOSITORY_SOURCE_AND_DIFF_VALIDATION
+  evidence_class: OWNER_ACCEPTANCE_RECORD
   required_checks:
-    - Exact selected changed paths and four qualified public-safe evidence identities preserved.
-    - Existing ten canonical public validators and standalone record checker pass on the exact local candidate; required provider checks remain mandatory upon separately authorized transport.
-    - Exact pre-provider confidentiality qualification of new bytes, paths, message, ref and narrative before provider write.
-    - Accepted baseline receipt, original evidence, immutable release checkpoint and standing 52/53 unchanged.
+    - Exact owner-accepted PUBLISH head 66e4fa79c45a09e6597daef9188314ec38efdf09 qualified all required existing public checks.
+    - ACCEPT transition changes only ehco.operation.yaml; exact declared 13-path candidate set and reviewed evidence bytes preserved.
+    - Exact ACCEPT-head public verification, Assistant Operation Gate, CodeQL and pre-provider confidentiality clearance.
+    - Guarded merge, canonical-main readback, applicable post-merge checks and unchanged immutable baseline, original evidence, release checkpoint and standing 52/53.
   proves:
-    - Repository validation qualifies public representation and evidence bindings only.
-    - Local record verification checks retained record consistency and the derived count projection only.
-    - Provider readback, when separately authorized, establishes actual candidate identity and draft PR state.
+    - Source ACCEPT and provider readback establish accepted public representation only.
+    - Existing verification qualifies exact public content and integrity bindings, not new technical outcomes.
+    - Terminal publication and closure require verified canonical main.
   evidence_not_created:
     - New computational qualification or independent replication
-    - Owner Source ACCEPT or final merge
-    - Runtime, deployment, authority, standing, release or certification effect
+    - New Runtime, deployment, authority, standing, release or certification effect
     - Automatic successor or Workstream O closure
 stop_condition:
   - Stop on unresolved disclosure, authority, exact source, base drift or provider qualification conflict.
-  - Stop at the exact local-qualified candidate until separate explicit owner authorization. The prospective transport list is not authorization to perform a provider write in Step 6.
+  - Stop after guarded publication and verified governance continuity evidence closeout; no automatic successor.
   - Do not alter technical-effect ownership or expand the selected publication scope.
