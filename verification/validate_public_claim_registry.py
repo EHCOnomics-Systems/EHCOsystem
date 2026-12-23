@@ -35,6 +35,7 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
         'RUNTIME-PERFORMANCE-20261214': ('evidence/runtime/operational-performance/v1', 'EHCO_RUNTIME_PUBLIC_OPERATIONAL_PERFORMANCE_V1', '2026-12-14'),
         'LM-R036-MACHINE-20261021': ('language-model/evidence/machine-qualification-v1', 'EHCO_LM_PUBLIC_MACHINE_QUALIFICATION_SUPPLEMENT_V1', '2026-10-21'),
         'DEVELOPMENT-CONTROL-20261128': ('evidence/research/development-control/v1', 'EHCO_DEVELOPMENT_CONTROL_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-11-28'),
+        'GOVERNANCE-CONTINUITY-20261222': ('evidence/runtime/governance-continuity/v1', 'EHCO_ISOLATED_GOVERNANCE_CONTINUITY_V1', '2026-12-22'),
         'RECURSION-HISTORY-20261221': ('evidence/research/recursion-history/v1', 'EHCO_RECURSION_HISTORY_OFFLINE_EXAMPLE_V1', '2026-12-21'),
         'ESTATE-QUALIFICATION-20261219': ('evidence/estate/qualification-v1', 'EHCO_ESTATE_PUBLIC_QUALIFICATION_SUPPLEMENT_V1', '2026-12-19'),
     }
@@ -57,6 +58,11 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
             paths = {f"{directory}/{name}" for name in ("README.md", "check.py", "index.html")}
             checked(supplement.get("evidence_class") == "ISOLATED_REPLAY_AND_RUNTIME_OBSERVATIONS", "Recursion evidence class mismatch")
             checked("research/recursion-history/v1/README.md" in read("evidence/README.md"), "Missing recursion history link")
+        if identity == "GOVERNANCE-CONTINUITY-20261222":
+            paths = {f"{directory}/{name}" for name in ("README.md", "PUBLIC_RESULT.json", "check.py", "elapsed.jsonl")}
+            checked(supplement.get("evidence_class") == "BOUNDED_ISOLATED_COMPONENT_STUDY", "Governance continuity evidence class mismatch")
+            for route in ("evidence/README.md", "runtime/README.md", "assurance/ECOSYSTEM-CLAIM-EVIDENCE-MATRIX.md"):
+                checked("runtime/governance-continuity/v1/README.md" in read(route), f"Missing governance continuity link: {route}")
         artifacts = supplement.get("artifacts", [])
         if not isinstance(artifacts, list) or not all(isinstance(a, dict) for a in artifacts):
             checked(False, f"Supplement artifact list invalid: {identity}")
@@ -78,8 +84,19 @@ def validate_dated_evidence_supplements(registry: dict) -> None:
                 if relative.endswith(".json"):
                     record = json.loads(decoded)
                     checked(record.get("schema") == schema, f"Supplement result schema mismatch: {relative}")
-                    checked(record.get("status") == "SELECTED_EVIDENCE_PROJECTION", f"Supplement evidence classification mismatch: {relative}")
-                    if identity in ("RR-COMPLEXITY-20261214", "RUNTIME-PERFORMANCE-20261214"):
+                    if identity != "GOVERNANCE-CONTINUITY-20261222":
+                        checked(record.get("status") == "SELECTED_EVIDENCE_PROJECTION", f"Supplement evidence classification mismatch: {relative}")
+                    if identity == "GOVERNANCE-CONTINUITY-20261222":
+                        study = record.get("study", {})
+                        measured = record.get("measurements", {})
+                        derived = record.get("derived", {})
+                        checked(record.get("evidence_class") == "BOUNDED_ISOLATED_COMPONENT_STUDY", "Governance continuity result evidence class mismatch")
+                        checked(study.get("date_start_atlantic") == "2026-12-20" and study.get("date_end_atlantic") == date, "Governance continuity date range mismatch")
+                        checked(measured.get("scheduled_samples") == measured.get("successful_samples") == 2881 and measured.get("completed") is True, "Governance continuity sample/completion mismatch")
+                        checked(all(measured.get(k) == 0 for k in ("failed_samples", "missed_samples", "duplicate_samples", "interruption_records", "retained_error_log_bytes")), "Governance continuity retained adverse-count mismatch")
+                        checked(derived.get("successful_component_scenarios") == 8643 and derived.get("satisfied_expected_conditions") == 20167, "Governance continuity derived count mismatch")
+                        checked(record.get("record", {}).get("sha256") == next((a.get("sha256") for a in artifacts if a.get("path") == f"{directory}/elapsed.jsonl"), None), "Governance continuity record hash binding mismatch")
+                    elif identity in ("RR-COMPLEXITY-20261214", "RUNTIME-PERFORMANCE-20261214"):
                         provenance = record.get("provenance", {})
                         checked(provenance.get("measurement_date") == date, f"Supplement measurement date mismatch: {relative}")
                         checked(provenance.get("subsequent_owner_decision", {}).get("status") == "OWNER_ACCEPTED_BOUNDED_CLOSEOUT", f"Supplement bounded acceptance mismatch: {relative}")

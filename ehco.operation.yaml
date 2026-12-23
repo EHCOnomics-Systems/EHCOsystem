@@ -5,20 +5,20 @@ protocol_reference:
   profile_version: 1.0.0
   protocol_version: 1.0.0
 repository: EHCOnomics-Systems/EHCOsystem
-governed_object: EHCOSYSTEM_SOW010_WORKSTREAM_O_RECURSION_HISTORY_V1
+governed_object: EHCOSYSTEM_SOW010_WORKSTREAM_O_O10S2_GOVERNANCE_CONTINUITY_V1
 source_owner:
   repository: EHCOnomics-Systems/EHCOsystem
-  revision: f9bbb84d13364ad76c82a69c7a88603142cca427
+  revision: 213dbb06a1430112dea60e50f06f08676a985d20
   repository_manifest_path: ehco.repository.yaml
   controlling_source_reference: OWNER_SELECTED_PUBLIC_LAUNCH_SCOPE
 selection:
   selected_by: Edward Henry
   selection_class: EXPLICIT_OWNER_DIRECTION
   durable_reference: |-
-    Edward Henry gave Source ACCEPT for PR #76 at reviewed PUBLISH head ac96b0967259b31262b64c1e45fc9bc72951b4b8 on December 21, 2026. The approved scope covers the offline comparison and six reported results. All ten public validators, the disclosure check, the Assistant Operation Gate and CodeQL passed on the reviewed version.
+    Edward Henry gave final Source ACCEPT for PR #77 at reviewed PUBLISH head 66e4fa79c45a09e6597daef9188314ec38efdf09 on December 23, 2026. The accepted scope covers the dated 48-hour isolated component study and retained record consistency checker. All ten public validators, the disclosure check, the Assistant Operation Gate and CodeQL passed on the reviewed version.
     OPERATION_STABLE_ENVELOPE_CHANGE=true
-    SOURCE_MAIN=f9bbb84d13364ad76c82a69c7a88603142cca427
-    REVIEWED_PUBLISH_HEAD=ac96b0967259b31262b64c1e45fc9bc72951b4b8
+    SOURCE_MAIN=213dbb06a1430112dea60e50f06f08676a985d20
+    REVIEWED_PUBLISH_HEAD=66e4fa79c45a09e6597daef9188314ec38efdf09
     PUBLIC_LAUNCH_BASELINE_ACCEPTANCE=true
     BASELINE_ACCEPTED_REVISION=666634a271b2254fdefa8076dcb8f960ff2e9e4b
     PROVIDER_TAG_NAME=v1.0.0-public
@@ -29,34 +29,35 @@ selection:
     C1D_EXTERNAL_REPRODUCTION_CLASS=OPTIONAL_SUPPLEMENTAL_EVIDENCE
     INDEPENDENT_CERTIFICATION_CLAIMED=false
     AUTOMATIC_SUCCESSOR=false
-    NEW_PATH:evidence/research/recursion-history/v1/README.md
-    NEW_PATH:evidence/research/recursion-history/v1/index.html
-    NEW_PATH:evidence/research/recursion-history/v1/check.py
-  source_base_revision: f9bbb84d13364ad76c82a69c7a88603142cca427
-  expected_reviewed_head_revision: ac96b0967259b31262b64c1e45fc9bc72951b4b8
+    NEW_PATH:evidence/runtime/governance-continuity/v1/README.md
+    NEW_PATH:evidence/runtime/governance-continuity/v1/PUBLIC_RESULT.json
+    NEW_PATH:evidence/runtime/governance-continuity/v1/check.py
+    NEW_PATH:evidence/runtime/governance-continuity/v1/elapsed.jsonl
+  source_base_revision: 213dbb06a1430112dea60e50f06f08676a985d20
+  expected_reviewed_head_revision: 66e4fa79c45a09e6597daef9188314ec38efdf09
 control_anchor: AGENTS.md
 status_owner_path: ehco.operation.yaml
 accepted_standing: 52/53
 active_operation:
-  operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-RECURSION-HISTORY-001
+  operation_id: EHCOSYSTEM-SOW010-WORKSTREAM-O-O10S2-GOVERNANCE-CONTINUITY-001
   state: ACTIVE
   authorization_mode: ACCEPT
-  bounded_outcome: Publish the accepted recursion evidence through PR #76 and verify the result on main.
+  bounded_outcome: Publish the accepted governance continuity evidence through PR #77 and verify the result on main.
   remaining_bounded_work:
     - Preserve every reviewed file except this operation record.
     - Verify the acceptance revision with the existing disclosure, repository, Assistant Operation Gate and CodeQL checks.
-    - Mark PR #76 ready and merge only the exact qualified revision.
+    - Mark PR #77 ready and merge only the exact qualified revision.
     - Verify the merged tree, public evidence links, post-merge checks, baseline, release and standing.
   interaction_seams:
-    - The selected publication covers the offline example and six aggregate observations only.
+    - The dated record represents sampled isolated component enforcement and independent record consistency checking, not full-stack uptime or independent reproduction of enforcement.
     - Canonical public main owns repository source identity; retained owning evidence owns technical results and acceptance.
-    - Existing claim registry and validator bind the supplement; refresh only dependent discovery and active baseline discovery digest.
+    - The existing claim registry and validator bind the supplement; refresh only dependent discovery and active baseline discovery digest.
     - INSTANTIATED_EHCO_RUNTIME retains Tier One Runtime authority and Runtime state.
   non_overlap:
-    - No new SOW, technical experiment, computational qualification, development or verification entrypoint.
+    - No new SOW, technical experiment, component workload, technical qualification or product development.
     - No modification of accepted baseline receipt, proof/comparison bytes, prior evidence, accepted release checkpoint or standing.
     - No proprietary implementation, private topology, protected routing, credentials or privileged endpoints.
-    - No independent certification, universal superiority, deployment, authority, Runtime, standing or release effect.
+    - No continuous full-stack uptime, production security, independently reproduced enforcement, universal guarantee, deployment, authority, Runtime, standing or release effect.
     - No automatic successor or Workstream O closure.
   automatic_successor: PROHIBITED
   successor_operation: NOT_SELECTED
@@ -77,9 +78,11 @@ scope:
     - assurance/PUBLIC-CLAIM-REGISTRY.json
     - ehco.operation.yaml
     - evidence/README.md
-    - evidence/research/recursion-history/v1/README.md
-    - evidence/research/recursion-history/v1/check.py
-    - evidence/research/recursion-history/v1/index.html
+    - evidence/runtime/governance-continuity/v1/PUBLIC_RESULT.json
+    - evidence/runtime/governance-continuity/v1/README.md
+    - evidence/runtime/governance-continuity/v1/check.py
+    - evidence/runtime/governance-continuity/v1/elapsed.jsonl
+    - runtime/README.md
     - verification/EHCO_PUBLIC_VERIFICATION_MANIFEST.json
     - verification/validate_public_claim_registry.py
     - verification/validate_public_launch_candidate.py
@@ -100,6 +103,8 @@ scope:
     - evidence/runtime/full-flex/**
     - evidence/runtime/operational-performance/**
     - evidence/research/development-control/**
+    - evidence/research/recursion-history/**
+    - evidence/estate/qualification-v1/**
     - language-model/evidence/**
     - range-reactor/evidence/**
     - architecture/diagrams/**
@@ -158,8 +163,8 @@ bridge:
 evidence:
   evidence_class: OWNER_ACCEPTANCE_RECORD
   required_checks:
-    - Exact owner-accepted PUBLISH head ac96b0967259b31262b64c1e45fc9bc72951b4b8 qualified all required existing public checks.
-    - ACCEPT transition changes only ehco.operation.yaml; exact declared 11-path candidate set and reviewed evidence bytes preserved.
+    - Exact owner-accepted PUBLISH head 66e4fa79c45a09e6597daef9188314ec38efdf09 qualified all required existing public checks.
+    - ACCEPT transition changes only ehco.operation.yaml; exact declared 13-path candidate set and reviewed evidence bytes preserved.
     - Exact ACCEPT-head public verification, Assistant Operation Gate, CodeQL and pre-provider confidentiality clearance.
     - Guarded merge, canonical-main readback, applicable post-merge checks and unchanged immutable baseline, original evidence, release checkpoint and standing 52/53.
   proves:
@@ -172,5 +177,5 @@ evidence:
     - Automatic successor or Workstream O closure
 stop_condition:
   - Stop on unresolved disclosure, authority, exact source, base drift or provider qualification conflict.
-  - Stop after guarded publication and verified recursion evidence closeout; no automatic successor.
-  - Do not alter technical-effect ownership or expand the selected recursion evidence scope.
+  - Stop after guarded publication and verified governance continuity evidence closeout; no automatic successor.
+  - Do not alter technical-effect ownership or expand the selected publication scope.

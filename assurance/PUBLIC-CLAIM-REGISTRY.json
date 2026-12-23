@@ -269,6 +269,31 @@
           "sha256": "4a723f428c9a7c98e4dce1e43171a3e9207942c0438c19bff58264bcf6d71d72"
         }
       ]
+    },
+    {
+      "supplement_id": "GOVERNANCE-CONTINUITY-20261222",
+      "evidence_date": "2026-12-22",
+      "public_statement": "December 20-22 isolated component study: 2,881/2,881 successful scheduled samples over 48 measured monotonic hours, 8,643 derived component scenarios and 20,167 derived satisfied primary conditions covering participation, saved-result and evidence integrity. No model or external network service in the controlled study. Offline checking verifies the retained record, not independently reproduced enforcement or full-stack uptime.",
+      "evidence_class": "BOUNDED_ISOLATED_COMPONENT_STUDY",
+      "record_schema": "EHCO_ISOLATED_GOVERNANCE_CONTINUITY_V1",
+      "artifacts": [
+        {
+          "path": "evidence/runtime/governance-continuity/v1/README.md",
+          "sha256": "f1051b5fd062c798ab572008e62ba87fe515108480cf0df1696f19c706a59020"
+        },
+        {
+          "path": "evidence/runtime/governance-continuity/v1/PUBLIC_RESULT.json",
+          "sha256": "b2edd58e807aee45eb55f1270344519903eac99ad9c753ff80847e9aa345f6e0"
+        },
+        {
+          "path": "evidence/runtime/governance-continuity/v1/elapsed.jsonl",
+          "sha256": "5b07786b652300b5475657eb7c66518d0404b1ab8cfc059ab8bc9ab9b0e15cb7"
+        },
+        {
+          "path": "evidence/runtime/governance-continuity/v1/check.py",
+          "sha256": "cd86b18f91b56c6a66d7a2ad63ce1b86eb596be5c8af0ead1ac96ba4bf42e531"
+        }
+      ]
     }
   ],
   "dated_evidence_supplements_semantics": "Dated supplements preserve their source qualification and measurement boundaries; baseline registry identity and original claims are unchanged. Repository verification establishes public artifact integrity, not new workload execution or Runtime authority. The estate supplement uses a coverage cutoff rather than a shared execution date and preserves separate evidence classes, populations and limits."
