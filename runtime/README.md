@@ -34,6 +34,10 @@ The Full Flex evidence route binds the accepted Runtime posture to established D
 
 The [December 14, 2026 operational-performance record](../evidence/runtime/operational-performance/v1/README.md) documents the owner-accepted bounded exercise, including verified reads, governed completion and withholding, authorization renewal observations and derived resource-price scenarios. Full Flex retains its separate accepted Runtime evidence identity.
 
+## 48 hours of isolated governance checks
+
+The [December 20–22, 2026 study](../evidence/runtime/governance-continuity/v1/README.md) recorded 2,881/2,881 successful scheduled samples covering three isolated component mechanisms: participant record removal and restoration, saved-result integrity and withdrawn-source evidence integrity. No language model or external network service participated in the controlled study. The exact record and offline checker support record consistency verification; the result does not establish continuous full-stack uptime or production security. Full Flex and the separate operational-performance record retain their own evidence identities.
+
 ## Additional selected portability and persistence evidence
 
 The [selected estate supplement](../evidence/estate/qualification-v1/README.md#runtime-portability-and-assurance) records accepted same-host portability, isolated recovery and rejection qualification, bounded integrated Runtime/Range dispatch and replay, separate persistence and historical state-continuity observations. These retain their own conditions and limitations and do not replace Full Flex or the accepted December 14 operational record.

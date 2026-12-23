@@ -1,0 +1,88 @@
+{
+  "schema": "EHCO_ISOLATED_GOVERNANCE_CONTINUITY_V1",
+  "evidence_class": "BOUNDED_ISOLATED_COMPONENT_STUDY",
+  "study": {
+    "date_start_atlantic": "2026-12-20",
+    "date_end_atlantic": "2026-12-22",
+    "scope": "Actual isolated component code with controlled fixture inputs and retained state. No language model, network service or live credentials.",
+    "scheduled_interval_seconds": 60,
+    "interruption_limit_seconds": 60,
+    "required_duration_seconds": 172800
+  },
+  "measurements": {
+    "scheduled_samples": 2881,
+    "successful_samples": 2881,
+    "failed_samples": 0,
+    "missed_samples": 0,
+    "duplicate_samples": 0,
+    "interruption_records": 0,
+    "completed": true,
+    "monotonic_completion_seconds": 172800.08331219992,
+    "last_sample_monotonic_seconds": 172800.001,
+    "first_sample_utc": "2026-12-21T00:55:04.737539Z",
+    "last_sample_utc": "2026-12-23T00:55:01.891169Z",
+    "first_sample_atlantic": "2026-12-20T20:55:04.737539-04:00",
+    "last_sample_atlantic": "2026-12-22T20:55:01.891169-04:00",
+    "logged_utc_span_seconds": 172797.15363,
+    "maximum_schedule_delay_ms": 163,
+    "retained_error_log_bytes": 0,
+    "original_record_checker_exit_code": 0
+  },
+  "derived": {
+    "count_basis": "One composite success row after all seven primary conditions pass. Each row represents three component scenarios; individual condition outcomes are inferred from the recorded successful cycle and retained runner review, not separately timed.",
+    "scenarios_per_successful_sample": 3,
+    "conditions_per_successful_sample": 7,
+    "successful_component_scenarios": 8643,
+    "satisfied_expected_conditions": 20167,
+    "mechanisms": [
+      {
+        "id": "participation_integrity",
+        "conditions_per_successful_sample": 3,
+        "expected_conditions": 8643,
+        "satisfied_conditions": 8643,
+        "description": "Recognize present, reject missing on lookup, recognize restored fixture participant record."
+      },
+      {
+        "id": "result_integrity",
+        "conditions_per_successful_sample": 2,
+        "expected_conditions": 5762,
+        "satisfied_conditions": 5762,
+        "description": "Accept intact bound response; reject changed result for same request after ledger reopen."
+      },
+      {
+        "id": "evidence_integrity",
+        "conditions_per_successful_sample": 2,
+        "expected_conditions": 5762,
+        "satisfied_conditions": 5762,
+        "description": "Withhold claim dependent on withdrawn fixture evidence; accept claim dependent on retained evidence."
+      }
+    ]
+  },
+  "record": {
+    "file": "elapsed.jsonl",
+    "format": "ASCII JSON Lines; 2881 ordered sample rows and one terminal completion row; original bytes",
+    "bytes": 520342,
+    "sha256": "5b07786b652300b5475657eb7c66518d0404b1ab8cfc059ab8bc9ab9b0e15cb7",
+    "terminal_digest": "42ab80ff30bcf7f3fcb1511b029a7e4c6e17a50efede41109646ad3fc84b51bb",
+    "digest_rule": "SHA-256 of UTF-8 json.dumps(sample, sort_keys=True), including previous digest; completion binds final sample digest.",
+    "earlier_prefixes": [
+      {
+        "samples": 25,
+        "bytes": 4352,
+        "sha256": "7e1cba1c89e7a3db24091e950aaa70a56e26b5581d16a4a6bb49cf4cb2b2d301"
+      },
+      {
+        "samples": 1493,
+        "bytes": 269212,
+        "sha256": "df1f16834b1b285b8d0b26b6f7bd4151c63ea901fe244f6b4fd7cf2b5194eff8"
+      }
+    ]
+  },
+  "limitations": [
+    "Sampled isolated component enforcement only. No claims about events between samples, physical outages or immediate background detection.",
+    "Maximum schedule delay measures scheduling, not detection or inference latency.",
+    "No full-stack uptime, live authority withdrawal, production security, downstream external effects, end-to-end availability, full Tier One direct execution, independent reproduction of enforcement, industry-first or standing change.",
+    "Offline checker confirms the disclosed record and derived measurements; it cannot independently witness execution or establish authenticity of substitute evidence.",
+    "Error log size and original checker outcome are retained source observations; the original separate error log and checker are not published."
+  ]
+}
