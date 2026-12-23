@@ -1,8 +1,10 @@
 # EHCOsystem Public Evidence
 
-This directory contains the public evidence routes that support the EHCOsystem architecture and component records.
+**What did we test, what did we find, and how can you check it?**
 
-The public repository is organized **technology first, evidence second**: understand the system and component first, then use the evidence route for the proposition you want to inspect.
+This is where you can examine the results behind the EHCOsystem architecture. Start with the [architecture](../architecture/INSTANTIATED-AI.md) to understand how it works, or go straight to [Testing and Results](#testing-and-results) to see the measurements.
+
+Each study explains what was tested, what the results establish and what they do not establish. Some public examples run fresh computations; other checkers verify the original retained records. These are different kinds of evidence.
 
 ## Accepted Runtime / Full Flex
 
@@ -35,7 +37,7 @@ The Range Reactor public evidence route includes:
 
 ## Testing and Results
 
-- [48 hours of isolated governance checks](runtime/governance-continuity/v1/README.md): 2,881 successful scheduled samples covering participant records, saved results and withdrawn evidence without a language model; includes the original record and an offline consistency checker.
+- [48 hours of isolated governance checks](runtime/governance-continuity/v1/README.md): 2,881 of 2,881 scheduled samples passed in a controlled study of three isolated governance mechanisms without a language model. The study checked what happens when a participant record is removed and restored, a saved result is altered or a source of evidence is withdrawn. This was not a full-system uptime test. Examine the original record and run the offline checker to verify record consistency.
 - [Recursive computational integrity](research/recursion-history/v1/README.md). Two calculations ended at 2.175. Try changing an earlier score offline, then see how the Runtime handled changed records in separate trials.
 - [Range Reactor cross-environment results](../range-reactor/evidence/complexity-v1/README.md): 63 matched measurements, three workload sizes and derived CPU-only economics.
 - [Runtime operational performance and economics](runtime/operational-performance/v1/README.md): matched read/resource observations, governed execution, authorization renewal and dated resource-price scenarios.

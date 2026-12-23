@@ -52,7 +52,7 @@
       {
         "id": "PUBLIC_LAUNCH_CANDIDATE_BINDINGS",
         "path": "verification/validate_public_launch_candidate.py",
-        "git_blob_sha": "a5165263c4ad693cd305b3a0f11fdf0891d0fd8f"
+        "git_blob_sha": "ab1690bd9035f8856e7461db12baa99e96070a29"
       }
     ],
     "execution_command": "python3 verification/verify_all_public.py",
